@@ -1,0 +1,6 @@
+const {chromium}=require('/opt/node22/lib/node_modules/playwright'),fs=require('fs'),cp=require('child_process');(async()=>{const b=await chromium.launch(),D=__dirname;
+for(const [k,w,h,o] of [['avatar',800,800,'../brand/avatar.png'],['banner',2048,1152,'../brand/banner.png'],['icon',192,192,'../site/icon.png'],['og',1200,630,'../site/og.png']]){const p=await b.newPage({viewport:{width:w,height:h}});await p.goto(`file://${D}/brand.html#${k}`);await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:D+'/'+o});await p.close()}
+for(const v of ['A','B']){const p=await b.newPage({viewport:{width:720,height:1280}});p.on('pageerror',e=>console.log(e.message));await p.goto(`file://${D}/short.html#${v}`);await p.evaluate(()=>document.fonts.ready);const [dur,hits]=await p.evaluate(()=>[DUR,HITS]);
+ fs.writeFileSync(D+'/'+v+'.json',JSON.stringify({dur,hits}));if(process.argv[2]){for(const t of process.argv[2].split(',')){await p.evaluate(x=>setT(x),+t);await p.screenshot({path:`/tmp/s${v}-${t}.jpg`,type:'jpeg',quality:80})}continue}
+ fs.rmSync(D+'/f'+v,{recursive:true,force:true});fs.mkdirSync(D+'/f'+v);for(let i=0;i<dur*30;i++){await p.evaluate(x=>setT(x),i/30);await p.screenshot({path:`${D}/f${v}/${String(i+1).padStart(5,'0')}.jpg`,type:'jpeg',quality:90})}}
+await b.close()})()
