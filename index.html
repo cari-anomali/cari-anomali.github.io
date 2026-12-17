@@ -67,7 +67,7 @@ h1{font-size:clamp(23px,2.2vw,30px);line-height:1.08;letter-spacing:-.03em;font-
 </main>
 <script src="data.js"></script><script src="fig.js"></script>
 <script>
-const $=(s,r=document)=>r.querySelector(s),T={id:{ask:'Siapa salah?',all:'Semua kasus',fi:'Cerita fiksi',ev:'Bukti terakhir',me:'Menurutmu salah',nx:'Kasus berikutnya',done:'Semua kasus',first:'Suaramu tercatat.',tot:n=>n.toLocaleString('id-ID')+' suara',cp:'Tautan disalin',st:'Salah'},en:{ask:'Who is wrong?',all:'All cases',fi:'Fiction',ev:'Final evidence',me:'You blame',nx:'Next case',done:'All cases',first:'Your vote is in.',tot:n=>n.toLocaleString('en-US')+' votes',cp:'Link copied',st:'Guilty'}};
+const $=(s,r=document)=>r.querySelector(s),T={id:{ask:'Siapa salah?',all:'Semua kasus',fi:'Cerita fiksi',ev:'Bukti terakhir',me:'Menurutmu salah',nx:'Kasus berikutnya',done:'Semua kasus',first:'Pilihanmu disimpan.',tot:n=>n.toLocaleString('id-ID')+' suara',cp:'Tautan disalin',st:'Salah'},en:{ask:'Who is wrong?',all:'All cases',fi:'Fiction',ev:'Final evidence',me:'You blame',nx:'Next case',done:'All cases',first:'Your choice is saved.',tot:n=>n.toLocaleString('en-US')+' votes',cp:'Link copied',st:'Guilty'}};
 let L=SS.lang(),i=0;const app=$('#app'),A=$('#sa'),B=$('#sb');
 const byHash=()=>{const k=CASES.findIndex(c=>'#'+c.id===location.hash);return k};
 const start=()=>{const k=byHash();if(k>=0)return k;const u=CASES.findIndex(c=>!SS.mine(c.id));return u<0?0:u};

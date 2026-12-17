@@ -44,11 +44,13 @@ window.SS=(function(){
  let uid=g('ss-uid');if(!uid){uid=(self.crypto&&crypto.randomUUID)?crypto.randomUUID():'u'+Date.now()+Math.random().toString(36).slice(2);s('ss-uid',uid)}
  let votes={};try{votes=JSON.parse(g('ss-cache')||'{}')}catch(e){}
  const take=j=>{if(j&&j.ok&&j.votes){votes=j.votes;s('ss-cache',JSON.stringify(votes))}return votes};
+ const send=(id,v)=>fetch(CFG.api,{method:'POST',body:JSON.stringify({c:id,v:v,u:uid,test:/[?&]nt=1/.test(location.search)||!!g('vc-nt')})}).then(r=>r.json()).then(j=>{if(j&&j.ok)s('ss-p-'+id,'');return take(j)}).catch(()=>votes);
+ const flush=async()=>{for(const c of CASES)if(g('ss-p-'+c.id))await send(c.id,g('ss-p-'+c.id));return votes};
  return{
   mine:id=>g('ss-v-'+id),count:()=>CASES.filter(c=>g('ss-v-'+c.id)).length,
   lang:()=>/[?&]en\b/.test(location.search)?'en':(g('ss-l')||'id'),setLang:l=>s('ss-l',l),
   get:id=>votes[id]||null,
-  load:()=>CFG.api?fetch(CFG.api+'?nc='+Date.now()).then(r=>r.json()).then(take).catch(()=>votes):Promise.resolve(votes),
-  vote:(id,v)=>{s('ss-v-'+id,v);return CFG.api?fetch(CFG.api,{method:'POST',body:JSON.stringify({c:id,v:v,u:uid,test:/[?&]nt=1/.test(location.search)})}).then(r=>r.json()).then(take).catch(()=>votes):Promise.resolve(votes)},
+  load:()=>CFG.api?fetch(CFG.api+'?nc='+Date.now()).then(r=>r.json()).then(take).then(flush).catch(()=>votes):Promise.resolve(votes),
+  vote:(id,v)=>{s('ss-v-'+id,v);s('ss-p-'+id,v);return CFG.api?send(id,v):Promise.resolve(votes)},
   pct:id=>{const x=votes[id];if(!x)return null;const n=(x.a||0)+(x.b||0);return n?{a:Math.round(x.a*100/n),n:n}:null}};
 })();
