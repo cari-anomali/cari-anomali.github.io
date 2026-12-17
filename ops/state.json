@@ -1,0 +1,12 @@
+{
+ "project":"Siapa Salah ID","started":"2026-12-18","station":"siapasalah",
+ "goal":{"traffic":"2027-01-01 前驗證「你來判」有沒有流量；過關＝網站與 YT 每天各 ≥1,000 連續 7 天，或單片 ≥10,000","money":"過流量門檻後再定；導流終點創辦人尚未決定，先留空","stop":"兩週發滿 8 支後，5 支以上「選擇觀看」<50% 且改過開頭仍沒起色就停，寫進回報"},
+ "channel":{"name":"Siapa Salah ID","handle":"@siapasalahid","id":"UC67Ity-UlsosMbNOgxYJ0mg"},
+ "cases_done":["001 utang teman","002 mertua mengusir menantu","003 suami lembur","004 warisan","005 arisan"],
+ "shorts":[
+  {"d":"2026-12-18","id":"nGGhAdGhPVQ","case":"001","style":"A","style_note":"數字開場 50 juta","publish":"2026-12-18 00:37","music":"Hall of the Mountain King (CC BY)","music_confirmed":false,"views_24h":null,"views_7d":null},
+  {"d":"2026-12-18","id":"hP21oP3N6b0","case":"001","style":"B","style_note":"吼叫對話開場","publish":"2026-12-18 20:00 排定","music":"If I Had a Chicken","music_confirmed":false,"views_24h":null,"views_7d":null}],
+ "articles":[{"d":"2026-12-18","url":"/a/checklist-pinjam-uang-teman.html","topic":"pinjam uang ke teman","impr":null,"clicks":null,"pos":null,"tag":"⚪","debate":{"d":"2026-12-18","ais":["ChatGPT","Gemini","Grok"],"rounds":2,"idea":"實用型 8 cek＋評分＋借據產生器","killed":["婆媳心理分析：競爭大且需專業可信度","偵測伴侶聊天：鼓勵偷看手機"],"score":null}}],
+ "article_plan":["Ciri penipuan cinta online yang sering diabaikan","Teman tidak mau bayar utang? Ini langkahnya"],
+ "metrics":[],"gate":{"site_days":0,"yt_days":0,"best_video":0},"queue":["確認 A、B 兩支的音訊軌在編輯器看得到歌名"],"music_used":["Hall of the Mountain King","If I Had a Chicken"],"run":[],"log":[]
+}
