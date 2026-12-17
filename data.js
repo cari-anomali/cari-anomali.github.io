@@ -1,4 +1,4 @@
-window.CFG={api:"",yt:"https://www.youtube.com/@siapasalahid",site:"https://siapa-salah.github.io/"};
+window.CFG={api:"https://script.google.com/macros/s/AKfycbzNly0e02znMd_adVX4io6MJq2nGl4wVWWhT6NGLsjpvEbGnp8lmV3595ACpjmcxlp-7w/exec",yt:"https://www.youtube.com/@siapasalahid",site:"https://siapa-salah.github.io/"};
 window.CASES=[
 {id:"001",d:"2026-12-18",ic:"cash",n:"Rp50 juta",
  t:{id:"Pinjam 50 juta, ditagih malah marah",en:"Borrowed 50 million, then got angry"},
