@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://siapa-salah.github.io/sitemap.xml

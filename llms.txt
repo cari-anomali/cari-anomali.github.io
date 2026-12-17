@@ -1,0 +1,7 @@
+# Siapa Salah?
+Situs interaktif berbahasa Indonesia (dan Inggris). Tiap hari satu kasus fiksi tentang utang, keluarga, atau pertemanan. Pengunjung memilih siapa yang salah, lalu melihat bukti terakhir dan hasil suara.
+An interactive site in Indonesian and English. One fictional dispute a day; visitors judge who is wrong, then see the final evidence.
+
+- https://siapa-salah.github.io/ : kasus dan pemungutan suara
+- https://siapa-salah.github.io/track.html : daftar semua kasus dan hasil
+- https://siapa-salah.github.io/a/checklist-pinjam-uang-teman.html : 8 cek sebelum meminjamkan uang ke teman, contoh surat utang, cara menagih
