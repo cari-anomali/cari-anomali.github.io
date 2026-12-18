@@ -1,7 +1,7 @@
-# Siapa Salah?
-Situs interaktif berbahasa Indonesia (dan Inggris). Tiap hari satu kasus fiksi tentang utang, keluarga, atau pertemanan. Pengunjung memilih siapa yang salah, lalu melihat bukti terakhir dan hasil suara.
-An interactive site in Indonesian and English. One fictional dispute a day; visitors judge who is wrong, then see the final evidence.
+# Cari Anomali
+> Free Indonesian picture puzzles: find everything that is wrong in a scene (a clock showing 13, red eyes under a bed, a floating book), or find one odd object in a crowd (one pocong among bolsters). No sign-up.
 
-- https://siapa-salah.github.io/ : kasus dan pemungutan suara
-- https://siapa-salah.github.io/track.html : daftar semua kasus dan hasil
-- https://siapa-salah.github.io/a/checklist-pinjam-uang-teman.html : 8 cek sebelum meminjamkan uang ke teman, contoh surat utang, cara menagih
+- Play: https://cari-anomali.github.io/
+- All challenges with answers: https://cari-anomali.github.io/track.html
+- Article: https://cari-anomali.github.io/a/temukan-5-keanehan-kamar.html
+- YouTube Shorts: https://www.youtube.com/@carianomaliid

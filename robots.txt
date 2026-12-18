@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://siapa-salah.github.io/sitemap.xml
+Sitemap: https://cari-anomali.github.io/sitemap.xml
