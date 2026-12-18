@@ -1,48 +1,64 @@
 <!DOCTYPE html><meta charset="utf-8"><style>
-*{margin:0;box-sizing:border-box}body{width:720px;height:1280px;overflow:hidden;background:#1F3DE6;font-family:"Inter Display",Inter,sans-serif;font-weight:900;color:#fff;letter-spacing:-.04em}
-#r{position:absolute;inset:0;background:#D9142B}.g{position:absolute;bottom:-12px;width:560px;transform-origin:50% 100%}.g svg{display:block;width:100%}
-.b{position:absolute;white-space:nowrap;line-height:1}.card{background:#fff;color:#111;border:9px solid #111}.yl{background:#FFD400}
-#cap{position:absolute;left:0;right:0;top:100px;text-align:center;font-size:58px;line-height:1.04}#cap span{display:inline-block;background:#111;padding:10px 24px 18px;transform:rotate(-1.5deg)}
-#fx{position:absolute;left:20px;bottom:20px;font:700 22px Inter;letter-spacing:0;background:#111;padding:6px 12px}
-#dk{position:absolute;inset:0;background:#111}
-.bub{position:absolute;padding:20px 28px 28px;font-size:60px;line-height:1.02;text-align:center}
-.bub:after{content:"";position:absolute;bottom:-64px;border:32px solid transparent;border-top-color:#111}.bl:after{left:110px}.br:after{right:110px}
-.rc{width:560px;left:80px;top:190px;padding:34px 38px 40px;font:700 33px/1.35 Inter;letter-spacing:-.01em}.rc h3{font:900 60px/1 "Inter Display";letter-spacing:-.05em;margin-bottom:22px}.rc div{display:flex;justify-content:space-between;border-top:4px solid #111;padding:13px 0}.rc b{font-weight:900}
-</style><body><div id="r"></div><div class="g" id="d" style="left:-96px"></div><div class="g" id="n" style="right:-96px"></div><div id="dk"></div>
-<div class="b" id="num" style="left:360px;top:270px;font-size:190px"></div><div class="b" id="sub" style="left:360px;top:480px;font-size:74px"></div>
-<div class="bub card br" id="b1" style="right:34px;top:370px">Uangku<br>kapan?</div><div class="bub card yl bl" id="b2" style="left:34px;top:250px;font-size:74px">Kok<br>hitung-<br>hitungan?!</div>
-<div class="b card rc" id="rc"><h3>Rp50.000.000</h3><div><span>Untuk</span><b>Operasi</b></div><div id="l2"><span>Pasien</span><b id="ib">Ibu Rian</b></div><div id="l3"><span>Dibayar</span><b>Dimas</b></div></div>
-<div class="b card yl" id="q" style="left:360px;top:300px;font-size:100px;padding:16px 30px 28px"></div>
-<div class="b" id="nl" style="left:24px;top:560px;font-size:62px;background:#111;padding:12px 22px 20px">Dimas</div><div class="b" id="nr" style="right:24px;top:560px;font-size:62px;background:#111;padding:12px 22px 20px">Rian</div>
-<div id="cap"><span></span></div><div id="fx">Cerita fiksi</div>
-<script src="../site/fig.js"></script><script>
-const V=location.hash.slice(1)||'A',$=i=>document.getElementById(i),cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-cl(x),3),bk=x=>{x=cl(x);return 1+2.7*Math.pow(x-1,3)+1.7*Math.pow(x-1,2)};
-const DF={hair:"short",shirt:"#FFD400"},RF={hair:"short",shirt:"#fff",skin:"#B87848",hairc:"#3a2415"},C={};const F=(b,m,a)=>{const k=b.shirt+m+a;return C[k]||(C[k]=fig({...b,mood:m,arm:a}))};
-// 時間點：A 數字開場、B 對話開場；之後劇情相同
-const K=V==='A'?{num:[0,1.5],yr:[1.5,4.1],ask:4.1,yell:5.4,hate:7.6,dark:9.3,rc:9.9,l2:11.2,l3:12.5,q:14.2,end:17}:{yell0:[0,1.9],num:[1.9,3.3],yr:[3.3,5.5],ask:99,yell:99,hate:5.5,dark:7.2,rc:7.8,l2:9.1,l3:10.4,q:12.1,end:14.9};
-window.DUR=V==='A'?19.5:17.4;window.HITS=V==='A'?[0.02,1.5,4.1,5.4,7.6,9.9,11.2,12.5,14.2,17]:[0.02,1.9,3.3,5.5,7.8,9.1,10.4,12.1,14.9];
-const CAP=V==='A'?[[0,'Dipinjam sahabat.'],[1.5,'2 tahun.'],[4.1,'Ditagih baik-baik…'],[5.4,'Malah marah!'],[7.6,'Semua benci Dimas.'],[9.3,'Lalu muncul 1 struk.'],[11.2,'Tunggu…'],[12.5,'Uangnya untuk ibumu.'],[14.2,'']]:[[0,'Ditagih, malah marah.'],[1.9,'Dia pinjam 50 juta.'],[3.3,'2 tahun.'],[5.5,'Semua benci Dimas.'],[7.2,'Lalu muncul 1 struk.'],[9.1,'Tunggu…'],[10.4,'Uangnya untuk ibumu.'],[12.1,'']];
-const show=(e,a,b,t,rot=0,ctr=false)=>{const on=t>=a&&t<b,s=bk((t-a)/.28);e.style.opacity=on?1:0;e.style.transform=(ctr?'translateX(-50%) ':'')+`rotate(${rot}deg) scale(${a<=0?1+.35*(1-eo((t-a)/.3)):s})`};
-let pd='',pn='';
-window.setT=t=>{const y0=K.yell0&&t<K.yell0[1],yell=y0||(t>=K.yell&&t<K.hate),talk=Math.floor(t*9)%2,inq=t>=K.q,dark=t>=K.dark&&!inq;
- const dm=yell?(talk?'mad':'angry'):t>=K.hate&&t<K.dark?'sad':inq?'sad':t<K.ask?'smug':'calm',da=yell?'point':inq||t>=K.hate?'shrug':'cross';
- const rm=inq?'shock':t>=K.ask&&t<K.hate?(t<K.yell?(talk?'sad':'calm'):'sad'):t>=K.hate?'angry':yell?'sad':'calm',ra=t>=K.hate&&!inq?'point':inq?'shrug':'down';
- const a=F(DF,dm,da),b=F(RF,rm,ra);if(a!==pd)$('d').innerHTML=pd=a;if(b!==pn)$('n').innerHTML=pn=b;
- const br=Math.sin(t*4)*.008,hop=x=>Math.max(0,1-(t-x)*5);
- const dz=yell?1.14:1,nz=t>=K.hate&&t<K.dark?1.14:1;
- $('d').style.transform=`translateX(${yell?30+Math.sin(t*38)*5:0}px) scale(${dz+br},${dz-br})`;$('n').style.transform=`translateX(${yell?24:0}px) scaleX(-1) scale(${nz-br},${nz+br})`;
- $('d').style.zIndex=yell?2:1;$('n').style.zIndex=yell?1:2;
- let x=50;if(yell)x=68;if(t>=K.hate&&t<K.dark)x=50-34*eo((t-K.hate)/1.1);if(inq)x=50+Math.sin((t-K.q)*3.2)*9;
- $('r').style.clipPath=`polygon(0 0,${x+6}% 0,${x-6}% 100%,0 100%)`;
- $('dk').style.opacity=dark?1:0;$('dk').style.zIndex=3;
- const yr=t>=K.yr[0]&&t<K.yr[1];$('num').textContent=yr?Math.min(24,Math.floor((t-K.yr[0])/(K.yr[1]-K.yr[0]-.7)*24))+' bln':'50 juta';$('num').style.zIndex=5;$('sub').style.zIndex=5;
- show($('num'),yr?K.yr[0]:K.num[0],yr?K.yr[1]:K.num[1],t,-3,true);$('sub').textContent='Kembali: Rp0';show($('sub'),K.yr[0]+(V==='A'?1.3:.5),K.yr[1],t,-3,true);
- show($('b1'),K.ask,K.yell,t,2);if(y0)show($('b2'),0,K.yell0[1],t,-3);else show($('b2'),K.yell,K.hate,t,-3);
- for(const i of ['b1','b2','rc','q','nl','nr','cap','fx'])$(i).style.zIndex=6;
- const rs=eo((t-K.rc)/.5);$('rc').style.opacity=t>=K.rc&&t<K.q?1:0;$('rc').style.transform=`translateY(${(1-rs)*-700}px) rotate(-2deg) scale(${1+.04*cl((t-K.rc)/4)})`;
- $('l2').style.opacity=t>=K.l2?1:0;$('l3').style.opacity=t>=K.l3?1:0;$('ib').style.background=t>=K.l2?'#FFD400':'';$('ib').style.padding='0 10px';
- $('q').innerHTML=t>=K.end?'<span style="font-size:62px;line-height:1.08;display:block;text-align:center">Ketuk foto profil,<br>buka bukti terakhir</span>':'Siapa salah?';show($('q'),t>=K.end?K.end:K.q,99,t,-3,true);
- show($('nl'),K.q+.4,99,t,-3);show($('nr'),K.q+.7,99,t,3);
- let c='',c0=0;for(const [s,w] of CAP)if(t>=s){c=w;c0=s}$('cap').style.top=dark?'800px':'100px';$('cap').firstChild.textContent=c;$('cap').style.opacity=c?1:0;$('cap').style.transform=`scale(${1+.16*hop(c0)})`;
- const sh=yell?1:0;document.body.style.transform=sh?`translate(${Math.sin(t*61)*4}px,${Math.cos(t*53)*4}px)`:'';};
-setT(0);</script>
+*{margin:0;box-sizing:border-box}body{width:720px;height:1280px;overflow:hidden;background:#07080e;font-family:"Inter Display",Inter,sans-serif;font-weight:900;color:#fff;letter-spacing:-.04em}
+#top{position:absolute;left:0;right:0;top:0;height:170px;display:flex;align-items:center;padding:0 30px;gap:18px}
+#tl{font-size:60px;line-height:.95}#tl b{color:#ffd23f}
+#cd{margin-left:auto;width:130px;height:130px;border-radius:50%;background:#ff2a3c;display:grid;place-items:center;font-size:84px;font-variant-numeric:tabular-nums}
+#cam{position:absolute;left:0;top:170px;width:720px;height:960px;overflow:hidden}
+#sc{position:absolute;inset:0;transform-origin:50% 50%}
+#ov{position:absolute;inset:0;pointer-events:none}
+#bot{position:absolute;left:0;right:0;top:1130px;height:150px;padding:20px 30px;display:flex;flex-direction:column;gap:12px}
+#bar{height:22px;border-radius:11px;background:#1e2540;overflow:hidden}#bar i{display:block;height:100%;background:#ffd23f;width:100%}
+#bt{font-size:40px;text-align:center}#bt b{color:#ffd23f}
+.slam{position:absolute;left:0;right:0;text-align:center;line-height:.9;text-shadow:0 8px 0 #000,0 0 40px #000}
+#hook{top:420px;font-size:200px;color:#ffd23f}#hook small{display:block;font-size:84px;color:#fff;margin-top:10px}
+#flash{position:absolute;inset:0;background:#ff2a3c;opacity:0}
+#tu{top:520px;font-size:110px;color:#ff2a3c}
+#end{position:absolute;inset:0;background:#07080ef0;opacity:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;text-align:center}
+#end h2{font-size:96px;line-height:.95}#end h2 b{color:#ffd23f}
+#chips{display:flex;gap:12px}#chips span{width:84px;height:84px;border-radius:20px;background:#1e2540;display:grid;place-items:center;font-size:52px}
+#chips span.y{background:#ffd23f;color:#111}
+#end p{font:800 36px Inter;letter-spacing:-.02em;color:#c9cfe6;display:flex;align-items:center;gap:14px}
+#end p i{width:64px;height:64px;border-radius:50%;background:#ffd23f;display:grid;place-items:center}
+</style><body>
+<div id="top"><div id="tl"></div><div id="cd">10</div></div>
+<div id="cam"><div id="sc"></div><svg id="ov" viewBox="0 0 720 960"></svg></div>
+<div id="bot"><div id="bar"><i></i></div><div id="bt"></div></div>
+<div class="slam" id="hook"></div><div class="slam" id="tu">WAKTU HABIS!</div>
+<div id="flash"></div>
+<div id="end"></div>
+<script src="../site/scene.js"></script><script src="../site/data.js"></script><script>
+const V=location.hash.slice(1)||'A',$=id=>document.getElementById(id);
+const C={A:{p:'001',dur:20,cdS:1.6,cdN:10,rv:12.3,rvStep:.95,end:17.4,tl:'TEMUKAN<br><b>5 ANOMALI</b>',hook:'5<small>ANOMALI</small>',endH:'Kamu dapat<br><b>berapa?</b>',chips:['0','1','2','3','4','5']},
+ B:{p:'002',dur:18,cdS:1.5,cdN:8,rv:9.9,rvStep:0,end:14.2,tl:'CARI<br><b>1 POCONG</b>',hook:'1<small>POCONG · 34 GULING</small>',endH:'Ketemu<br><b>dalam 8 detik?</b>',chips:['YA','TIDAK']}}[V];
+const p=PUZ.find(x=>x.id===C.p),H=SCENE.hits(p);
+$('sc').innerHTML=SCENE.svg(p);$('tl').innerHTML=C.tl;$('hook').innerHTML=C.hook;
+$('end').innerHTML=`<h2>${C.endH}</h2><div id="chips">${C.chips.map((c,i)=>`<span class="${i===C.chips.length-1?'y':''}" style="${c.length>2?'width:auto;padding:0 26px':''}">${c}</span>`).join('')}</div><p>${V==='A'?'Tulis di komentar':'Tulis di komentar'}</p><p><i><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="3"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6" stroke-linecap="round"/></svg></i>Klik foto profil → main lagi</p>`;
+const gi=[...document.querySelectorAll('.gi')].map(e=>[e,e.getAttribute('transform')]);
+const hs=document.querySelector('.it-clock .hs');
+const EV=[[0,'slam']];for(let i=0;i<=C.cdN;i++)EV.push([C.cdS+i,i>=C.cdN-3?'tickhi':'tick']);EV.push([C.cdS+C.cdN,'buzz']);
+if(V==='A')H.forEach((h,i)=>EV.push([C.rv+i*C.rvStep,'ding']));else EV.push([C.rv,'boo']);EV.push([C.end,'end']);
+window.DUR=C.dur;window.EV=EV;
+const cl=(x,a,b)=>Math.max(a,Math.min(b,x)),ease=x=>1-Math.pow(1-cl(x,0,1),3);
+window.setT=t=>{
+ // hook slam
+ const hk=t<C.cdS?1:Math.max(0,1-(t-C.cdS)*4);$('hook').style.opacity=hk;$('hook').style.transform=`scale(${1.6-ease(t*3)*.6})`;
+ $('flash').style.opacity=Math.max(0,.6-t*2.5)+(t>C.cdS+C.cdN&&t<C.cdS+C.cdN+.3?.5:0);
+ // countdown
+ const left=cl(C.cdN-(t-C.cdS),0,C.cdN);$('cd').textContent=Math.ceil(left);$('cd').style.transform=`scale(${1+.15*Math.max(0,1-((t-C.cdS)%1)*4)*(t>C.cdS&&left>0?1:0)})`;
+ $('cd').style.background=left<=3?'#ff2a3c':'#2c4fa8';$('bar').firstChild.style.width=(left/C.cdN*100)+'%';
+ const tu=t>C.cdS+C.cdN&&t<C.rv;$('tu').style.opacity=tu?1:0;$('tu').style.transform=`scale(${tu?1.2-ease((t-C.cdS-C.cdN)*4)*.2:1})`;
+ // camera
+ let z=1+.06*cl((t-C.cdS)/C.cdN,0,1),ox=0,oy=0;
+ if(V==='B'&&t>C.rv){const k=ease((t-C.rv)*1.6),h=H[0];z=1+1.3*k;ox=(360-h[0])*k;oy=(480-h[1])*k}
+ $('sc').style.transform=`translate(${ox*z}px,${oy*z}px) scale(${z})`;$('ov').style.transform=$('sc').style.transform;$('ov').style.transformOrigin='50% 50%';
+ $('sc').style.filter=(V==='A'&&Math.floor(t*10)%37===5)?'brightness(.55)':'none';
+ if(hs)hs.setAttribute('transform',`rotate(${Math.floor(t)*6})`);
+ gi.forEach(([e,b],i)=>e.setAttribute('transform',b+` rotate(${(Math.sin(t*2+i)*4).toFixed(2)})`));
+ if(V==='B'){document.querySelectorAll('.gi:not(.odd)').forEach(e=>e.style.opacity=t>C.rv?Math.max(.15,1-(t-C.rv)*2):1)}
+ // reveal circles
+ let ov='',found=0;H.forEach((h,i)=>{const s=V==='A'?C.rv+i*C.rvStep:C.rv;if(t>=s){found++;const k=ease((t-s)*4);ov+=`<circle cx="${h[0]}" cy="${h[1]}" r="${h[2]*(1.6-.6*k)}" fill="none" stroke="#ff2a3c" stroke-width="9" opacity="${k}"/><circle cx="${h[0]+h[2]*.75}" cy="${h[1]-h[2]*.75}" r="26" fill="#ff2a3c" opacity="${k}"/><text x="${h[0]+h[2]*.75}" y="${h[1]-h[2]*.75+11}" text-anchor="middle" font-size="32" font-weight="900" fill="#fff" opacity="${k}" font-family="Inter">${V==='A'?i+1:'!'}</text>`}});$('ov').innerHTML=ov;
+ $('bt').innerHTML=t<C.rv?(V==='A'?'⏱ <b>'+Math.ceil(left)+'</b> detik':'⏱ <b>'+Math.ceil(left)+'</b> detik'):(V==='A'?'<b>'+found+'</b> / 5':'<b>DI SINI!</b>');
+ $('end').style.opacity=cl((t-C.end)*3,0,1);
+};
+setT(0);
+</script></body>

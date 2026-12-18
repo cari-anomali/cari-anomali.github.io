@@ -1,8 +1,18 @@
-<!DOCTYPE html><meta charset="utf-8"><style>*{margin:0;box-sizing:border-box}body{font-family:"Inter Display",Inter,sans-serif;font-weight:900;overflow:hidden}.w{position:relative;overflow:hidden;background:#1F3DE6}.r{position:absolute;inset:0;background:#D9142B}.g{position:absolute}.g svg{display:block;width:100%}.q{position:absolute;background:#FFD400;color:#111;border:solid #111;line-height:1;letter-spacing:-.05em;white-space:nowrap}</style><body><script src="../site/fig.js"></script><script>
-const D=fig({hair:"short",shirt:"#FFD400",mood:"angry",arm:"down"}),R=fig({hair:"short",shirt:"#fff",mood:"shock",arm:"down",skin:"#B87848",hairc:"#3a2415"}),k=location.hash.slice(1);
-const box=(w,h,s,cut,q,qs)=>`<div class="w" style="width:${w}px;height:${h}px"><div class="r" style="clip-path:polygon(0 0,${50+cut}% 0,${50-cut}% 100%,0 100%)"></div><div class="g" style="${s[0]}">${D}</div><div class="g" style="${s[1]};transform:scaleX(-1)">${R}</div><div class="q" style="${qs}">${q}</div></div>`;
-document.body.innerHTML=k==='avatar'?box(800,800,['width:640px;left:-84px;top:100px','width:640px;right:-84px;top:100px'],5,'?','left:50%;top:72%;transform:translate(-50%,-50%) rotate(-8deg);font-size:270px;padding:4px 40px 20px;border-width:20px')
-:k==='banner'?box(2048,1152,['width:700px;left:270px;top:400px','width:700px;right:270px;top:400px'],2.5,'Siapa Salah?','left:50%;top:49%;transform:translate(-50%,-50%) rotate(-3deg);font-size:96px;padding:20px 30px 28px;border-width:11px')
-:k==='icon'?box(192,192,['width:154px;left:-20px;top:24px','width:154px;right:-20px;top:24px'],5,'?','left:50%;top:72%;transform:translate(-50%,-50%) rotate(-8deg);font-size:70px;padding:1px 11px 5px;border-width:6px')
-:box(1200,630,['width:520px;left:-10px;top:60px','width:520px;right:-10px;top:60px'],4,'Siapa Salah?','left:50%;top:74%;transform:translate(-50%,-50%) rotate(-4deg);font-size:118px;padding:22px 36px 32px;border-width:13px');
-</script>
+<!DOCTYPE html><meta charset="utf-8"><style>*{margin:0}body{background:#07080e;font-family:Inter;overflow:hidden}#c{position:relative;overflow:hidden}</style><body><div id="c"></div><script src="../site/scene.js"></script><script src="../site/data.js"></script><script>
+const k=location.hash.slice(1),c=document.getElementById('c');
+// magnifier with eye: wild avatar
+const mag=(s)=>`<svg viewBox="0 0 800 800" width="${s}" height="${s}"><defs><radialGradient id="bg" cx="50%" cy="40%"><stop offset="0" stop-color="#2a1a3e"/><stop offset="1" stop-color="#07080e"/></radialGradient><radialGradient id="ir" cx="50%" cy="50%"><stop offset="0" stop-color="#ff6a3c"/><stop offset=".6" stop-color="#ff2a3c"/><stop offset="1" stop-color="#7a0a18"/></radialGradient></defs><rect width="800" height="800" fill="url(#bg)"/>
+${[...Array(14)].map((_,i)=>{const a=i/14*Math.PI*2;return `<path d="M400 360 L${400+Math.cos(a)*600} ${360+Math.sin(a)*600} L${400+Math.cos(a+.12)*600} ${360+Math.sin(a+.12)*600}Z" fill="#ffd23f" opacity=".07"/>`}).join('')}
+<path d="M540 500 L700 660" stroke="#ffd23f" stroke-width="86" stroke-linecap="round"/><path d="M540 500 L700 660" stroke="#b88a10" stroke-width="86" stroke-linecap="round" stroke-dasharray="1 150"/>
+<circle cx="360" cy="340" r="230" fill="#ffd23f"/><circle cx="360" cy="340" r="188" fill="#f4efe2"/>
+<ellipse cx="360" cy="340" rx="160" ry="104" fill="#fff"/><circle cx="380" cy="340" r="84" fill="url(#ir)"/><circle cx="380" cy="340" r="38" fill="#07080e"/><circle cx="352" cy="312" r="16" fill="#fff"/>
+${[...Array(7)].map((_,i)=>`<path d="M${230+i*44} ${250-Math.sin(i/6*Math.PI)*20} l-6 -34" stroke="#07080e" stroke-width="9" stroke-linecap="round"/>`).join('')}
+<path d="M200 340 Q360 200 520 340" fill="none" stroke="#07080e" stroke-width="14"/><path d="M200 340 Q360 460 520 340" fill="none" stroke="#07080e" stroke-width="8"/>
+<path d="M150 560 l30 30 m0 -30 l-30 30" stroke="#ff2a3c" stroke-width="16" stroke-linecap="round"/><path d="M600 150 l26 26 m0 -26 l-26 26" stroke="#ff2a3c" stroke-width="14" stroke-linecap="round"/></svg>`;
+if(k==='avatar'||k==='icon'){const s=k==='avatar'?800:192;c.style.cssText=`width:${s}px;height:${s}px`;c.innerHTML=mag(s)}
+else{const [w,h]=k==='banner'?[2048,1152]:[1200,630];c.style.cssText=`width:${w}px;height:${h}px;background:#07080e`;
+ const n=k==='banner'?6:4,tw=k==='banner'?250:200;
+ let tiles='';[0,1,2,3,4,5].slice(0,n).forEach((i,j)=>{const p=PUZ[i];tiles+=`<div style="position:absolute;left:${(w-n*tw-(n-1)*18)/2+j*(tw+18)}px;top:${k==='banner'?330:250}px;width:${tw}px;height:${tw*4/3}px;border-radius:18px;overflow:hidden;transform:rotate(${(j%2?3:-3)}deg);box-shadow:0 0 0 5px ${j%2?'#ffd23f':'#ff2a3c'}">${SCENE.svg(p)}</div>`});
+ const fs=k==='banner'?130:96;if(k==='banner')tiles+=`<div style="position:absolute;left:0;right:0;top:420px;height:330px;background:linear-gradient(#07080e00,#07080ef0 20%,#07080ef0 80%,#07080e00)"></div>`;
+ c.innerHTML=`${tiles}<div style="position:absolute;left:0;right:0;top:${k==='banner'?470:40}px;text-align:center;font:900 ${fs}px/1 Inter;letter-spacing:-.05em;color:#fff">CARI <span style="color:#ffd23f">ANOMALI</span></div><div style="position:absolute;left:0;right:0;top:${k==='banner'?620:150}px;text-align:center;font:900 ${fs*.36}px Inter;color:#ff2a3c">ADA YANG ANEH? · 3… 2… 1…</div>`}
+</script></body>
