@@ -1,9 +1,9 @@
 <!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><base href="/"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Cari Anomali — Temukan yang aneh dalam gambar</title>
-<meta name="description" content="Tantangan gambar 3D: temukan pocong, kuntilanak dan keanehan di kuburan, rumah sakit, dapur, kelas dan kamar mandi, cari 3 perbedaan, cari bebek yang beda. Gratis, tanpa daftar, langsung main.">
+<title>Game Horor Cari Anomali Gratis di HP Tanpa Download – Cari Anomali</title>
+<meta name="description" content="Game horor cari anomali gratis di browser HP, tanpa download dan tanpa login. Temukan 5 kejanggalan dan hantu Indonesia (pocong, kuntilanak) sebelum waktu habis, lalu masuk papan skor.">
 <link rel="icon" href="icon.png">
 <meta property="og:title" content="Cari Anomali — Bisa temukan semuanya?"><meta property="og:description" content="Temukan semua keanehan. Hitung waktumu."><meta property="og:image" content="https://cari-anomali.github.io/og.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Cari Anomali","url":"https://cari-anomali.github.io/","inLanguage":"id"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Cari Anomali","url":"https://cari-anomali.github.io/","inLanguage":"id"},{"@type":"VideoGame","name":"Cari Anomali","url":"https://cari-anomali.github.io/","inLanguage":"id","genre":["Horror","Puzzle","Hidden object"],"gamePlatform":["Web browser","Android","iOS"],"playMode":"SinglePlayer","applicationCategory":"Game","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"IDR"},"description":"Temukan 5 kejanggalan dan hantu Indonesia di ruangan 3D sebelum waktu habis. Tanpa download, tanpa login."},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Apakah Cari Anomali harus diunduh?","acceptedAnswer":{"@type":"Answer","text":"Tidak. Cari Anomali dimainkan langsung di browser HP atau komputer, gratis dan tanpa login."}},{"@type":"Question","name":"Berapa lama waktu untuk setiap tantangan?","acceptedAnswer":{"@type":"Answer","text":"Tergantung level: 20 sampai 30 detik untuk mencari keanehan, dan lebih singkat untuk mencari satu yang berbeda."}},{"@type":"Question","name":"Hantu apa saja yang ada di game ini?","acceptedAnswer":{"@type":"Answer","text":"Pocong dan kuntilanak, di kuburan, rumah sakit, dapur, kelas, dan kamar mandi. Pemain bisa memilih tema hantu berikutnya lewat voting."}}]}]}</script>
 <style>
 *{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
 :root{--y:#ffd23f;--r:#ff2a3c;--bg:#07080e;--p:#141a2c}
@@ -97,13 +97,13 @@ footer .go{background:var(--y);color:#111}
 <footer><button id="hint">💡 <span id="ht">Petunjuk</span></button><button id="give">👁 <span id="gt">Lihat jawaban</span></button><button class="go" id="next">▶ <span id="nt">Berikutnya</span></button></footer>
 </div>
 <div id="toast"></div><div id="flash"></div>
-<section class="vh"><h1>Cari Anomali: tes ketelitian mata</h1><p>Setiap gambar punya beberapa hal yang tidak masuk akal: jam dengan angka 13, mata merah di jendela, buku melayang, bayangan yang salah. Ketuk semua keanehan secepat mungkin. Ada juga tantangan mencari satu pocong di antara puluhan guling dan satu mata di antara telur.</p><p><a href="track.html">Daftar semua tantangan</a> · <a href="a/temukan-5-keanehan-kamar.html">Bisakah kamu menemukan 5 keanehan?</a> · <a href="privacy.html">Privasi</a></p></section>
+<section class="vh"><h1>Game horor cari anomali gratis di HP, tanpa download</h1><p>Temukan 5 kejanggalan dan hantu Indonesia (pocong, kuntilanak) di kuburan, rumah sakit, dapur, kelas, dan kamar mandi sebelum waktu habis. Ada juga tantangan mencari 3 perbedaan dan mencari 1 yang berbeda. Tanpa login, ada papan skor.</p><p><a href="track.html">Daftar tantangan dan rekor</a> · <a href="a/game-anomali-di-hp-tanpa-download.html">Game anomali apa yang bisa dimainkan di HP tanpa download?</a> · <a href="a/temukan-5-keanehan-kamar.html">Bisakah kamu menemukan 5 keanehan?</a> · <a href="privacy.html">Privasi</a></p></section>
 <script src="beta/scene.js"></script><script src="beta/data.js"></script><script>
 const LB=CFG.lb||'';let DEV=ST.get('dev');if(!DEV){DEV=Math.random().toString(36).slice(2,10)+Date.now().toString(36);ST.set('dev',DEV)}
 let L=ST.get('lang')||((navigator.language||'').startsWith('id')?'id':'en'),T=TX[L],cur,H,fd,t0,tick,over;
 const $=id=>document.getElementById(id);
 let AC;function beep(f,d,type){try{AC=AC||new AudioContext();const o=AC.createOscillator(),g=AC.createGain();o.type=type||'square';o.frequency.value=f;g.gain.setValueAtTime(.12,AC.currentTime);g.gain.exponentialRampToValueAtTime(.001,AC.currentTime+d);o.connect(g).connect(AC.destination);o.start();o.stop(AC.currentTime+d)}catch(e){}}
-function lim(p){if(p.type==='diff')return 50;if(p.kind==='grid'||p.type==='grid')return [0,30,25,20,20][p.lv]||20;return [0,60,50,40,35][p.lv]||40}
+function lim(p){if(p.type==='diff')return [0,25,22,20,18][p.lv]||20;if(p.kind==='grid'||p.type==='grid')return [0,15,12,10,10][p.lv]||10;return [0,30,25,22,20][p.lv]||22}
 function fms(ms){return (ms/1000).toFixed(1)+'s'}
 // ---- sound engine (procedural, no files) ----
 const AU={on:ST.get('snd')!==false,m:null,t:null};
