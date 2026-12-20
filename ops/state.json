@@ -1,8 +1,46 @@
-{"project":"Cari Anomali","prev":"Siapa Salah (stopped 2026-12-19: A 427 views/26h, B 95/6h)","site":"https://cari-anomali.github.io/","channel":"@siapasalahid -> rename to Cari Anomali (@carianomaliid)","channel_id":"UC67Ity-UlsosMbNOgxYJ0mg",
-"goal":"single Short >= 10,000 views within 14 days (28 Shorts by 2027-01-02)",
-"stop_rule":"28 Shorts with none >=10k AND viewed-vs-swiped <60% AND avg % viewed <75% -> stop; any >=10k -> keep formula; metrics ok but no 10k -> extend 14 days",
-"puzzles":6,"shorts":[{"id":"A","puzzle":"001","title":"5 ANOMALI kamar jam 3 pagi","status":"made"},{"id":"B","puzzle":"002","title":"Cari 1 pocong di antara 34 guling","status":"made"}],
-"articles":["a/temukan-5-keanehan-kamar.html"],
-"mix":"40% horror anomaly rooms / 30% find-the-odd grids / 20% creatures / 10% number-logic traps; vary mechanism every Short (find, odd-one, door choice, shadow, true/false)",
-"red_lines":"no gore, no real ghost claims, no religious rituals/symbols, no kids characters, cartoon/geometric only, not made for kids",
-"counter_station":"siapasalah (kept)","music_confirmed":[]}
+{
+ "project": "Cari Anomali",
+ "prev": "Siapa Salah (stopped 2026-12-19: A 427 views/26h, B 95/6h)",
+ "site": "https://cari-anomali.github.io/",
+ "channel": "@siapasalahid -> rename to Cari Anomali (@carianomaliid)",
+ "channel_id": "UC67Ity-UlsosMbNOgxYJ0mg",
+ "goal": "single Short >= 10,000 views within 14 days (28 Shorts by 2027-01-02)",
+ "stop_rule": "28 Shorts with none >=10k AND viewed-vs-swiped <60% AND avg % viewed <75% -> stop; any >=10k -> keep formula; metrics ok but no 10k -> extend 14 days",
+ "puzzles": 6,
+ "shorts": [
+  {
+   "id": "A",
+   "yt": "4t6u3qD2wcQ",
+   "puzzle": "001",
+   "status": "public 2026-12-19",
+   "views_20261220_0900": 1154
+  },
+  {
+   "id": "B",
+   "yt": "FlMkTayT3Rw",
+   "puzzle": "002",
+   "status": "public 2026-12-19 19:00",
+   "views_20261220_0900": 1107
+  }
+ ],
+ "articles": [
+  "a/temukan-5-keanehan-kamar.html"
+ ],
+ "mix": "40% horror anomaly rooms / 30% find-the-odd grids / 20% creatures / 10% number-logic traps; vary mechanism every Short (find, odd-one, door choice, shadow, true/false)",
+ "red_lines": "no gore, no real ghost claims, no religious rituals/symbols, no kids characters, cartoon/geometric only, not made for kids",
+ "counter_station": "siapasalah (kept)",
+ "music_confirmed": [
+  {
+   "id": "A",
+   "yt": "4t6u3qD2wcQ",
+   "song": "Statement",
+   "d": "2026-12-20"
+  },
+  {
+   "id": "B",
+   "yt": "FlMkTayT3Rw",
+   "song": "If I Had a Chicken",
+   "d": "2026-12-20"
+  }
+ ]
+}
