@@ -1,5 +1,9 @@
 # Cari Anomali 營運
 
+## V3（2026-12-21）
+- 每次跑排程先照 `ops/EVOLVE.md` 的逼問題目樹回答（數字來自「Cari Anomali 排行榜」試算表的 Scores／Stats／Votes 與 YouTube），一次只改一件事，並在 `ops/adr/` 寫決策紀錄。
+- 遊戲已有：陰森音樂、限時倒數、免登入排行榜、事件量測、一鍵難度＋主題投票（後端 ops/leader.gs）。主題票最多的先做新場景。
+
 ## V2（2026-12-20 起，使用者確認上線）
 - 新題一律用 **Blender 3D**，不再出平面 SVG 題，**不再出抱枕（guling）題**。
   - 工具：`pip install --break-system-packages bpy`（5.3，Cycles CPU，EEVEE 在雲端不能用）。
