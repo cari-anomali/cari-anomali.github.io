@@ -1,5 +1,10 @@
 window.CFG={site:"https://cari-anomali.github.io/",yt:"https://www.youtube.com/@carianomaliid"};
 window.PUZ=[
+{"id":"019","type":"pic","kind":"room","lv":1,"src":"img/r-kubur.jpg","t":{"id":"Kuburan malam Jumat","en":"The cemetery on Thursday night"},"hits":[[274,471,95],[172,600,61],[545,417,34],[627,290,94],[373,400,91]]},
+{"id":"020","type":"pic","kind":"grid","lv":2,"src":"img/g-pocong.jpg","t":{"id":"Satu pocong membuka mata","en":"One pocong with open eyes"},"hits":[[532,593,72]]},
+{"id":"021","type":"pic","kind":"room","lv":2,"src":"img/r-rs.jpg","t":{"id":"Kamar rumah sakit jam 3","en":"The 3 AM hospital room"},"hits":[[343,554,45],[482,549,95],[235,549,53],[211,236,69],[77,453,95]]},
+{"id":"022","type":"diff","kind":"diff","lv":2,"a":"img/d-rs-a.jpg","b":"img/d-rs-b.jpg","t":{"id":"3 perbedaan di rumah sakit","en":"3 differences: hospital"},"hits":[[387,177,75],[431,26,35],[323,400,58]]},
+{"id":"023","type":"diff","kind":"diff","lv":3,"a":"img/d-kubur-a.jpg","b":"img/d-kubur-b.jpg","t":{"id":"3 perbedaan di kuburan","en":"3 differences: cemetery"},"hits":[[386,227,64],[321,348,34],[181,276,34]]},
 {"id":"011","type":"pic","kind":"room","lv":1,"src":"img/r-dapur.jpg","t":{"id":"Dapur jam 2 pagi","en":"The 2 AM kitchen"},"hits":[[488,340,57],[288,383,67],[631,344,67],[132,263,73],[325,602,51]]},
 {"id":"012","type":"diff","kind":"diff","lv":1,"a":"img/d-dapur-a.jpg","b":"img/d-dapur-b.jpg","t":{"id":"3 perbedaan di dapur","en":"3 differences: kitchen"},"hits":[[57,240,75],[252,90,45],[463,396,71]]},
 {"id":"013","type":"pic","kind":"grid","lv":1,"src":"img/g-bebek.jpg","t":{"id":"Bebek yang menghadap lain","en":"The duck facing the other way"},"hits":[[493,526,72]]},
