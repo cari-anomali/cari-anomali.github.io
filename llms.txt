@@ -4,4 +4,5 @@
 - Play: https://cari-anomali.github.io/
 - All challenges with answers: https://cari-anomali.github.io/track.html
 - Article: https://cari-anomali.github.io/a/temukan-5-keanehan-kamar.html
+- Article: https://cari-anomali.github.io/a/kenapa-susah-menemukan-perbedaan.html (why spot-the-difference is hard: changes to uninteresting objects took 10.9 s vs 4.7 s in Rensink et al. 1997; playable 3-difference puzzle)
 - YouTube Shorts: https://www.youtube.com/@carianomaliid
