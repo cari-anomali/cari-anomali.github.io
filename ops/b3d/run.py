@@ -6,13 +6,15 @@ import bpy
 a=sys.argv[sys.argv.index('--')+1:]
 name,S,diff,out,smp=a[0],[x for x in a[1].split(',') if x],[x for x in a[2].split(',') if x],a[3],int(a[4])
 res=a[5] if len(a)>5 else ''
-if name.startswith('grid'):
+if name.startswith('gpoc'):
+    _,c,rr,ox,oy,seed=name.split(':');scenes.grid_pocong(int(c),int(rr),(int(ox),int(oy)),int(seed))
+elif name.startswith('grid'):
     _,kind,c,r,ox,oy,seed=name.split(':');scenes.grid3d(kind,int(c),int(r),(int(ox),int(oy)),int(seed))
 else:
     scenes.APPLY['on']=not (len(a)>6 and a[6]=='base')
     getattr(scenes,name)(S,diff)
 if res:
     w,h,lens=res.split('x');sc=bpy.context.scene;sc.render.resolution_x=int(w);sc.render.resolution_y=int(h);sc.camera.data.lens=float(lens)
-h=hits(maxr=72 if name.startswith('grid') else 120);render(out,smp)
+h=hits(maxr=72 if name.startswith(('grid','gpoc')) else 120);render(out,smp)
 json.dump(h,open(out.rsplit('.',1)[0]+'.json','w'))
 print('HITS',h)

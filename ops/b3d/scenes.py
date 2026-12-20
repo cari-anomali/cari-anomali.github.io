@@ -349,3 +349,149 @@ def grid3d(kind, cols, rows, odd, seed=1, S=(), diff=()):
                     sandal(x - .2, y, True); sandal(x + .2, y, not isO)
     lights(warm=(1, .9, .8), warm_loc=(0, -2, 6), warm_e=1800, moon=1.2, world=.3)
     _grid_cam(cols, rows, sx, sy)
+
+# ---------------- HORROR PACK ----------------
+def kunti(x, y, z=0, h=1.8, rz=0, face=(0, -1)):
+    D = (232, 230, 224); HAIR = (10, 9, 12); SK = (214, 208, 200)
+    cone((x, y, z + h * .33), .42, .2, h * .66, D, v=12)
+    ball((x, y, z + h * .78), .2, D, sc=(1.3, 1, 1))
+    ball((x, y, z + h * .9), .16, SK)
+    fx, fy = face
+    box((x + fx * .1, y + fy * .1, z + h * .76), (.36 if fy else .14, .14 if fy else .36, .5), HAIR, bev=.03)
+    box((x - fx * .05, y - fy * .05, z + h * .74), (.34, .3, .7), HAIR, bev=.04)
+    for d in (-.28, .28):
+        box((x + (d if fy else fx * .2), y + (fy * .2 if fy else d), z + h * .62), (.08, .08, .55), D, rot=(0, (12 if d > 0 else -12) if fy else 0, 0), bev=.02)
+
+def tomb(x, y, c=(120, 120, 118), tilt=0, zf=0):
+    box((x, y, .06), (.7, 1.3, .12), (70, 66, 60), bev=.02)
+    box((x, y + .5, .45 + zf), (.5, .1, .7), c, rot=(tilt, 0, 0), bev=.04)
+    box((x, y + .5, .62 + zf), (.3, .11, .06), (60, 58, 56), bev=0)
+
+def tree(x, y, s=1, hole_eyes=False):
+    T = (54, 40, 32); L = (20, 44, 30)
+    cyl((x, y, 1.3 * s), .32 * s, 2.6 * s, T, v=10)
+    for a, b, c in ((0, 0, 3.0), (.6, .3, 2.7), (-.6, -.2, 2.8), (.2, -.6, 3.1), (-.3, .5, 3.3)):
+        ball((x + a * s, y + b * s, c * s), .8 * s, L, sub=1)
+    box((x + .7 * s, y, 2.2 * s), (1.2 * s, .14, .14), T, rot=(0, -20, 0), bev=0)
+    if hole_eyes:
+        with tag('treeeyes'):
+            ball((x - .02, y - .31 * s, 1.2 * s), .16, (4, 4, 6), sc=(1, .3, 1.4))
+            eyes(x - .02, y - .36 * s, 1.25 * s, gap=.1, r=.035)
+
+KUBUR_A = ['pocong', 'kunti', 'treeeyes', 'nisan', 'hand']
+def kuburan(S=(), diff=()):
+    reset()
+    box((0, 0, -.1), (6, 6, .2), (36, 50, 34), bev=0, rough=.95)
+    for i in range(14):
+        box((-3 + i * .46, 2.95, .6), (.05, .05, 1.2), (60, 50, 44), bev=0); box((-2.95, -3 + i * .46, .6), (.05, .05, 1.2), (60, 50, 44), bev=0)
+    box((0, 2.95, 1.05), (6, .05, .06), (60, 50, 44), bev=0); box((-2.95, 0, 1.05), (.05, 6, .06), (60, 50, 44), bev=0)
+    box((0, 2.95, .4), (6, .05, .06), (60, 50, 44), bev=0); box((-2.95, 0, .4), (.05, 6, .06), (60, 50, 44), bev=0)
+    # path
+    box((1.6, 0, .005), (.8, 6, .01), (90, 80, 66), bev=0)
+    pos = [(-2.0, 1.4), (-.9, 1.4), (-.6, -2.2), (-2.0, -.4), (-.9, -.4), (.2, -.4), (-2.0, -2.2), (-.9, -2.2)]
+    for i, (x, y) in enumerate(pos):
+        if i == 4 and 'nisan' in S:
+            with tag('nisan'): tomb(x, y, zf=1.2, tilt=-25)
+        else:
+            with dtag('t%d' % i, diff):
+                tomb(x, y, c=(120, 120, 118) if not on('t%d' % i, diff) else (150, 110, 80), tilt=8 if i == 6 else 0)
+    if 'hand' in S:
+        with tag('hand'):
+            hand((-.9, -1.75, .1), k=2.0)
+    tree(.7, 2.3, 1, hole_eyes='treeeyes' in S)
+    if 'kunti' in S:
+        with tag('kunti'):
+            kunti(1.35, 2.2, 2.05, h=1.3, face=(0, -1))
+    if 'pocong' in S:
+        with tag('pocong'):
+            pocong(-1.45, 1.75, 0, h=1.5)
+    # lamp post + flowers
+    cyl((2.5, -2.3, 1.2), .05, 2.4, (40, 40, 44), metal=.5)
+    ball((2.5, -2.3, 2.45), .16, (255, 220, 150), emit=6)
+    with dtag('flower', diff):
+        for d in (-.12, 0, .12): ball((.2 + d, -.95, .2), .07, (230, 60, 90) if not on('flower', diff) else (240, 220, 60))
+    with dtag('candle', diff):
+        cyl((-2.0, -.95, .2), .05, .2, CREAM); ball((-2.0, -.95, .34), .04, (255, 170, 60) if not on('candle', diff) else (80, 160, 255), emit=8)
+    lights(warm=(1, .75, .5), warm_loc=(2.5, -2.3, 2.3), warm_e=320, moon=1.6, world=.1)
+    bpy.context.scene.world.node_tree.nodes['Background'].inputs['Color'].default_value = (.02, .05, .06, 1)
+    camera(loc=(6.4, -7.4, 6.0), look=(-.2, .1, .9), lens=43)
+
+RS_A = ['kunti', 'clock', 'wheel', 'hand', 'door']
+def rumahsakit(S=(), diff=()):
+    reset()
+    room(wall=(170, 196, 186), wall2=(150, 178, 168), floor=(176, 180, 176), tiles=(8, (150, 156, 152)))
+    box((0, 2.98, .5), (6, .02, 1.0), (110, 150, 140), bev=0); box((-2.98, 0, .5), (.02, 6, 1.0), (100, 140, 130), bev=0)
+    # two beds
+    for i, x in enumerate((-1.7, .6)):
+        box((x, 1.6, .55), (1.0, 2.0, .2), (230, 232, 236))
+        box((x, 1.6, .7), (.95, 1.9, .12), (240, 244, 248))
+        box((x, 2.45, .82), (.7, .3, .14), (250, 250, 252), bev=.05)
+        for dx in (-.45, .45):
+            for dy in (.7, 2.5):
+                box((x + dx, dy, .25), (.05, .05, .5), (160, 164, 170), bev=0, metal=.5)
+        box((x, 2.62, .9), (1.0, .06, .7), (160, 164, 170), metal=.5)
+    # body under sheet on bed 2
+    with dtag('sheet', diff):
+        ball((.6, 1.4, .85), .4, (180, 200, 220) if not on('sheet', diff) else (230, 190, 120), sc=(1, 2.2, .4))
+    # IV pole
+    cyl((1.4, 2.2, 1.0), .02, 2.0, (180, 180, 186), metal=.6); box((1.4, 2.2, 1.9), (.18, .05, .3), (200, 230, 240))
+    # curtain between beds (rail + cloth) with kunti feet
+    box((-.55, 1.6, 3.0), (.04, 2.4, .04), (180, 180, 186), bev=0)
+    with dtag('curtain', diff): box((-.55, 1.6, 1.62), (.03, 2.2, 2.7), (120, 170, 190) if not on('curtain', diff) else (200, 140, 170), bev=0)
+    if 'kunti' in S:
+        with tag('kunti'):
+            for dy in (-.12, .12):
+                box((-.36, .7 + dy, .07), (.34, .14, .1), (214, 208, 200), bev=.03)
+            box((-.47, .7, .3), (.3, .7, .5), (232, 230, 224), bev=.03)
+    # wheelchair
+    wz = 1.3 if 'wheel' in S else 0
+    with tag('wheel' if 'wheel' in S else None):
+        for dy in (-.3, .3):
+            cyl((2.2, -.9 + dy, .35 + wz), .33, .04, (50, 50, 56), rot=(90, 0, 0), v=20)
+        box((2.2, -.9, .55 + wz), (.55, .55, .06), (40, 90, 160)); box((2.45, -.9, .85 + wz), (.06, .55, .6), (40, 90, 160))
+    # hand under bed 1
+    if 'hand' in S:
+        with tag('hand'): hand((-1.7, .42, .05), k=2.0)
+    # clock + door on left wall
+    with tag('clock' if 'clock' in S else None):
+        clock_left(1.5, 3.0, '13' if 'clock' in S else '12')
+    box((-2.98, -.5, 1.1), (.05, 1.1, 2.2), (90, 100, 110))
+    if 'door' in S:
+        with tag('door'):
+            box((-2.955, -.5, 1.1), (.02, .95, 2.08), (3, 3, 6), bev=0)
+            eyes(-2.93, -.5, 1.6, face='x', gap=.14, r=.05)
+    else:
+        box((-2.955, -.5, 1.1), (.03, .95, 2.08), (130, 140, 150))
+    box((-2.9, -.5, 2.4), (.05, .5, .15), (40, 200, 90), emit=3)
+    box((1.2, 2.97, 2.4), (1.1, .04, .9), (60, 70, 80)); box((1.2, 2.94, 2.4), (.95, .02, .75), (14, 22, 44), emit=.5)
+    ball((1.45, 2.92, 2.6), .1, (230, 235, 250), emit=4)
+    with dtag('sign', diff):
+        box((-1.0, 2.96, 3.1), (.9, .03, .32), (200, 40, 40) if not on('sign', diff) else (40, 120, 200)); text((-1.0, 2.94, 3.1), 'ICU', WHITE, size=.2)
+    with dtag('chair2', diff):
+        cc = (150, 110, 80) if not on('chair2', diff) else (200, 60, 60)
+        box((1.2, -1.6, .45), (.5, .5, .05), cc); box((1.2, -1.38, .75), (.5, .05, .6), cc)
+    for dx in (-.2, .2):
+        for dy in (-.2, .2): box((1.2 + dx, -1.6 + dy, .22), (.04, .04, .44), (70, 70, 76), bev=0)
+    with dtag('cab', diff):
+        box((-1.7, 2.7, .4), (.5, .4, .8), (220, 222, 226) if not on('cab', diff) else (240, 200, 90))
+    lights(warm=(.8, 1, .9), warm_loc=(0, 0, 3.6), warm_e=380, moon=.4, world=.06)
+    camera(loc=(6.6, -7.6, 5.7), look=(-.1, .5, 1.25), lens=46)
+
+def grid_pocong(cols, rows, odd, seed=1):
+    reset(); random.seed(seed)
+    box((0, 0, -.05), (60, 60, .1), (28, 34, 30), bev=0)
+    sx, sy = 1.0, 1.15
+    for j in range(rows):
+        for i in range(cols):
+            x = (i - (cols - 1) / 2) * sx + random.uniform(-.08, .08); y = ((rows - 1) / 2 - j) * sy + random.uniform(-.06, .06)
+            isO = (i, j) == tuple(odd); C = (226, 222, 212)
+            with tag('odd' if isO else None):
+                box((x, y, .45), (.42, .38, .9), C, bev=.12)
+                ball((x, y, .98), .22, C, sc=(1, 1, 1.1)); cone((x, y, 1.18), .09, 0, .14, C)
+                cyl((x, y, .78), .23, .05, (180, 174, 160), v=12)
+                ball((x, y - .16, .98), .14, (60, 58, 70), sc=(1, .45, 1.1))
+                if isO: eyes(x, y - .25, 1.0, gap=.1, r=.035, e=8)
+                else:
+                    for d in (-.05, .05): box((x + d, y - .235, 1.0), (.06, .01, .012), (20, 20, 24), bev=0)
+    lights(warm=(.8, 1, .85), warm_loc=(0, -2, 6), warm_e=900, moon=1.0, world=.15)
+    _grid_cam(cols, rows, sx, sy)
