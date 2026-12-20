@@ -25,17 +25,19 @@ function hits(p){if(p.type==='grid'){const g=gridPos(p);return [g.odd]}
  return p.items.filter(i=>i.a).map(i=>{const h=I[i.k].hit,s=i.s||1;return [i.x+h[0]*s,i.y+h[1]*s,Math.max(46,h[2]*s)]})}
 // grid: find one odd object among many
 function rnd(seed){let x=seed;return()=>{x=(x*16807)%2147483647;return x/2147483647}}
-function gridPos(p){const r=rnd(p.seed||7),W=720,H=960,cw=W/p.cols,ch=H/p.rows,L=[];let odd;
- for(let y=0;y<p.rows;y++)for(let x=0;x<p.cols;x++){const cx=cw*(x+.5)+(r()-.5)*cw*.3,cy=ch*(y+.5)+(r()-.5)*ch*.25,rot=(r()-.5)*70,isO=x===p.odd[0]&&y===p.odd[1];L.push({cx,cy,rot,o:isO});if(isO)odd=[cx,cy,58]}
- return {L,odd}}
+function gridPos(p){const r=rnd(p.seed||7),W=720,H=960,cw=W/p.cols,ch=H/p.rows,L=[];let odd;const sc=Math.min(1,cw/96,ch/150);
+ for(let y=0;y<p.rows;y++)for(let x=0;x<p.cols;x++){const cx=cw*(x+.5)+(r()-.5)*cw*.3,cy=ch*(y+.5)+(r()-.5)*ch*.25,rot=(r()-.5)*70,isO=x===p.odd[0]&&y===p.odd[1];L.push({cx,cy,rot,o:isO});if(isO)odd=[cx,cy,Math.max(40,62*sc)]}
+ return {L,odd,sc}}
 const G={
 guling:o=>`<rect x="-26" y="-62" width="52" height="124" rx="26" fill="#eeeae0"/><rect x="-26" y="-40" width="52" height="7" fill="#b9b2a2"/><rect x="-26" y="33" width="52" height="7" fill="#b9b2a2"/><rect x="-26" y="-62" width="18" height="124" rx="9" fill="#fff" opacity=".5"/>`,
 pocong:o=>`<rect x="-26" y="-52" width="52" height="114" rx="26" fill="#eeeae0"/><path d="M-10 -52 L0 -74 L10 -52Z" fill="#eeeae0"/><rect x="-14" y="-58" width="28" height="7" fill="#b9b2a2"/><rect x="-26" y="33" width="52" height="7" fill="#b9b2a2"/><ellipse cy="-24" rx="15" ry="17" fill="#3b3a46"/><circle cx="-6" cy="-26" r="3.2" fill="#fff"/><circle cx="6" cy="-26" r="3.2" fill="#fff"/>`,
 egg:o=>`<ellipse rx="40" ry="52" fill="#f3ead6"/><ellipse cx="-12" cy="-16" rx="10" ry="16" fill="#fff" opacity=".6"/>`,
+guling3:o=>`<rect x="-26" y="-62" width="52" height="124" rx="26" fill="#eeeae0"/><rect x="-26" y="-40" width="52" height="7" fill="#b9b2a2"/><rect x="-26" y="-3" width="52" height="7" fill="#b9b2a2"/><rect x="-26" y="33" width="52" height="7" fill="#b9b2a2"/><rect x="-26" y="-62" width="18" height="124" rx="9" fill="#fff" opacity=".5"/>`,
+eggcrack:o=>`<ellipse rx="40" ry="52" fill="#f3ead6"/><ellipse cx="-12" cy="-16" rx="10" ry="16" fill="#fff" opacity=".6"/><path d="M6 -30 l8 10 l-6 8 l8 10" stroke="#6b5a44" stroke-width="3" fill="none" stroke-linecap="round"/>`,
 eye:o=>`<ellipse rx="40" ry="52" fill="#f3ead6"/><circle cy="4" r="13" fill="#8a6a52"/><circle cy="4" r="6" fill="${P.ink}"/><circle cx="-4" cy="0" r="2.5" fill="#fff"/>`
 };
 function grid(p,o){const g=gridPos(p);let s=`<rect width="720" height="960" fill="#121726"/>`;
- for(const c of g.L)s+=`<g class="gi${c.o?' odd':''}" transform="translate(${c.cx.toFixed(1)} ${c.cy.toFixed(1)}) rotate(${c.rot.toFixed(1)})">${(c.o?G[p.oddk]:G[p.base])()}</g>`;
+ for(const c of g.L)s+=`<g class="gi${c.o?' odd':''}" transform="translate(${c.cx.toFixed(1)} ${c.cy.toFixed(1)}) rotate(${c.rot.toFixed(1)}) scale(${g.sc.toFixed(3)})">${(c.o?G[p.oddk]:G[p.base])()}</g>`;
  return s}
 function svg(p,o){o=o||{};return `<svg viewBox="0 0 720 960" xmlns="http://www.w3.org/2000/svg" font-family="Inter,system-ui,sans-serif" style="display:block;width:100%;height:100%">${p.type==='grid'?grid(p,o):room(p,o)}</svg>`}
 window.SCENE={svg,hits,P};

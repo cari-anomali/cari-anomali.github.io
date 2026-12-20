@@ -11,7 +11,11 @@ window.PUZ=[
 {id:"005",type:"room",lv:3,t:{id:"Kamar nenek",en:"Grandma's room"},items:[
  {k:"rug",x:330,y:890},{k:"window",x:170,y:240},{k:"picture",x:450,y:170,a:1},{k:"calendar",x:630,y:140,a:1},
  {k:"steps",x:430,y:420,a:1},{k:"bed",x:270,y:720,s:.78},{k:"chair",x:590,y:790,s:.85,a:1}]},
-{id:"006",type:"grid",lv:3,t:{id:"Pocong yang paling pintar sembunyi",en:"The best hiding pocong"},cols:6,rows:8,odd:[4,1],seed:29,base:"guling",oddk:"pocong"}
+{id:"006",type:"grid",lv:3,t:{id:"Pocong yang paling pintar sembunyi",en:"The best hiding pocong"},cols:6,rows:8,odd:[4,1],seed:29,base:"guling",oddk:"pocong"},
+{id:"007",type:"grid",lv:2,t:{id:"Guling dengan 3 tali",en:"The bolster with 3 ties"},cols:6,rows:8,odd:[2,5],seed:41,base:"guling",oddk:"guling3"},
+{id:"008",type:"grid",lv:3,t:{id:"Telur yang retak",en:"The cracked egg"},cols:7,rows:9,odd:[5,2],seed:13,base:"egg",oddk:"eggcrack"},
+{id:"009",type:"grid",lv:3,t:{id:"1 pocong di antara 63 guling",en:"1 pocong among 63 bolsters"},cols:8,rows:8,odd:[6,6],seed:77,base:"guling",oddk:"pocong"},
+{id:"010",type:"grid",lv:4,t:{id:"Hanya 1% bisa: guling 3 tali",en:"Only 1%: the 3-tie bolster"},cols:9,rows:12,odd:[1,8],seed:91,base:"guling",oddk:"guling3"}
 ];
 window.TX={
 id:{find:"Cari",found:"Ketemu",time:"Waktu",hint:"Petunjuk",next:"Berikutnya",again:"Ulang",share:"Bagikan",all:"Semua tantangan",done:"Semua ketemu!",sec:"detik",tap:"Ketuk yang aneh",give:"Lihat jawaban",lv:"Level",best:"Rekor",copied:"Link disalin",privacy:"Privasi",solved:"Selesai",open:"Main"},
