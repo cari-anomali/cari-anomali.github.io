@@ -21,7 +21,7 @@ rug:{hit:[0,0,0],f:()=>`<ellipse rx="200" ry="40" fill="#7a2c3a"/><ellipse rx="1
 function room(p,o){o=o||{};let s=`<defs><radialGradient id="vg" cx="50%" cy="45%" r="70%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity=".75"/></radialGradient><pattern id="wp" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="${P.wall}"/><rect width="30" height="60" fill="${P.wall2}"/></pattern></defs><rect width="720" height="640" fill="url(#wp)"/><rect y="600" width="720" height="24" fill="${P.wood2}"/><rect y="624" width="720" height="336" fill="${P.floor}"/>${[0,1,2,3,4,5,6,7].map(i=>`<line x1="${i*103}" y1="624" x2="${i*160-200}" y2="960" stroke="${P.floor2}" stroke-width="6"/>`).join('')}`;
  for(const it of p.items){const d=I[it.k];s+=`<g class="it it-${it.k}" transform="translate(${it.x} ${it.y}) scale(${it.s||1})">${d.f(it.a?1:0)}</g>`}
  return s+`<rect width="720" height="960" fill="url(#vg)" pointer-events="none"/>`}
-function hits(p){if(p.type==='grid'){const g=gridPos(p);return [g.odd]}
+function hits(p){if(p.type==='pic')return p.hits.map(h=>h.slice());if(p.type==='diff')return p.hits.map(h=>[h[0],h[1]+480,h[2]]);if(p.type==='grid'){const g=gridPos(p);return [g.odd]}
  return p.items.filter(i=>i.a).map(i=>{const h=I[i.k].hit,s=i.s||1;return [i.x+h[0]*s,i.y+h[1]*s,Math.max(46,h[2]*s)]})}
 // grid: find one odd object among many
 function rnd(seed){let x=seed;return()=>{x=(x*16807)%2147483647;return x/2147483647}}
@@ -39,6 +39,8 @@ eye:o=>`<ellipse rx="40" ry="52" fill="#f3ead6"/><circle cy="4" r="13" fill="#8a
 function grid(p,o){const g=gridPos(p);let s=`<rect width="720" height="960" fill="#121726"/>`;
  for(const c of g.L)s+=`<g class="gi${c.o?' odd':''}" transform="translate(${c.cx.toFixed(1)} ${c.cy.toFixed(1)}) rotate(${c.rot.toFixed(1)}) scale(${g.sc.toFixed(3)})">${(c.o?G[p.oddk]:G[p.base])()}</g>`;
  return s}
-function svg(p,o){o=o||{};return `<svg viewBox="0 0 720 960" xmlns="http://www.w3.org/2000/svg" font-family="Inter,system-ui,sans-serif" style="display:block;width:100%;height:100%">${p.type==='grid'?grid(p,o):room(p,o)}</svg>`}
+function pic(p){return `<rect width="720" height="960" fill="#0b0d16"/><image href="${p.src}" width="720" height="960" preserveAspectRatio="none"/>`}
+function dif(p){return `<rect width="720" height="960" fill="#0b0d16"/><image href="${p.a}" width="720" height="480" preserveAspectRatio="none"/><image href="${p.b}" y="480" width="720" height="480" preserveAspectRatio="none"/><rect y="477" width="720" height="6" fill="#ffd23f"/><g font-family="Inter,system-ui,sans-serif" font-weight="900" font-size="26"><rect x="12" y="436" width="44" height="34" rx="8" fill="#000a"/><text x="34" y="462" text-anchor="middle" fill="#fff">A</text><rect x="12" y="492" width="44" height="34" rx="8" fill="#000a"/><text x="34" y="518" text-anchor="middle" fill="#ffd23f">B</text></g>`}
+function svg(p,o){o=o||{};const b=p.type==='pic'?pic(p):p.type==='diff'?dif(p):p.type==='grid'?grid(p,o):room(p,o);return `<svg viewBox="0 0 720 960" xmlns="http://www.w3.org/2000/svg" font-family="Inter,system-ui,sans-serif" style="display:block;width:100%;height:100%">${b}</svg>`}
 window.SCENE={svg,hits,P};
 })();

@@ -1,5 +1,13 @@
 window.CFG={site:"https://cari-anomali.github.io/",yt:"https://www.youtube.com/@carianomaliid"};
 window.PUZ=[
+{"id":"011","type":"pic","kind":"room","lv":1,"src":"img/r-dapur.jpg","t":{"id":"Dapur jam 2 pagi","en":"The 2 AM kitchen"},"hits":[[488,340,57],[288,383,67],[631,344,67],[132,263,73],[325,602,51]]},
+{"id":"012","type":"diff","kind":"diff","lv":1,"a":"img/d-dapur-a.jpg","b":"img/d-dapur-b.jpg","t":{"id":"3 perbedaan di dapur","en":"3 differences: kitchen"},"hits":[[57,240,75],[252,90,45],[463,396,71]]},
+{"id":"013","type":"pic","kind":"grid","lv":1,"src":"img/g-bebek.jpg","t":{"id":"Bebek yang menghadap lain","en":"The duck facing the other way"},"hits":[[493,526,72]]},
+{"id":"014","type":"pic","kind":"room","lv":2,"src":"img/r-kelas.jpg","t":{"id":"Kelas kosong sepulang sekolah","en":"The empty classroom"},"hits":[[486,311,61],[647,318,55],[84,329,53],[422,607,110],[135,414,101]]},
+{"id":"015","type":"diff","kind":"diff","lv":2,"a":"img/d-kelas-a.jpg","b":"img/d-kelas-b.jpg","t":{"id":"3 perbedaan di kelas","en":"3 differences: classroom"},"hits":[[465,132,38],[444,224,34],[411,377,67]]},
+{"id":"016","type":"pic","kind":"room","lv":3,"src":"img/r-mandi.jpg","t":{"id":"Kamar mandi tengah malam","en":"The midnight bathroom"},"hits":[[357,424,110],[351,326,40],[476,621,57],[70,328,49],[507,326,110]]},
+{"id":"017","type":"diff","kind":"diff","lv":3,"a":"img/d-mandi-a.jpg","b":"img/d-mandi-b.jpg","t":{"id":"3 perbedaan di kamar mandi","en":"3 differences: bathroom"},"hits":[[589,373,63],[675,231,75],[455,117,34]]},
+{"id":"018","type":"pic","kind":"grid","lv":4,"src":"img/g-sandal.jpg","t":{"id":"Hanya 1% bisa: 2 sandal kiri","en":"Only 1%: two left sandals"},"hits":[[264,414,72]]},
 {id:"001",type:"room",lv:1,t:{id:"Kamar jam 3 pagi",en:"The 3 AM bedroom"},items:[
  {k:"rug",x:360,y:880},{k:"window",x:520,y:230,a:1},{k:"clock",x:150,y:130,a:1},{k:"picture",x:320,y:150},{k:"calendar",x:662,y:96},
  {k:"shelf",x:200,y:420,a:1},{k:"bed",x:360,y:700,s:.85,a:1},{k:"lamp",x:632,y:740,s:.9,a:1},{k:"plant",x:70,y:840,s:.85}]},
@@ -11,10 +19,7 @@ window.PUZ=[
 {id:"005",type:"room",lv:3,t:{id:"Kamar nenek",en:"Grandma's room"},items:[
  {k:"rug",x:330,y:890},{k:"window",x:170,y:240},{k:"picture",x:450,y:170,a:1},{k:"calendar",x:630,y:140,a:1},
  {k:"steps",x:430,y:420,a:1},{k:"bed",x:270,y:720,s:.78},{k:"chair",x:590,y:790,s:.85,a:1}]},
-{id:"006",type:"grid",lv:3,t:{id:"Pocong yang paling pintar sembunyi",en:"The best hiding pocong"},cols:6,rows:8,odd:[4,1],seed:29,base:"guling",oddk:"pocong"},
-{id:"007",type:"grid",lv:2,t:{id:"Guling dengan 3 tali",en:"The bolster with 3 ties"},cols:6,rows:8,odd:[2,5],seed:41,base:"guling",oddk:"guling3"},
 {id:"008",type:"grid",lv:3,t:{id:"Telur yang retak",en:"The cracked egg"},cols:7,rows:9,odd:[5,2],seed:13,base:"egg",oddk:"eggcrack"},
-{id:"009",type:"grid",lv:3,t:{id:"1 pocong di antara 63 guling",en:"1 pocong among 63 bolsters"},cols:8,rows:8,odd:[6,6],seed:77,base:"guling",oddk:"pocong"},
 {id:"010",type:"grid",lv:4,t:{id:"Hanya 1% bisa: guling 3 tali",en:"Only 1%: the 3-tie bolster"},cols:9,rows:12,odd:[1,8],seed:91,base:"guling",oddk:"guling3"}
 ];
 window.TX={
