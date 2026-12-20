@@ -6,25 +6,102 @@
  "channel_id": "UC67Ity-UlsosMbNOgxYJ0mg",
  "goal": "single Short >= 10,000 views within 14 days (28 Shorts by 2027-01-02)",
  "stop_rule": "28 Shorts with none >=10k AND viewed-vs-swiped <60% AND avg % viewed <75% -> stop; any >=10k -> keep formula; metrics ok but no 10k -> extend 14 days",
- "puzzles": 6,
+ "puzzles": 26,
  "shorts": [
   {
    "id": "A",
    "yt": "4t6u3qD2wcQ",
+   "d": "2026-12-19",
    "puzzle": "001",
+   "topic": "Temukan 5 anomali (kamar)",
    "status": "public 2026-12-19",
-   "views_20261220_0900": 1154
+   "views_20261220_0900": 1154,
+   "views_20261221_0140": 1486,
+   "chose_pct": 51.5
   },
   {
    "id": "B",
    "yt": "FlMkTayT3Rw",
+   "d": "2026-12-19",
    "puzzle": "002",
+   "topic": "1 pocong di antara 34 guling",
    "status": "public 2026-12-19 19:00",
-   "views_20261220_0900": 1107
+   "views_20261220_0900": 1107,
+   "views_20261221_0140": 1109,
+   "chose_pct": 24.2
+  },
+  {
+   "id": "C",
+   "yt": "zocyWlSVxxI",
+   "d": "2026-12-20",
+   "topic": "5 LEVEL hanya 1% lolos LV5",
+   "style_note": "levels: LV1-5, 3.5s->1.5s",
+   "file": "vid/cari-anomali-C.mp4",
+   "status": "public 2026-12-20",
+   "views_20261221_0140": 1148,
+   "chose_pct": 34.5,
+   "avg_pct": null,
+   "comments": 0,
+   "music": "full waveform in editor (song name not read)"
+  },
+  {
+   "id": "D",
+   "yt": "27HLrKoG424",
+   "d": "2026-12-20",
+   "topic": "Ikuti pocongnya! A/B/C 14 kali tukar",
+   "style_note": "cups: pocong under cup, 14 swaps",
+   "file": "vid/cari-anomali-D.mp4",
+   "status": "public 2026-12-20 19:00",
+   "views_20261221_0140": 1157,
+   "chose_pct": 59.1,
+   "avg_pct": 81.8,
+   "comments": 3,
+   "music": "full waveform in editor (song name not read)"
   }
  ],
  "articles": [
-  "a/temukan-5-keanehan-kamar.html"
+  {
+   "url": "a/temukan-5-keanehan-kamar.html",
+   "d": "2026-12-19",
+   "kw": "tes ketelitian 5 keanehan",
+   "fix_20261221": "scene used PUZ[0] (now a pic puzzle) -> blank image; fixed to puzzle 001"
+  },
+  {
+   "url": "a/kenapa-susah-menemukan-perbedaan.html",
+   "d": "2026-12-21",
+   "for_day": "2026-12-20 (late, 22:00 run)",
+   "kw": "kenapa susah menemukan perbedaan",
+   "puzzle": "022 (playable inline)",
+   "debate": {
+    "d": "2026-12-21",
+    "ais": [
+     "ChatGPT",
+     "Gemini"
+    ],
+    "missing": "Grok (x.com/i/grok free tier limit reached)",
+    "rounds": 2,
+    "idea": "Changes on uninteresting objects found slower: 10.9 s vs 4.7 s (Rensink, O'Regan & Clark 1997 flicker, 10 observers); word cue removes gap; tip = check boring objects (labelled as our suggestion)",
+    "killed": [
+     "Gemini: Shorts swiping = free flicker paradigm (no study; Zebracat stats not primary)",
+     "ChatGPT: hints = search strategy (Rensink 1997 already shows cue speeds up; not new alone)",
+     "Claude draft: 'edge of picture' wording (study is about interest, not screen position; both AIs flagged)"
+    ],
+    "score": {
+     "ChatGPT": {
+      "orig": 8,
+      "verif": 9,
+      "search": 8,
+      "track": 9
+     },
+     "Gemini": {
+      "orig": 6,
+      "verif": 6,
+      "search": 7,
+      "track": 8
+     }
+    }
+   }
+  }
  ],
  "mix": "40% horror anomaly rooms / 30% find-the-odd grids / 20% creatures / 10% number-logic traps; vary mechanism every Short (find, odd-one, door choice, shadow, true/false)",
  "red_lines": "no gore, no real ghost claims, no religious rituals/symbols, no kids characters, cartoon/geometric only, not made for kids",
@@ -41,6 +118,100 @@
    "yt": "FlMkTayT3Rw",
    "song": "If I Had a Chicken",
    "d": "2026-12-20"
+  },
+  {
+   "id": "C",
+   "yt": "zocyWlSVxxI",
+   "song": null,
+   "d": "2026-12-21",
+   "note": "editor shows full-length music waveform"
+  },
+  {
+   "id": "D",
+   "yt": "27HLrKoG424",
+   "song": null,
+   "d": "2026-12-21",
+   "note": "editor shows full-length music waveform"
+  }
+ ],
+ "metrics": {
+  "2026-12-21T01:40+08": {
+   "yt_views": {
+    "4t6u3qD2wcQ": 1486,
+    "FlMkTayT3Rw": 1109,
+    "zocyWlSVxxI": 1148,
+    "27HLrKoG424": 1157
+   },
+   "chose_pct": {
+    "4t6u3qD2wcQ": 51.5,
+    "FlMkTayT3Rw": 24.2,
+    "zocyWlSVxxI": 34.5,
+    "27HLrKoG424": 59.1
+   },
+   "avg_pct": {
+    "27HLrKoG424": 81.8,
+    "others": null
+   },
+   "channel_chose_pct_28d": 34.3,
+   "channel_views_28d": 4109,
+   "subs": 6,
+   "comments": {
+    "27HLrKoG424": 3,
+    "others": 0
+   },
+   "site_visits": {
+    "2026-12-18": 19,
+    "2026-12-19": 30,
+    "2026-12-20": 5,
+    "2026-12-21": 1
+   },
+   "search_console": {
+    "asof": "2026-12-18",
+    "clicks": 0,
+    "impr": 0
+   }
+  }
+ },
+ "interactions": [
+  {
+   "d": "2026-12-20",
+   "src": "YT 27HLrKoG424",
+   "who": "@agustinwandasari2748",
+   "text": "Aku bener udh pilih a..."
+  },
+  {
+   "d": "2026-12-20",
+   "src": "YT 27HLrKoG424",
+   "who": "@AnthoKiswah",
+   "text": "a. b. c. a"
+  },
+  {
+   "d": "2026-12-20",
+   "src": "YT 27HLrKoG424",
+   "who": "@SeikaChi",
+   "text": "EZ"
+  }
+ ],
+ "queue": [
+  {
+   "what": "ops/levels.html and ops/cups.html are NOT in the repo (12/20 videos C/D were rendered in another session); rebuild or upload them before next Shorts",
+   "since": "2026-12-21"
+  }
+ ],
+ "run": {
+  "2026-12-20": {
+   "puzzles": "019-023 added (pre-schedule session)",
+   "shorts": "C zocyWlSVxxI + D 27HLrKoG424 public, music ok",
+   "seo": "missing at 12:00 (schedule created 13:15); added in 22:00 run (fired 01:33 12/21)",
+   "result": "success after late run"
+  }
+ },
+ "log": [
+  {
+   "d": "2026-12-21",
+   "done": "metrics, music check C/D, SEO article + fix old article blank scene",
+   "stuck": "Grok free limit; Studio channel identity was switched by other concurrent routines (retry via Studio account menu worked)",
+   "fix": "cups chose_pct 59.1% best, levels 34.5%, guling 24.2%: lean to cups/follow format"
   }
  ]
 }
