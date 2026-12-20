@@ -1,8 +1,8 @@
 # Cari Anomali
-> Free Indonesian picture puzzles: find everything that is wrong in a scene (a clock showing 13, red eyes under a bed, a floating book), or find one odd object in a crowd (one pocong among bolsters). No sign-up.
+> Free Indonesian horror anomaly game in the mobile browser, no download and no sign-up: find 5 anomalies and Indonesian ghosts (pocong, kuntilanak) in 3D rooms (cemetery, hospital, kitchen, classroom, bathroom) before time runs out, spot 3 differences, or find one odd object. Leaderboard without login.
 
 - Play: https://cari-anomali.github.io/
 - All challenges with answers: https://cari-anomali.github.io/track.html
+- Article: Which anomaly games can you play on a phone without downloading? https://cari-anomali.github.io/a/game-anomali-di-hp-tanpa-download.html
 - Article: https://cari-anomali.github.io/a/temukan-5-keanehan-kamar.html
-- Article: https://cari-anomali.github.io/a/kenapa-susah-menemukan-perbedaan.html (why spot-the-difference is hard: changes to uninteresting objects took 10.9 s vs 4.7 s in Rensink et al. 1997; playable 3-difference puzzle)
 - YouTube Shorts: https://www.youtube.com/@carianomaliid
