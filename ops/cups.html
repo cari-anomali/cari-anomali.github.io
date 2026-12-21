@@ -1,0 +1,71 @@
+<!DOCTYPE html><meta charset="utf-8"><style>
+*{margin:0;box-sizing:border-box}body{width:720px;height:1280px;overflow:hidden;background:#07080e;font-family:"Inter Display",Inter,sans-serif;font-weight:900;color:#fff;letter-spacing:-.03em}
+#top{position:absolute;left:0;right:0;top:0;height:170px;display:flex;align-items:center;padding:0 34px}
+#tl{font-size:58px;line-height:.95}#tl b{color:#ffd23f}
+#sp{margin-left:auto;min-width:110px;height:84px;border-radius:20px;background:#1e2540;display:grid;place-items:center;font-size:52px;padding:0 18px}
+#stage{position:absolute;left:0;top:170px;width:720px;height:960px;background:radial-gradient(ellipse at 50% 62%,#1c2340 0,#0d1120 60%,#07080e 100%)}
+svg{position:absolute;inset:0}
+.slam{position:absolute;left:0;right:0;text-align:center;line-height:.95;text-shadow:0 8px 0 #000,0 0 40px #000}
+#hook{top:215px;font-size:150px;color:#ffd23f}#hook small{display:block;font-size:56px;color:#fff;margin-top:14px}
+#cnt{top:300px;font-size:260px;color:#ff2a3c}
+#q{top:1010px;font-size:64px}
+#end{position:absolute;inset:0;background:#07080ef2;opacity:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;text-align:center}
+#end h2{font-size:100px;line-height:.98}#end h2 b{color:#ffd23f}
+#chips{display:flex;gap:18px}#chips span{width:120px;height:120px;border-radius:26px;background:#1e2540;display:grid;place-items:center;font-size:72px;border:4px solid #ffd23f55}
+#end p{font:800 40px Inter;letter-spacing:-.02em;color:#c9cfe6;display:flex;align-items:center;gap:14px}
+#end p i{width:64px;height:64px;border-radius:50%;background:#ffd23f;display:grid;place-items:center}
+#swc{position:absolute;left:0;right:0;top:1150px;text-align:center;font-size:44px;color:#c9cfe6}#swc b{color:#ffd23f}
+</style><body>
+<div id="top"><div id="tl">IKUTI<br><b>POCONG</b></div><div id="sp">x1</div></div>
+<div id="stage"><svg viewBox="0 0 720 960" id="sv"></svg></div>
+<div class="slam" id="hook"></div><div class="slam" id="cnt"></div><div class="slam" id="q">Di mana dia?</div>
+<div id="swc"></div>
+<div id="end"></div>
+<script>
+// CFG via hash: #<name>  — swap list SW (pairs of slot indexes), start slot S0
+const CFGS={
+ E:{S0:0,N:16,d0:.62,d1:.2,seed:1221,hook:'IKUTI!<small>16 kali tukar · makin cepat</small>',cup:'#2fa36b',cupD:'#1c6b45'},
+ D:{S0:1,N:14,d0:.6,d1:.24,seed:1220,hook:'IKUTI!<small>Mata jangan lepas 👀</small>',cup:'#e2473a',cupD:'#a32a22'}
+};
+const V=location.hash.slice(1)||'E',C=CFGS[V],$=id=>document.getElementById(id);
+let s=C.seed;const rnd=()=>(s=(s*16807)%2147483647)/2147483647;
+const SW=[];for(let i=0;i<C.N;i++){let a=Math.floor(rnd()*3),b=(a+1+Math.floor(rnd()*2))%3;SW.push([a,b])}
+// slot of each cup over time; pocong is under cup 'P' which starts at slot S0
+let slot=[0,1,2];const P=C.S0;const T0=2.7;let t=T0;const SWT=[];
+SW.forEach(([a,b],i)=>{const d=C.d0+(C.d1-C.d0)*i/(C.N-1);SWT.push([t,d,a,b]);t+=d+.05});
+const TS=t+.3, TC=TS+.5, TB=TC+3, TE=TB+.4, DUR=+(TE+5.2).toFixed(2);
+// final answer
+(function(){let sl=[0,1,2];SW.forEach(([a,b])=>{const ca=sl.indexOf(a),cb=sl.indexOf(b);sl[ca]=b;sl[cb]=a});window.ANS='ABC'[sl[P]]})();
+const EV=[[0,'slam']];SWT.forEach(([t0])=>EV.push([t0,'tick']));
+for(let k=0;k<3;k++)EV.push([TC+k,k==2?'tickhi':'tick']);EV.push([TB,'buzz']);EV.push([TE,'end']);
+window.DUR=DUR;window.EV=EV;
+const X=[150,360,570],Y=640;
+const cupSVG=(x,y,sc,lift)=>`<g transform="translate(${x},${y-lift}) scale(${sc})"><path d="M-78,0 L-62,-170 Q0,-186 62,-170 L78,0 Q0,16 -78,0Z" fill="${C.cup}"/><path d="M-78,0 Q0,16 78,0 L78,10 Q0,28 -78,10Z" fill="${C.cupD}"/><path d="M-46,-150 L-54,-20" stroke="#ffffff55" stroke-width="14" stroke-linecap="round"/><ellipse cx="0" cy="-172" rx="62" ry="12" fill="${C.cupD}"/></g>`;
+const pocSVG=(x,y,sc)=>`<g transform="translate(${x},${y}) scale(${sc})"><path d="M0,-200 L-10,-178 L10,-178Z" fill="#eee"/><rect x="-40" y="-180" width="80" height="180" rx="40" fill="#f2efe6"/><path d="M-38,-60 H38" stroke="#c9c2b0" stroke-width="6"/><ellipse cx="0" cy="-128" rx="28" ry="32" fill="#2a2833"/><circle cx="-11" cy="-132" r="7" fill="#fff"/><circle cx="11" cy="-132" r="7" fill="#fff"/></g>`;
+$('hook').innerHTML=C.hook;
+$('end').innerHTML=`<h2>Kamu pilih<br><b>A, B, C?</b></h2><div id="chips"><span>A</span><span>B</span><span>C</span></div><p>Tulis di komentar</p><p><i><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="3" style="position:static"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6" stroke-linecap="round"/></svg></i>Klik foto profil → main lagi</p>`;
+const cl=(x,a,b)=>Math.max(a,Math.min(b,x)),ease=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;
+function setT(T){
+ // positions of 3 cups
+ let sl=[0,1,2];let pos=[X[0],X[1],X[2]].map(x=>[x,Y,1]);let done=0,act=null;
+ for(const [t0,d,a,b] of SWT){if(T>=t0+d){const ca=sl.indexOf(a),cb=sl.indexOf(b);sl[ca]=b;sl[cb]=a;done++}else if(T>=t0){act=[t0,d,a,b];break}else break}
+ for(let c=0;c<3;c++)pos[c]=[X[sl[c]],Y,1];
+ if(act){const [t0,d,a,b]=act,u=ease((T-t0)/d),ca=sl.indexOf(a),cb=sl.indexOf(b);
+  pos[ca]=[X[a]+(X[b]-X[a])*u,Y-70*Math.sin(Math.PI*u),.94];pos[cb]=[X[b]+(X[a]-X[b])*u,Y+50*Math.sin(Math.PI*u),1.06]}
+ // lift: cups raised during intro, lowered 1.7-2.5; raised? never (no reveal)
+ const lift=T<1.7?250:T<2.5?250*(1-ease((T-1.7)/.8)):0;
+ let g='<ellipse cx="360" cy="660" rx="330" ry="70" fill="#00000055"/>';
+ const order=[0,1,2].sort((p,q)=>pos[p][1]-pos[q][1]);
+ if(lift>0)g+=pocSVG(X[C.S0],Y-4,1.15);
+ for(const c of order)g+=cupSVG(pos[c][0],pos[c][1],pos[c][2],lift);
+ if(T>=TS&&T<TE)g+=X.map((x,i)=>`<circle cx="${x}" cy="${Y+90}" r="40" fill="#2a4fb0"/><text x="${x}" y="${Y+107}" text-anchor="middle" font-size="50" fill="#fff" font-family="Inter Display" font-weight="900">${'ABC'[i]}</text>`).join('');
+ $('sv').innerHTML=g;
+ $('hook').style.opacity=T<2.4?1:T<2.8?1-(T-2.4)/.4:0;
+ const sp=done<5?1:done<10?2:3;$('sp').textContent='x'+sp;$('sp').style.background=sp==3?'#ff2a3c':sp==2?'#e07b14':'#1e2540';
+ $('swc').innerHTML=T>=T0&&T<TS?`Tukar <b>${Math.min(C.N,done+(act?1:0))}</b> / ${C.N}`:'';
+ const k=Math.floor(T-TC);$('cnt').textContent=T>=TC&&T<TB?3-k:'';$('cnt').style.opacity=T>=TC&&T<TB?1-((T-TC)%1)*.5:0;
+ $('q').style.opacity=T>=TS&&T<TE?1:0;
+ $('end').style.opacity=T<TE?0:Math.min(1,(T-TE)/.35);
+}
+window.setT=setT;setT(0);
+</script>

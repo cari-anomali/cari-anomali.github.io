@@ -1,0 +1,54 @@
+<!DOCTYPE html><meta charset="utf-8"><style>
+*{margin:0;box-sizing:border-box}body{width:720px;height:1280px;overflow:hidden;background:#07080e;font-family:"Inter Display",Inter,sans-serif;font-weight:900;color:#fff;letter-spacing:-.03em}
+#top{position:absolute;left:0;right:0;top:0;height:170px;display:flex;align-items:center;padding:0 34px}
+#lv{font-size:76px}#lv b{color:#ffd23f}
+#dots{margin-left:auto;display:flex;gap:8px}#dots span{width:46px;height:46px;border-radius:12px;background:#1e2540;display:grid;place-items:center;font-size:28px;color:#8a93b8}
+#dots span.on{background:#ffd23f;color:#111}#dots span.ok{background:#2fa36b;color:#fff}#dots span.hot{background:#ff2a3c;color:#fff}
+#cam{position:absolute;left:0;top:170px;width:720px;height:960px;overflow:hidden;background:#000}
+#cam img{position:absolute;inset:0;width:720px;height:960px;opacity:0}
+#ov{position:absolute;inset:0}
+#bot{position:absolute;left:0;right:0;top:1140px;padding:0 34px}
+#bar{height:24px;border-radius:12px;background:#1e2540;overflow:hidden}#bar i{display:block;height:100%;background:#ffd23f}
+#bt{font-size:46px;text-align:center;margin-top:14px}
+.slam{position:absolute;left:0;right:0;text-align:center;line-height:.95;text-shadow:0 8px 0 #000,0 0 40px #000}
+#hook{top:380px;font-size:150px;color:#ffd23f}#hook small{display:block;font-size:60px;color:#fff;margin-top:16px}#hook small b{color:#ff8a3c}
+#end{position:absolute;inset:0;background:#07080ef2;opacity:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;text-align:center}
+#end h2{font-size:100px;line-height:.98}#end h2 b{color:#ffd23f}
+#chips{display:flex;gap:14px}#chips span{width:104px;height:104px;border-radius:24px;background:#1e2540;display:grid;place-items:center;font-size:60px}#chips span:last-child{background:#ff2a3c}
+#end p{font:800 40px Inter;letter-spacing:-.02em;color:#c9cfe6;display:flex;align-items:center;gap:14px}
+#end p i{width:64px;height:64px;border-radius:50%;background:#ffd23f;display:grid;place-items:center}
+</style><body>
+<div id="top"><div id="lv"></div><div id="dots"></div></div>
+<div id="cam"></div>
+<div id="bot"><div id="bar"><i></i></div><div id="bt"></div></div>
+<div class="slam" id="hook"></div>
+<div id="end"></div>
+<script>
+const CFGS={
+ F:{dir:'lvl/',lv:[['lv1.jpg',[353,489,72],4],['lv2.jpg',[612,283,72],3.5],['lv3.jpg',[79,606,72],3],['lv4.jpg',[301,689,70],2.5],['lv5.jpg',[498,320,65],2]],
+    hook:'5 LEVEL<small>Cari <b>api terbalik</b> 🕯️</small>'}
+};
+const V=location.hash.slice(1)||'F',C=CFGS[V],$=id=>document.getElementById(id),RV=.8;
+$('cam').innerHTML=C.lv.map(l=>`<img src="${C.dir+l[0]}">`).join('')+'<svg id="ov" viewBox="0 0 720 960"></svg>';
+$('hook').innerHTML=C.hook;
+$('dots').innerHTML=C.lv.map((l,i)=>`<span>${i+1}</span>`).join('');
+$('end').innerHTML=`<h2>Kamu sampai<br><b>LV berapa?</b></h2><div id="chips">${C.lv.map((l,i)=>`<span>${i+1}</span>`).join('')}</div><p>Tulis di komentar</p><p><i><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="3"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6" stroke-linecap="round"/></svg></i>Klik foto profil → main lagi</p>`;
+const ST=[];let t=0;C.lv.forEach(l=>{ST.push(t);t+=l[2]+RV});const TE=t,DUR=+(TE+4.6).toFixed(2);
+const EV=[[0,'slam']];C.lv.forEach((l,i)=>{EV.push([ST[i],'tick']);EV.push([ST[i]+l[2]-1,'tickhi']);EV.push([ST[i]+l[2],'ding'])});EV.push([TE,'end']);
+window.DUR=DUR;window.EV=EV;
+const imgs=[...document.querySelectorAll('#cam img')];
+function setT(T){
+ let k=C.lv.length-1;for(let i=0;i<C.lv.length;i++)if(T<ST[i]+C.lv[i][2]+RV){k=i;break}
+ const [src,h,dur]=C.lv[k],loc=T-ST[k],rev=loc>=dur;
+ imgs.forEach((im,i)=>im.style.opacity=i===k?1:0);
+ $('lv').innerHTML=`LV <b>${k+1}</b>`;
+ [...$('dots').children].forEach((d,i)=>d.className=i<k?'ok':i===k?(k===C.lv.length-1?'hot':'on'):'');
+ const left=Math.max(0,dur-loc);$('bar').firstChild.style.width=(left/dur*100)+'%';$('bar').firstChild.style.background=left<1?'#ff2a3c':'#ffd23f';
+ $('bt').textContent=rev?'✓ di sini!':'⏱ '+left.toFixed(1)+'s';
+ const pr=rev?Math.min(1,(loc-dur)/.25):0;
+ $('ov').innerHTML=rev?`<rect width="720" height="960" fill="#000" opacity="${.45*pr}"/><circle cx="${h[0]}" cy="${h[1]-32}" r="${h[2]*(1.6-.6*pr)}" fill="none" stroke="#ffd23f" stroke-width="10"/>`:'';
+ $('hook').style.opacity=T<1.3?1:T<1.6?1-(T-1.3)/.3:0;
+ $('end').style.opacity=T<TE?0:Math.min(1,(T-TE)/.35);
+}
+window.setT=setT;Promise.all(imgs.map(i=>i.decode?i.decode().catch(()=>0):0)).then(()=>setT(0));setT(0);
+</script>

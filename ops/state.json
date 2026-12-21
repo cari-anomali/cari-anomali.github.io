@@ -6,7 +6,7 @@
  "channel_id": "UC67Ity-UlsosMbNOgxYJ0mg",
  "goal": "single Short >= 10,000 views within 14 days (28 Shorts by 2027-01-02)",
  "stop_rule": "28 Shorts with none >=10k AND viewed-vs-swiped <60% AND avg % viewed <75% -> stop; any >=10k -> keep formula; metrics ok but no 10k -> extend 14 days",
- "puzzles": 26,
+ "puzzles": 27,
  "shorts": [
   {
    "id": "A",
@@ -57,6 +57,68 @@
    "avg_pct": 81.8,
    "comments": 3,
    "music": "full waveform in editor (song name not read)"
+  },
+  {
+   "id": "E",
+   "yt": "tv-gG9bsvHs",
+   "d": "2026-12-21",
+   "topic": "Ikuti pocong: 16 kali tukar (gelas hijau)",
+   "style_note": "cups.html#E: start cup A(left), 16 swaps 0.62s->0.20s, seed 1221",
+   "answer": "B",
+   "file": "vid/cari-anomali-E.mp4",
+   "status": "public 2026-12-21 ~12:30",
+   "music": "Dark Tranquility (YouTube Audio Library, no attribution) saved 'processing'",
+   "lang": "id",
+   "tags": 4,
+   "bg": "F (cartoon scene)",
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "stayed briefly on channel only; replying to comments is not allowed for this routine; no 10-min browsing"
+     }
+    ]
+   }
+  },
+  {
+   "id": "F",
+   "yt": "_QJGiyqwB5s",
+   "d": "2026-12-21",
+   "topic": "5 LEVEL: lilin api terbalik (Blender)",
+   "style_note": "levels.html#F: LV1-5 candles 3x4..6x10, 4s->2s, reveal 0.8s",
+   "file": "vid/cari-anomali-F.mp4",
+   "status": "scheduled public 2026-12-21 19:00",
+   "music": "Strange Stuff (YouTube Audio Library, no attribution) saved 'processing'",
+   "lang": "id",
+   "tags": 4,
+   "bg": "A-ish (3D render)",
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     6
+    ],
+    "miss": [
+     {
+      "n": 5,
+      "why": "checks still running at scheduling; recheck 22:00"
+     },
+     {
+      "n": 7,
+      "why": "public at 19:00; 22:00 run to check"
+     }
+    ]
+   }
   }
  ],
  "articles": [
@@ -101,6 +163,44 @@
      }
     }
    }
+  },
+  {
+   "url": "a/cara-menang-tebak-gelas.html",
+   "d": "2026-12-21",
+   "kw": "cara menang permainan tebak gelas",
+   "short": "tv-gG9bsvHs",
+   "game": "inline 3-cup game 8/12/16 swaps",
+   "indexnow": "2026-12-21",
+   "debate": {
+    "d": "2026-12-21",
+    "ais": [
+     "ChatGPT",
+     "Gemini",
+     "Grok"
+    ],
+    "rounds": 2,
+    "note": "Gemini empty reply in round 2",
+    "idea": "Honest cup game: lock eyes on 1 cup (labelled our suggestion); tracking capacity falls with speed (Alvarez & Franconeri 2007: up to 8 slow, 1 fastest); close spacing causes errors (Franconeri 2010); street shell game is a scam - no way to win, don't bet",
+    "killed": [
+     "Gemini: fake swaps as easter egg (answer must be computable, don't trick viewers)",
+     "Grok: MOT training claim (no direct evidence)",
+     "Claude draft: '8 objects so 1 cup always winnable' (ChatGPT+Grok: multi-target study can't prove single-cup win)"
+    ],
+    "score": {
+     "ChatGPT": {
+      "orig": 8,
+      "verif": 9,
+      "search": 9,
+      "track": 9
+     },
+     "Grok": {
+      "orig": 6,
+      "verif": 7,
+      "search": 8,
+      "track": 7
+     }
+    }
+   }
   }
  ],
  "mix": "40% horror anomaly rooms / 30% find-the-odd grids / 20% creatures / 10% number-logic traps; vary mechanism every Short (find, odd-one, door choice, shadow, true/false)",
@@ -132,6 +232,20 @@
    "song": null,
    "d": "2026-12-21",
    "note": "editor shows full-length music waveform"
+  },
+  {
+   "id": "E",
+   "yt": "tv-gG9bsvHs",
+   "song": "Dark Tranquility",
+   "d": "2026-12-21",
+   "note": "saved, '編輯的影片正在處理中' shown; reopen at 22:00"
+  },
+  {
+   "id": "F",
+   "yt": "_QJGiyqwB5s",
+   "song": "Strange Stuff",
+   "d": "2026-12-21",
+   "note": "saved, processing; reopen at 22:00"
   }
  ],
  "metrics": {
@@ -170,6 +284,63 @@
     "clicks": 0,
     "impr": 0
    }
+  },
+  "2026-12-21T12:10+08": {
+   "yt_views": {
+    "4t6u3qD2wcQ": 1483,
+    "FlMkTayT3Rw": 1105,
+    "zocyWlSVxxI": 1318,
+    "27HLrKoG424": 1160
+   },
+   "views_src": "A,B = Studio content list; C,D = Studio analytics overview (lifetime)",
+   "chose_pct": {
+    "4t6u3qD2wcQ": 51.6,
+    "FlMkTayT3Rw": 24.2,
+    "zocyWlSVxxI": 34.3,
+    "27HLrKoG424": 59.3
+   },
+   "avg_pct": {
+    "4t6u3qD2wcQ": 98,
+    "FlMkTayT3Rw": 78,
+    "zocyWlSVxxI": 84,
+    "27HLrKoG424": null
+   },
+   "avg_pct_note": "27HLrKoG424 retention not ready in Studio yet (avg view duration 0:14 of 0:18)",
+   "engaged_views": {
+    "4t6u3qD2wcQ": 653,
+    "FlMkTayT3Rw": 276,
+    "zocyWlSVxxI": 454,
+    "27HLrKoG424": 607
+   },
+   "views_last_60min": {
+    "zocyWlSVxxI": 169,
+    "27HLrKoG424": 0
+   },
+   "comments": {
+    "27HLrKoG424": 3,
+    "others": 0
+   },
+   "subs": null,
+   "subs_note": "not read this run",
+   "site_visits": {
+    "2026-12-18": 19,
+    "2026-12-19": 30,
+    "2026-12-20": 5,
+    "2026-12-21": 2
+   },
+   "search_console": {
+    "asof": "2026-12-19",
+    "period": "28d",
+    "clicks": 0,
+    "impr": 1,
+    "pos": 4
+   },
+   "theme_votes": {
+    "kunti": 0,
+    "sekolah": 0,
+    "kos": 0,
+    "jalan": 0
+   }
   }
  },
  "interactions": [
@@ -194,7 +365,7 @@
  ],
  "queue": [
   {
-   "what": "ops/levels.html and ops/cups.html are NOT in the repo (12/20 videos C/D were rendered in another session); rebuild or upload them before next Shorts",
+   "what": "22:00: confirm _QJGiyqwB5s public at 19:00, checks '未發現任何問題', music waveform on both E/F",
    "since": "2026-12-21"
   }
  ],
@@ -204,6 +375,12 @@
    "shorts": "C zocyWlSVxxI + D 27HLrKoG424 public, music ok",
    "seo": "missing at 12:00 (schedule created 13:15); added in 22:00 run (fired 01:33 12/21)",
    "result": "success after late run"
+  },
+  "2026-12-21": {
+   "puzzle": "024 lilin api terbalik",
+   "shorts": "E tv-gG9bsvHs public + F _QJGiyqwB5s scheduled 19:00, both music saved",
+   "seo": "a/cara-menang-tebak-gelas.html (debate 3 AIs, 2 rounds)",
+   "result": "success at 12:00 pending 19:00 publish check"
   }
  },
  "log": [
@@ -212,6 +389,29 @@
    "done": "metrics, music check C/D, SEO article + fix old article blank scene",
    "stuck": "Grok free limit; Studio channel identity was switched by other concurrent routines (retry via Studio account menu worked)",
    "fix": "cups chose_pct 59.1% best, levels 34.5%, guling 24.2%: lean to cups/follow format"
+  },
+  {
+   "d": "2026-12-21 12:00",
+   "done": "metrics, comments (no new), puzzle 024, rebuilt ops/levels.html + ops/cups.html (+go2.js), 2 Shorts, article+IndexNow, sitemap now includes kenapa-susah, build.js skips old Siapa Salah checklist",
+   "stuck": "Gemini round-2 empty; YT channel page subs not read (pane hidden)",
+   "fix": "chose%: cups 59.3 > anomali room 51.6 > levels 34.3 > guling 24.2; avg%: room 98, levels 84, guling 78. Cups wins on chose%, room wins on retention. Views stall ~1.1-1.5k each, no video beyond first test pool. Next: keep cups daily; try levels with a stronger 0s hook or replace with door-choice"
+  }
+ ],
+ "puzzle_log": [
+  {
+   "d": "2026-12-21",
+   "id": "024",
+   "type": "pic/grid",
+   "shape": "new grid_lilin (candles) in ops/b3d/scenes.py",
+   "t": "Lilin dengan api terbalik",
+   "hits": [
+    [
+     528,
+     325,
+     75
+    ]
+   ],
+   "qa": "Playwright 390x844: click on flame counted 1/1; scrollHeight 845 vs 844 (pre-existing 1px)"
   }
  ]
 }
