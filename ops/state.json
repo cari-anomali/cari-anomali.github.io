@@ -86,7 +86,10 @@
       "why": "stayed briefly on channel only; replying to comments is not allowed for this routine; no 10-min browsing"
      }
     ]
-   }
+   },
+   "views_20261222_0555": 1284,
+   "chose_pct": 45.7,
+   "comments": 9
   },
   {
    "id": "F",
@@ -95,7 +98,7 @@
    "topic": "5 LEVEL: lilin api terbalik (Blender)",
    "style_note": "levels.html#F: LV1-5 candles 3x4..6x10, 4s->2s, reveal 0.8s",
    "file": "vid/cari-anomali-F.mp4",
-   "status": "scheduled public 2026-12-21 19:00",
+   "status": "public 2026-12-21 19:00 (confirmed 12/22 05:55)",
    "music": "Strange Stuff (YouTube Audio Library, no attribution) saved 'processing'",
    "lang": "id",
    "tags": 4,
@@ -106,19 +109,18 @@
      2,
      3,
      4,
+     5,
      6
     ],
     "miss": [
      {
-      "n": 5,
-      "why": "checks still running at scheduling; recheck 22:00"
-     },
-     {
       "n": 7,
-      "why": "public at 19:00; 22:00 run to check"
+      "why": "replying to comments not allowed for this routine"
      }
     ]
-   }
+   },
+   "views_20261222_0555": 891,
+   "chose_pct": 28.8
   }
  ],
  "articles": [
@@ -238,14 +240,14 @@
    "yt": "tv-gG9bsvHs",
    "song": "Dark Tranquility",
    "d": "2026-12-21",
-   "note": "saved, '編輯的影片正在處理中' shown; reopen at 22:00"
+   "note": "22:00 run (12/22 05:55): editor shows full-length music waveform, no processing banner"
   },
   {
    "id": "F",
    "yt": "_QJGiyqwB5s",
    "song": "Strange Stuff",
    "d": "2026-12-21",
-   "note": "saved, processing; reopen at 22:00"
+   "note": "22:00 run (12/22 05:55): editor shows full-length music waveform, no processing banner"
   }
  ],
  "metrics": {
@@ -341,6 +343,56 @@
     "kos": 0,
     "jalan": 0
    }
+  },
+  "2026-12-22T05:55+08": {
+   "yt_views": {
+    "_QJGiyqwB5s": 891,
+    "tv-gG9bsvHs": 1284,
+    "27HLrKoG424": 1226,
+    "zocyWlSVxxI": 1298,
+    "FlMkTayT3Rw": 1203,
+    "4t6u3qD2wcQ": 1490
+   },
+   "views_src": "Studio content list (lifetime)",
+   "chose_pct": {
+    "_QJGiyqwB5s": 28.8,
+    "tv-gG9bsvHs": 45.7,
+    "others": null
+   },
+   "avg_pct": {
+    "_QJGiyqwB5s": null,
+    "tv-gG9bsvHs": null,
+    "others": null
+   },
+   "avg_pct_note": "retention '資料不足' for E/F; others not re-read",
+   "likes": {
+    "_QJGiyqwB5s": 11,
+    "tv-gG9bsvHs": 5
+   },
+   "subs_gained": {
+    "_QJGiyqwB5s": 1,
+    "tv-gG9bsvHs": 0
+   },
+   "comments": {
+    "tv-gG9bsvHs": 9,
+    "27HLrKoG424": 3,
+    "others": 0
+   },
+   "subs": null,
+   "site_visits": {
+    "2026-12-18": 19,
+    "2026-12-19": 30,
+    "2026-12-20": 5,
+    "2026-12-21": 12,
+    "2026-12-22": 1
+   },
+   "search_console": {
+    "asof": "2026-12-19",
+    "period": "28d",
+    "clicks": 0,
+    "impr": 1,
+    "pos": 4
+   }
   }
  },
  "interactions": [
@@ -361,14 +413,63 @@
    "src": "YT 27HLrKoG424",
    "who": "@SeikaChi",
    "text": "EZ"
-  }
- ],
- "queue": [
+  },
   {
-   "what": "22:00: confirm _QJGiyqwB5s public at 19:00, checks '未發現任何問題', music waveform on both E/F",
-   "since": "2026-12-21"
+   "d": "2026-12-21",
+   "src": "YT tv-gG9bsvHs",
+   "who": "@Sabdiah-x4y",
+   "text": "Bener B"
+  },
+  {
+   "d": "2026-12-21",
+   "src": "YT tv-gG9bsvHs",
+   "who": "@NuyGeboy",
+   "text": "B kan"
+  },
+  {
+   "d": "2026-12-21",
+   "src": "YT tv-gG9bsvHs",
+   "who": "@SutrisnoTrisno-x8v",
+   "text": "B"
+  },
+  {
+   "d": "2026-12-21",
+   "src": "YT tv-gG9bsvHs",
+   "who": "@jantiwang1077",
+   "text": "B woi jangan a"
+  },
+  {
+   "d": "2026-12-21",
+   "src": "YT tv-gG9bsvHs",
+   "who": "@okisdjacking",
+   "text": "a"
+  },
+  {
+   "d": "2026-12-21",
+   "src": "YT tv-gG9bsvHs",
+   "who": "@KetutBayuSetiawan",
+   "text": "B kan"
+  },
+  {
+   "d": "2026-12-21",
+   "src": "YT tv-gG9bsvHs",
+   "who": "@SamsungA07-d5j",
+   "text": "B"
+  },
+  {
+   "d": "2026-12-21",
+   "src": "YT tv-gG9bsvHs",
+   "who": "@almeera-e4v",
+   "text": "B kan"
+  },
+  {
+   "d": "2026-12-21",
+   "src": "YT tv-gG9bsvHs",
+   "who": "@GayratZaitov",
+   "text": "B"
   }
  ],
+ "queue": [],
  "run": {
   "2026-12-20": {
    "puzzles": "019-023 added (pre-schedule session)",
@@ -380,7 +481,7 @@
    "puzzle": "024 lilin api terbalik",
    "shorts": "E tv-gG9bsvHs public + F _QJGiyqwB5s scheduled 19:00, both music saved",
    "seo": "a/cara-menang-tebak-gelas.html (debate 3 AIs, 2 rounds)",
-   "result": "success at 12:00 pending 19:00 publish check"
+   "result": "success; F public 19:00 confirmed, music on E/F confirmed"
   }
  },
  "log": [
@@ -395,6 +496,12 @@
    "done": "metrics, comments (no new), puzzle 024, rebuilt ops/levels.html + ops/cups.html (+go2.js), 2 Shorts, article+IndexNow, sitemap now includes kenapa-susah, build.js skips old Siapa Salah checklist",
    "stuck": "Gemini round-2 empty; YT channel page subs not read (pane hidden)",
    "fix": "chose%: cups 59.3 > anomali room 51.6 > levels 34.3 > guling 24.2; avg%: room 98, levels 84, guling 78. Cups wins on chose%, room wins on retention. Views stall ~1.1-1.5k each, no video beyond first test pool. Next: keep cups daily; try levels with a stronger 0s hook or replace with door-choice"
+  },
+  {
+   "d": "2026-12-21 22:00 (fired 12/22 05:49)",
+   "done": "F public confirmed, E/F music waveform confirmed, 9 new comments on E (8 say B = correct), metrics",
+   "stuck": "none",
+   "fix": "chose%: cups D 59.3/E 45.7 > room 51.6 > levels C 34.3/F 28.8 > guling 24.2 -> levels weakest; replace levels slot with door-choice/count trial; cups get most comments"
   }
  ],
  "puzzle_log": [
