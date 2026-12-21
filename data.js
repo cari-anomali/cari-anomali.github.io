@@ -1,5 +1,6 @@
 window.CFG={lb:"https://script.google.com/macros/s/AKfycbw9WfG2_baesPZFiRFX0xJsHbF7EPsyOx-CfjmHDLAmPYV6R94Vk_QUhUCE2WaG5rF_9A/exec",site:"https://cari-anomali.github.io/",yt:"https://www.youtube.com/@carianomaliid"};
 window.PUZ=[
+{"id":"024","type":"pic","kind":"grid","lv":2,"src":"img/g-lilin.jpg","t":{"id":"Lilin dengan api terbalik","en":"The candle with an upside-down flame"},"hits":[[528,325,75]]},
 {"id":"019","type":"pic","kind":"room","lv":1,"src":"img/r-kubur.jpg","t":{"id":"Kuburan malam Jumat","en":"The cemetery on Thursday night"},"hits":[[274,471,95],[172,600,61],[545,417,34],[627,290,94],[373,400,91]]},
 {"id":"020","type":"pic","kind":"grid","lv":2,"src":"img/g-pocong.jpg","t":{"id":"Satu pocong membuka mata","en":"One pocong with open eyes"},"hits":[[532,593,72]]},
 {"id":"021","type":"pic","kind":"room","lv":2,"src":"img/r-rs.jpg","t":{"id":"Kamar rumah sakit jam 3","en":"The 3 AM hospital room"},"hits":[[343,554,45],[482,549,95],[235,549,53],[211,236,69],[77,453,95]]},
