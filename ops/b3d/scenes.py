@@ -495,3 +495,23 @@ def grid_pocong(cols, rows, odd, seed=1):
                     for d in (-.05, .05): box((x + d, y - .235, 1.0), (.06, .01, .012), (20, 20, 24), bev=0)
     lights(warm=(.8, 1, .85), warm_loc=(0, -2, 6), warm_e=900, moon=1.0, world=.15)
     _grid_cam(cols, rows, sx, sy)
+
+def grid_lilin(cols, rows, odd, seed=1):
+    """candles on a dark table; the odd one has an upside-down flame (added 2026-12-21)"""
+    reset(); random.seed(seed)
+    box((0, 0, -.05), (60, 60, .1), (40, 26, 22), bev=0, rough=.8)
+    sx, sy = 1.0, 1.3
+    for j in range(rows):
+        for i in range(cols):
+            x = (i - (cols - 1) / 2) * sx + random.uniform(-.1, .1); y = ((rows - 1) / 2 - j) * sy + random.uniform(-.06, .06)
+            h = random.uniform(.55, .75); isO = (i, j) == tuple(odd)
+            with tag('odd' if isO else None):
+                cyl((x, y, .03), .3, .06, (90, 80, 70), v=20)
+                cyl((x, y, .06 + h / 2), .14, h, (236, 228, 205), v=16)
+                ball((x + .1, y - .1, .06 + h * .8), .045, (236, 228, 205), sc=(1, 1, 2.2))
+                cyl((x, y, .06 + h + .04), .012, .08, (20, 20, 20), v=6, bev=0)
+                top = .06 + h + .08
+                if isO: cone((x, y, top + .16), .0, .085, .3, (255, 140, 40), emit=2.2, v=12)
+                else: cone((x, y, top + .14), .085, .0, .3, (255, 140, 40), emit=2.2, v=12)
+    lights(warm=(1, .75, .5), warm_loc=(0, -2, 6), warm_e=900, moon=.8, world=.12)
+    _grid_cam(cols, rows, sx, sy)
