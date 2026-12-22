@@ -1,0 +1,60 @@
+<!DOCTYPE html><meta charset="utf-8"><style>
+*{margin:0;box-sizing:border-box}body{width:720px;height:1280px;overflow:hidden;background:#07080e;font-family:"Inter Display",Inter,sans-serif;font-weight:900;color:#fff;letter-spacing:-.03em}
+#top{position:absolute;left:0;right:0;top:0;height:170px;display:flex;align-items:center;padding:0 34px}
+#lv{font-size:76px}#lv b{color:#ffd23f}
+#dots{margin-left:auto;display:flex;gap:8px}#dots span{width:46px;height:46px;border-radius:12px;background:#1e2540;display:grid;place-items:center;font-size:28px;color:#8a93b8}
+#dots span.on{background:#ffd23f;color:#111}#dots span.ok{background:#2fa36b;color:#fff}#dots span.hot{background:#ff2a3c;color:#fff}
+#cam{position:absolute;left:0;top:170px;width:720px;height:960px;overflow:hidden;background:#000}
+#cam img{position:absolute;inset:0;width:720px;height:960px;opacity:0}
+#ov{position:absolute;inset:0}
+#bot{position:absolute;left:0;right:0;top:1140px;padding:0 34px}
+#bar{height:24px;border-radius:12px;background:#1e2540;overflow:hidden}#bar i{display:block;height:100%;background:#ffd23f}
+#bt{font-size:46px;text-align:center;margin-top:14px}
+.slam{position:absolute;left:0;right:0;text-align:center;line-height:.95;text-shadow:0 8px 0 #000,0 0 40px #000}
+#hook{top:430px;font-size:150px;color:#ffd23f}#hook small{display:block;font-size:60px;color:#fff;margin-top:16px}#hook small b{color:#ff8a3c}
+#end{position:absolute;inset:0;background:#07080ef2;opacity:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;text-align:center}
+#end h2{font-size:100px;line-height:.98}#end h2 b{color:#ffd23f}
+#chips{display:flex;gap:14px}#chips span{width:104px;height:104px;border-radius:24px;background:#1e2540;display:grid;place-items:center;font-size:60px}#chips span:last-child{background:#ff2a3c}
+#end p{font:800 40px Inter;letter-spacing:-.02em;color:#c9cfe6;display:flex;align-items:center;gap:14px}
+#end p i{width:64px;height:64px;border-radius:50%;background:#ffd23f;display:grid;place-items:center}
+#q{position:absolute;left:0;right:0;top:520px;text-align:center;font-size:150px;color:#ffd23f;opacity:0;text-shadow:0 8px 0 #000}#q small{display:block;font-size:56px;color:#fff;margin-top:10px}
+#ans{position:absolute;left:0;right:0;top:1000px;text-align:center;font-size:120px;color:#2fe08a;opacity:0;text-shadow:0 6px 0 #000}
+</style><body>
+<div id="top"><div id="lv"></div><div id="dots"></div></div>
+<div id="cam"></div>
+<div id="bot"><div id="bar"><i></i></div><div id="bt"></div></div>
+<div class="slam" id="hook"></div>
+<div id="q">BERAPA?<small>Jawab cepat! 🤔</small></div><div id="ans"></div><div id="end"></div>
+<script>
+// COUNT mechanic (2026-12-22): count the pocong with open red eyes; each round: show d s -> question 1.5 s -> reveal 1.7 s
+const CFGS={
+ H:{dir:'cnt/',r:[['c1.jpg',[[220, 257, 72], [497, 570, 72]],2.6],['c2.jpg',[[545, 253, 72], [75, 340, 72], [301, 594, 72]],2.2],['c3.jpg',[[189, 121, 72], [647, 295, 72], [413, 384, 72], [62, 638, 72], [533, 732, 72]],1.8]],
+    hook:'HITUNG!<small>Pocong yang <b>matanya merah</b> 👀</small>'}
+};
+const V=location.hash.slice(1)||'H',C=CFGS[V],$=id=>document.getElementById(id),QD=1.2,RD=1.5,T0=1.3;
+$('cam').innerHTML=C.r.map(l=>`<img src="${C.dir+l[0]}">`).join('')+'<svg id="ov" viewBox="0 0 720 960"></svg>';
+$('hook').innerHTML=C.hook;
+$('dots').innerHTML=C.r.map((l,i)=>`<span>${i+1}</span>`).join('');
+$('end').innerHTML=`<h2>Kamu benar<br><b>berapa?</b></h2><div id="chips"><span>0</span><span>1</span><span>2</span><span>3</span></div><p>Tulis di komentar</p><p><i><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="3"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6" stroke-linecap="round"/></svg></i>Klik foto profil → main lagi</p>`;
+const ST=[];let t=T0;C.r.forEach(l=>{ST.push(t);t+=l[2]+QD+RD});const TE=t,DUR=+(TE+3.6).toFixed(2);
+const EV=[[0,'slam']];C.r.forEach((l,i)=>{EV.push([ST[i],'tick']);EV.push([ST[i]+l[2]-1,'tickhi']);EV.push([ST[i]+l[2],'buzz']);EV.push([ST[i]+l[2]+QD,'ding'])});EV.push([TE,'end']);
+window.DUR=DUR;window.EV=EV;window.ANS=C.r.map(l=>l[1].length).join(',');
+const imgs=[...document.querySelectorAll('#cam img')];
+function setT(T){
+ let k=C.r.length-1;for(let i=0;i<C.r.length;i++)if(T<ST[i]+C.r[i][2]+QD+RD){k=i;break}
+ const [src,H,d]=C.r[k],loc=Math.max(0,T-ST[k]),ph=T<ST[k]?0:loc<d?1:loc<d+QD?2:3;
+ imgs.forEach((im,i)=>{im.style.opacity=i===k&&ph!==2?1:0;im.style.filter=ph===0?'brightness(.35)':''});
+ $('lv').innerHTML=`RONDE <b>${k+1}</b>`;
+ [...$('dots').children].forEach((e,i)=>e.className=i<k?'ok':i===k?(k===C.r.length-1?'hot':'on'):'');
+ const left=ph===1?Math.max(0,d-loc):ph===0?d:0;$('bar').firstChild.style.width=(left/d*100)+'%';$('bar').firstChild.style.background=left<1?'#ff2a3c':'#ffd23f';
+ $('bt').textContent=ph===3?'✓ jawabannya':ph===2?'⏱ waktu habis!':'⏱ '+left.toFixed(1)+'s';
+ $('q').style.opacity=ph===2?1:0;
+ if(ph===3){const u=loc-d-QD,n=Math.min(H.length,Math.floor(u/.22)+1);
+  $('ov').innerHTML=`<rect width="720" height="960" fill="#000" opacity=".4"/>`+H.slice(0,n).map((h,i)=>`<circle cx="${h[0]}" cy="${h[1]}" r="${h[2]*.9}" fill="none" stroke="#2fe08a" stroke-width="10"/><circle cx="${h[0]+h[2]*.7}" cy="${h[1]-h[2]*.7}" r="30" fill="#2fe08a"/><text x="${h[0]+h[2]*.7}" y="${h[1]-h[2]*.7+15}" text-anchor="middle" font-size="42" fill="#07080e" font-weight="900">${i+1}</text>`).join('');
+  $('ans').textContent='= '+n;$('ans').style.opacity=1}
+ else{$('ov').innerHTML='';$('ans').style.opacity=0}
+ $('hook').style.opacity=T<T0-.3?1:T<T0?1-(T-T0+.3)/.3:0;
+ $('end').style.opacity=T<TE?0:Math.min(1,(T-TE)/.35);
+}
+window.setT=setT;Promise.all(imgs.map(i=>i.decode?i.decode().catch(()=>0):0)).then(()=>setT(0));setT(0);
+</script>

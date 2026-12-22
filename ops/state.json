@@ -6,7 +6,7 @@
  "channel_id": "UC67Ity-UlsosMbNOgxYJ0mg",
  "goal": "single Short >= 10,000 views within 14 days (28 Shorts by 2027-01-02)",
  "stop_rule": "28 Shorts with none >=10k AND viewed-vs-swiped <60% AND avg % viewed <75% -> stop; any >=10k -> keep formula; metrics ok but no 10k -> extend 14 days",
- "puzzles": 27,
+ "puzzles": 28,
  "shorts": [
   {
    "id": "A",
@@ -88,8 +88,10 @@
     ]
    },
    "views_20261222_0555": 1284,
-   "chose_pct": 45.7,
-   "comments": 9
+   "chose_pct": 45.5,
+   "comments": 9,
+   "views_20261222_1400": 1287,
+   "avg_pct": 88.6
   },
   {
    "id": "F",
@@ -120,7 +122,65 @@
     ]
    },
    "views_20261222_0555": 891,
-   "chose_pct": 28.8
+   "chose_pct": 29.4,
+   "views_20261222_1400": 999
+  },
+  {
+   "id": "G",
+   "yt": null,
+   "d": "2026-12-22",
+   "topic": "Ikuti pocong: 18 kali tukar (gelas ungu)",
+   "style_note": "cups.html#G: start cup C(right), 18 swaps 0.56s->0.18s, seed 1222",
+   "answer": "A",
+   "file": "vid/cari-anomali-G.mp4",
+   "status": "to upload (12:00 slot)",
+   "lang": "id",
+   "bg": "F (cartoon)",
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "this routine is read-only for comments (auto-reply routine handles replies); no 10-min browsing"
+     }
+    ]
+   }
+  },
+  {
+   "id": "H",
+   "yt": null,
+   "d": "2026-12-22",
+   "topic": "HITUNG! berapa pocong matanya merah (3 ronde 2/3/5)",
+   "style_note": "NEW mechanic count.html#H: Blender grids c1-c3, flash 2.6/2.2/1.8s, Q 1.2s, reveal 1.5s; replaces levels slot (levels chose% weakest)",
+   "answer": "2,3,5",
+   "file": "vid/cari-anomali-H.mp4",
+   "status": "to schedule 19:00",
+   "lang": "id",
+   "bg": "A-ish (3D render)",
+   "article": "a/tes-hitung-cepat.html",
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "this routine is read-only for comments (auto-reply routine handles replies); no 10-min browsing"
+     }
+    ]
+   }
   }
  ],
  "articles": [
@@ -198,6 +258,49 @@
      "Grok": {
       "orig": 6,
       "verif": 7,
+      "search": 8,
+      "track": 7
+     }
+    }
+   }
+  },
+  {
+   "url": "a/tes-hitung-cepat.html",
+   "d": "2026-12-22",
+   "kw": "tes hitung cepat / tes ketelitian menghitung gambar",
+   "short": "H",
+   "game": "inline count-the-red-eyes 2/3/5/7 in 2 s",
+   "debate": {
+    "d": "2026-12-22",
+    "ais": [
+     "ChatGPT",
+     "Gemini",
+     "Grok"
+    ],
+    "rounds": 2,
+    "note": "Grok round 1 partly hidden (only facts visible)",
+    "idea": "Up to ~4 items seen at once (subitizing, 40-100 ms/item vs counting 250-350 ms/item, Trick & Pylyshyn 1994); equal-size groups speed counting (Ciccione & Dehaene 2020: 2.02s none, 1.58 equal, 1.39 equal+same shape, 2.0 unequal); tip = look for equal groups else count by rows (labelled our suggestion)",
+    "killed": [
+     "Gemini: red eyes = conjunction search so must be serial (red on grey likely single-feature pop-out, no evidence)",
+     "4 is a universal limit (varies with layout; ChatGPT)",
+     "Claude draft: any pairs are faster (all 3: only equal groups help, unequal 2.0s = no gain; arbitrary pairs in a 2s flash unproven)"
+    ],
+    "score": {
+     "ChatGPT": {
+      "orig": 8,
+      "verif": 9,
+      "search": 4,
+      "track": 8
+     },
+     "Gemini": {
+      "orig": 6,
+      "verif": 6,
+      "search": 4,
+      "track": 5
+     },
+     "Grok": {
+      "orig": 7,
+      "verif": 6,
       "search": 8,
       "track": 7
      }
@@ -393,6 +496,57 @@
     "impr": 1,
     "pos": 4
    }
+  },
+  "2026-12-22T14:00+08": {
+   "yt_views": {
+    "4t6u3qD2wcQ": 1490,
+    "FlMkTayT3Rw": 1203,
+    "zocyWlSVxxI": 1298,
+    "27HLrKoG424": 1235,
+    "tv-gG9bsvHs": 1287,
+    "_QJGiyqwB5s": 999
+   },
+   "views_src": "Studio content list (Shorts tab)",
+   "chose_pct": {
+    "tv-gG9bsvHs": 45.5,
+    "_QJGiyqwB5s": 29.4,
+    "others": "not re-read (see 12/21)"
+   },
+   "avg_pct": {
+    "4t6u3qD2wcQ": 98.1,
+    "zocyWlSVxxI": 87.3,
+    "tv-gG9bsvHs": 88.6,
+    "FlMkTayT3Rw": 78.7,
+    "27HLrKoG424": 81.5,
+    "_QJGiyqwB5s": null
+   },
+   "avg_pct_src": "Studio advanced analytics, lifetime, AVERAGE_WATCH_PERCENTAGE; channel total 87.6% (6,904 views)",
+   "comments_studio_count": {
+    "tv-gG9bsvHs": 18,
+    "27HLrKoG424": 4,
+    "others": 0
+   },
+   "comments_note": "counts include channel replies (auto-reply routine); no new viewer comments since 12/21",
+   "subs": 6,
+   "site_visits": {
+    "2026-12-18": 19,
+    "2026-12-19": 30,
+    "2026-12-20": 5,
+    "2026-12-21": 12,
+    "2026-12-22": 2
+   },
+   "site_visits_note": "12-22 partial (14:00)",
+   "search_console": {
+    "asof": "2026-12-20",
+    "period": "28d",
+    "clicks": 0,
+    "impr": 1,
+    "pos": 4,
+    "pages": {
+     "/": 1,
+     "a/*": 0
+    }
+   }
   }
  },
  "interactions": [
@@ -502,6 +656,12 @@
    "done": "F public confirmed, E/F music waveform confirmed, 9 new comments on E (8 say B = correct), metrics",
    "stuck": "none",
    "fix": "chose%: cups D 59.3/E 45.7 > room 51.6 > levels C 34.3/F 28.8 > guling 24.2 -> levels weakest; replace levels slot with door-choice/count trial; cups get most comments"
+  },
+  {
+   "d": "2026-12-22 12:00 (fired 13:55)",
+   "done": "comments (no new), metrics, puzzle 025 kos, new COUNT mechanic (grid_pocong_n + count.html), Shorts G cups + H count rendered, article tes-hitung-cepat (3 AIs 2 rounds)",
+   "stuck": "",
+   "fix": "avg%: room 98.1 > cups E 88.6 > levels C 87.3 > cups D 81.5 > guling 78.7; chose%: cups best (59/45), levels worst (34/29) -> levels slot replaced by COUNT today"
   }
  ],
  "puzzle_log": [
@@ -519,6 +679,42 @@
     ]
    ],
    "qa": "Playwright 390x844: click on flame counted 1/1; scrollHeight 845 vs 844 (pre-existing 1px)"
+  },
+  {
+   "d": "2026-12-22",
+   "id": "025",
+   "type": "pic/room",
+   "shape": "new scene kos() in ops/b3d/scenes.py (kamar kos)",
+   "t": "Kamar kos jam 2 pagi",
+   "hits": [
+    [
+     123,
+     481,
+     116
+    ],
+    [
+     519,
+     389,
+     53
+    ],
+    [
+     624,
+     354,
+     46
+    ],
+    [
+     171,
+     267,
+     34
+    ],
+    [
+     283,
+     589,
+     108
+    ]
+   ],
+   "anoms": "lemari eyes, cermin pocong reflection, kalender 32, sandal on wall, kursi floating upside down",
+   "qa": "Playwright 390x844: 5/5 clicks counted, done shown; scrollHeight 845 vs 844 (pre-existing 1px)"
   }
  ]
 }
