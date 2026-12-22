@@ -2,6 +2,7 @@
 > Free Indonesian horror anomaly game in the mobile browser, no download and no sign-up: find 5 anomalies and Indonesian ghosts (pocong, kuntilanak) in 3D rooms (cemetery, hospital, kitchen, classroom, bathroom) before time runs out, spot 3 differences, or find one odd object. Leaderboard without login.
 
 - Play: https://cari-anomali.github.io/
+- Game modes: 3D rooms (find 5 oddities, spot 3 differences), quick eye tests (odd one out, follow the cup), pick the safe door. Every level is 30 seconds.
 - All challenges with answers: https://cari-anomali.github.io/track.html
 - Article: Which anomaly games can you play on a phone without downloading? https://cari-anomali.github.io/a/game-anomali-di-hp-tanpa-download.html
 - Article: How to win the cup guessing game (tebak gelas)? Why eyes lose when cups move faster, plus a playable 3-cup game: https://cari-anomali.github.io/a/cara-menang-tebak-gelas.html

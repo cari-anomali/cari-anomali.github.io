@@ -21,11 +21,11 @@ rug:{hit:[0,0,0],f:()=>`<ellipse rx="200" ry="40" fill="#7a2c3a"/><ellipse rx="1
 function room(p,o){o=o||{};let s=`<defs><radialGradient id="vg" cx="50%" cy="45%" r="70%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity=".75"/></radialGradient><pattern id="wp" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="${P.wall}"/><rect width="30" height="60" fill="${P.wall2}"/></pattern></defs><rect width="720" height="640" fill="url(#wp)"/><rect y="600" width="720" height="24" fill="${P.wood2}"/><rect y="624" width="720" height="336" fill="${P.floor}"/>${[0,1,2,3,4,5,6,7].map(i=>`<line x1="${i*103}" y1="624" x2="${i*160-200}" y2="960" stroke="${P.floor2}" stroke-width="6"/>`).join('')}`;
  for(const it of p.items){const d=I[it.k];s+=`<g class="it it-${it.k}" transform="translate(${it.x} ${it.y}) scale(${it.s||1})">${d.f(it.a?1:0)}</g>`}
  return s+`<rect width="720" height="960" fill="url(#vg)" pointer-events="none"/>`}
-function hits(p){if(p.type==='pic')return p.hits.map(h=>h.slice());if(p.type==='diff')return p.hits.map(h=>[h[0],h[1]+480,h[2]]);if(p.type==='grid'){const g=gridPos(p);return [g.odd]}
+function hits(p){if(p.type==='cup'||p.type==='door')return [];if(p.type==='run')return hits(p.stages[0]);if(p.type==='pic')return p.hits.map(h=>h.slice());if(p.type==='diff')return p.hits.map(h=>[h[0],h[1]+480,h[2]]);if(p.type==='grid'){const g=gridPos(p);return [g.odd]}
  return p.items.filter(i=>i.a).map(i=>{const h=I[i.k].hit,s=i.s||1;return [i.x+h[0]*s,i.y+h[1]*s,Math.max(46,h[2]*s)]})}
 // grid: find one odd object among many
 function rnd(seed){let x=seed;return()=>{x=(x*16807)%2147483647;return x/2147483647}}
-function gridPos(p){const r=rnd(p.seed||7),W=720,H=960,cw=W/p.cols,ch=H/p.rows,L=[];let odd;const sc=Math.min(1,cw/96,ch/150);
+function gridPos(p){const r=rnd(p.seed||7),W=p.W||720,H=p.H||960,cw=W/p.cols,ch=H/p.rows,L=[];let odd;const sc=Math.min(1,cw/96,ch/150);
  for(let y=0;y<p.rows;y++)for(let x=0;x<p.cols;x++){const cx=cw*(x+.5)+(r()-.5)*cw*.3,cy=ch*(y+.5)+(r()-.5)*ch*.25,rot=(r()-.5)*70,isO=x===p.odd[0]&&y===p.odd[1];L.push({cx,cy,rot,o:isO});if(isO)odd=[cx,cy,Math.max(40,62*sc)]}
  return {L,odd,sc}}
 const G={
@@ -36,11 +36,29 @@ guling3:o=>`<rect x="-26" y="-62" width="52" height="124" rx="26" fill="#eeeae0"
 eggcrack:o=>`<ellipse rx="40" ry="52" fill="#f3ead6"/><ellipse cx="-12" cy="-16" rx="10" ry="16" fill="#fff" opacity=".6"/><path d="M6 -30 l8 10 l-6 8 l8 10" stroke="#6b5a44" stroke-width="3" fill="none" stroke-linecap="round"/>`,
 eye:o=>`<ellipse rx="40" ry="52" fill="#f3ead6"/><circle cy="4" r="13" fill="#8a6a52"/><circle cy="4" r="6" fill="${P.ink}"/><circle cx="-4" cy="0" r="2.5" fill="#fff"/>`
 };
-function grid(p,o){const g=gridPos(p);let s=`<rect width="720" height="960" fill="#121726"/>`;
+function grid(p,o){const g=gridPos(p);let s=`<rect width="${p.W||720}" height="${p.H||960}" fill="#121726"/>`;
  for(const c of g.L)s+=`<g class="gi${c.o?' odd':''}" transform="translate(${c.cx.toFixed(1)} ${c.cy.toFixed(1)}) rotate(${c.rot.toFixed(1)}) scale(${g.sc.toFixed(3)})">${(c.o?G[p.oddk]:G[p.base])()}</g>`;
  return s}
 function pic(p){return `<rect width="720" height="960" fill="#0b0d16"/><image href="${p.src}" width="720" height="960" preserveAspectRatio="none"/>`}
 function dif(p){return `<rect width="720" height="960" fill="#0b0d16"/><image href="${p.a}" width="720" height="480" preserveAspectRatio="none"/><image href="${p.b}" y="480" width="720" height="480" preserveAspectRatio="none"/><rect y="477" width="720" height="6" fill="#ffd23f"/><g font-family="Inter,system-ui,sans-serif" font-weight="900" font-size="26"><rect x="12" y="436" width="44" height="34" rx="8" fill="#000a"/><text x="34" y="462" text-anchor="middle" fill="#fff">A</text><rect x="12" y="492" width="44" height="34" rx="8" fill="#000a"/><text x="34" y="518" text-anchor="middle" fill="#ffd23f">B</text></g>`}
-function svg(p,o){o=o||{};const b=p.type==='pic'?pic(p):p.type==='diff'?dif(p):p.type==='grid'?grid(p,o):room(p,o);return `<svg viewBox="0 0 720 960" xmlns="http://www.w3.org/2000/svg" font-family="Inter,system-ui,sans-serif" style="display:block;width:100%;height:100%">${b}</svg>`}
-window.SCENE={svg,hits,P};
+function svg(p,o){o=o||{};const b=p.type==='pic'?pic(p):p.type==='diff'?dif(p):p.type==='grid'?grid(p,o):p.type==='run'?svgIn(p.stages[0]):p.type==='cup'?cups(p):p.type==='door'?`<image href="img/door/${p.r[0][0]}-c.jpg" width="720" height="960"/>`:room(p,o);return `<svg viewBox="0 0 720 960" xmlns="http://www.w3.org/2000/svg" font-family="Inter,system-ui,sans-serif" style="display:block;width:100%;height:100%">${b}</svg>`}
+function svgIn(p){return p.type==='pic'?pic(p):grid(p)}
+// ---- cup game (tebak gelas): st={pos:[[x,y,scale]],lift:[..],poc:cup index,W,H,lab} ----
+const pocong=(x,y,k)=>`<g transform="translate(${x},${y}) scale(${k})"><path d="M0 -200L-14 -176H14Z" fill="#eee"/><rect x="-40" y="-180" width="80" height="180" rx="40" fill="#f2efe6"/><path d="M-38 -60H38M-24 -166H24" stroke="#c9c2b0" stroke-width="6"/><ellipse cy="-128" rx="28" ry="32" fill="#2a2833"/><circle cx="-11" cy="-132" r="7" fill="#fff"/><circle cx="11" cy="-132" r="7" fill="#fff"/></g>`;
+const cup1=(x,y,k,c)=>`<g transform="translate(${x},${y}) scale(${k})"><path d="M-78 0L-62 -190Q0 -206 62 -190L78 0Q0 16 -78 0Z" fill="${c[0]}"/><path d="M-78 0Q0 16 78 0V10Q0 28 -78 10Z" fill="${c[1]}"/><path d="M-46 -170L-54 -20" stroke="#fff" stroke-opacity=".34" stroke-width="14" stroke-linecap="round"/><ellipse cy="-192" rx="62" ry="12" fill="${c[1]}"/></g>`;
+const CC=[['#e2473a','#a32a22'],['#2fa36b','#1c6b45'],['#7a4fd6','#4c2c96'],['#e07b14','#9c5208'],['#2c6fe0','#1b469a']];
+function cups(p,st){const n=p.cups||3;if(!st){st={W:720,H:960,poc:1,pos:[...Array(n)].map((_,i)=>[720/n*(i+.5),620,Math.min(1,3/n+.08)]),lift:[...Array(n)].map((_,i)=>i===1?230:0)}}
+ const c=CC[(p.col||0)%5],by=Math.max(...st.pos.map(q=>q[1]));let s=`<defs><radialGradient id="cg" cx="50%" cy="60%"><stop offset="0" stop-color="#2b3566"/><stop offset=".65" stop-color="#10152b"/><stop offset="1" stop-color="#07080e"/></radialGradient></defs><rect width="${st.W}" height="${st.H}" fill="url(#cg)"/><ellipse cx="${st.W/2}" cy="${st.base||by}" rx="${st.W*.47}" ry="74" fill="#000" opacity=".35"/>`;
+ const o=st.pos.map((_,i)=>i).sort((a,b)=>st.pos[a][1]-st.pos[b][1]);if(st.lift[st.poc]>0)s+=pocong(st.pos[st.poc][0],st.pos[st.poc][1]-4,1.05*st.pos[st.poc][2]);
+ for(const i of o)s+=cup1(st.pos[i][0],st.pos[i][1]-st.lift[i],st.pos[i][2],c);return s}
+// ---- view(p,land): geometry for one orientation. hits are pane-local; panes = where the pane is drawn ----
+function view(p,land){const S=(w,h,b)=>`<svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg" font-family="Inter,system-ui,sans-serif" style="display:block;width:100%;height:100%">${b}</svg>`;
+ if(p.type==='cup'){const w=land?1100:720,h=land?620:960;return {w,h,cup:1,hits:[],panes:[[0,0]],imgs:[],svg:st=>S(w,h,cups(p,st)),draw:st=>cups(p,st)}}
+ if(p.type==='door'){const y0=land?205:0,h=land?640:960,f=['c','m','o','g0','g1','g2'];return {w:720,h,y0,door:1,hits:[],panes:[[0,0]],imgs:p.r.flatMap(q=>f.filter((x,i)=>i<3||i-3!==q[1]).map(x=>`img/door/${q[0]}-${x}.jpg`)),svg:(n=0)=>`<svg viewBox="0 ${y0} 720 ${h}" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:100%">${f.filter((x,i)=>i<3||i-3!==p.r[n][1]).map(x=>`<image data-f="${x}" href="img/door/${p.r[n][0]}-${x}.jpg" width="720" height="960" style="visibility:${x==='c'?'visible':'hidden'}"/>`).join('')}</svg>`}}
+ if(p.type==='diff'){const g=8,w=land?1440+g:720,h=land?480:960+g,q=land?[720+g,0]:[0,480+g],lb=(x,y,t,c)=>`<rect x="${x+12}" y="${y+12}" width="44" height="38" rx="10" fill="#000b"/><text x="${x+34}" y="${y+41}" text-anchor="middle" font-weight="900" font-size="28" fill="${c}">${t}</text>`;
+  return {w,h,pw:720,ph:480,hits:p.hits.map(x=>x.slice()),panes:[[0,0],q],imgs:[p.a,p.b],svg:()=>S(w,h,`<rect width="${w}" height="${h}" fill="#ffd23f"/><image href="${p.a}" width="720" height="480"/><image href="${p.b}" x="${q[0]}" y="${q[1]}" width="720" height="480"/>${lb(0,0,'A','#fff')}${lb(q[0],q[1],'B','#ffd23f')}`)}}
+ if(p.type==='pic'){const l=land&&p.land,w=720,h=l?480:960,src=l?p.land.src:p.src;return {w,h,hits:(l?p.land.hits:p.hits).map(x=>x.slice()),panes:[[0,0]],imgs:[src],svg:()=>S(w,h,`<rect width="${w}" height="${h}" fill="#0b0d16"/><image href="${src}" width="${w}" height="${h}" preserveAspectRatio="none"/>`)}}
+ if(p.type==='grid'){const q=land?Object.assign({},p,{W:960,H:720,cols:p.rows,rows:p.cols,odd:[p.odd[1],p.odd[0]]}):p;return {w:q.W||720,h:q.H||960,hits:[gridPos(q).odd],panes:[[0,0]],imgs:[],svg:()=>S(q.W||720,q.H||960,grid(q,{}))}}
+ return {w:720,h:960,hits:hits(p),panes:[[0,0]],imgs:[],svg:()=>svg(p)}}
+window.SCENE={svg,hits,P,view,pocong};
 })();
