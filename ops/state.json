@@ -156,7 +156,7 @@
     ],
     "note": "video language + title/description language set to Indonesian in Studio (audit 12/19-12/21 flagged missing); 5 tags each; no paid promo; not altered; not for kids"
    },
-   "music": "Apprehensive at Best (YouTube Audio Library, no attribution) saved 'processing'",
+   "music": "Apprehensive at Best (YouTube Audio Library, no attribution) confirmed waveform 15:10",
    "tags": 5
   },
   {
@@ -191,8 +191,9 @@
     ],
     "note": "video language + title/description language set to Indonesian in Studio (audit 12/19-12/21 flagged missing); 5 tags each; no paid promo; not altered; not for kids"
    },
-   "music": "Final Boss (YouTube Audio Library, no attribution) saved 'processing'",
-   "tags": 5
+   "music": "Final Boss (YouTube Audio Library, no attribution) confirmed waveform 15:10",
+   "tags": 5,
+   "schedule_confirmed": "2026-12-22 15:10: Studio shows 已排定 19:00 GMT+8"
   }
  ],
  "articles": [
@@ -364,6 +365,20 @@
    "song": "Strange Stuff",
    "d": "2026-12-21",
    "note": "22:00 run (12/22 05:55): editor shows full-length music waveform, no processing banner"
+  },
+  {
+   "id": "G",
+   "yt": "94TlQ5okwcQ",
+   "song": "Apprehensive at Best",
+   "d": "2026-12-22",
+   "note": "15:00 run (15:10): editor shows full-length music waveform, no processing banner"
+  },
+  {
+   "id": "H",
+   "yt": "o9p6sVyySds",
+   "song": "Final Boss",
+   "d": "2026-12-22",
+   "note": "15:00 run (15:10): editor shows full-length music waveform, no processing banner"
   }
  ],
  "metrics": {
@@ -560,6 +575,38 @@
      "a/*": 0
     }
    }
+  },
+  "2026-12-22T15:10+08": {
+   "yt_views": {
+    "94TlQ5okwcQ": 317,
+    "o9p6sVyySds": 0,
+    "_QJGiyqwB5s": 999,
+    "tv-gG9bsvHs": 1288,
+    "27HLrKoG424": 1236,
+    "zocyWlSVxxI": 1298,
+    "FlMkTayT3Rw": 1203,
+    "4t6u3qD2wcQ": 1490
+   },
+   "views_src": "Studio content list (Shorts tab)",
+   "chose_pct": null,
+   "avg_pct": null,
+   "pct_note": "not re-read at 15:00 (G <24h; others read 14:00)",
+   "comments_studio_count": {
+    "tv-gG9bsvHs": 18,
+    "zocyWlSVxxI": 4,
+    "others": 0
+   },
+   "unreplied_comments": 0,
+   "site_visits": {
+    "2026-12-18": 19,
+    "2026-12-19": 30,
+    "2026-12-20": 5,
+    "2026-12-21": 12,
+    "2026-12-22": 2
+   },
+   "site_visits_note": "12-22 partial (15:10)",
+   "search_console": null,
+   "search_console_note": "not re-read at 15:00; latest in 14:00 entry (asof 2026-12-20)"
   }
  },
  "interactions": [
@@ -654,7 +701,7 @@
    "puzzle": "025 kamar kos (new Blender scene kos)",
    "shorts": "G 94TlQ5okwcQ cups 18 swaps public + H o9p6sVyySds COUNT (new mechanic) scheduled 19:00, both music saved processing",
    "seo": "a/tes-hitung-cepat.html (3 AIs, 2 rounds), IndexNow sent (+track, sitemap)",
-   "result": "success at 12:00 slot (fired 13:55); 15:00: confirm H scheduled + music waveform",
+   "result": "success at 12:00 slot (fired 13:55); 15:00 run (fired 15:05): H scheduled 19:00 confirmed, music waveform G+H confirmed; next 12:00: confirm H public",
    "founder": "set channel residence country (Indonesia) in Studio settings - audit point 4 missing 4 days"
   }
  },
@@ -682,6 +729,12 @@
    "done": "comments (no new), metrics, puzzle 025 kos, new COUNT mechanic (grid_pocong_n + count.html), Shorts G cups + H count rendered, article tes-hitung-cepat (3 AIs 2 rounds)",
    "stuck": "",
    "fix": "avg%: room 98.1 > cups E 88.6 > levels C 87.3 > cups D 81.5 > guling 78.7; chose%: cups best (59/45), levels worst (34/29) -> levels slot replaced by COUNT today"
+  },
+  {
+   "d": "2026-12-22 15:00 (fired 15:05)",
+   "done": "noon already success -> no rerun; confirmed H scheduled 19:00; G/H music waveforms confirmed; metrics snapshot (no new viewer comments)",
+   "stuck": "",
+   "fix": ""
   }
  ],
  "puzzle_log": [
@@ -737,16 +790,5 @@
    "qa": "Playwright 390x844: 5/5 clicks counted, done shown; scrollHeight 845 vs 844 (pre-existing 1px)"
   }
  ],
- "music_pending_check": [
-  {
-   "id": "G",
-   "yt": "94TlQ5okwcQ",
-   "song": "Apprehensive at Best"
-  },
-  {
-   "id": "H",
-   "yt": "o9p6sVyySds",
-   "song": "Final Boss"
-  }
- ]
+ "music_pending_check": []
 }
