@@ -306,6 +306,7 @@ def bathroom(S=(), diff=()):
 
 # ---------------- 3D GRIDS (one odd item) ----------------
 import random
+LAND = {'on': False}  # True = 960x640 landscape grids
 def _grid_cam(cols, rows, sx, sy, tilt=50):
     sc = bpy.context.scene
     W, H = cols * sx, rows * sy
@@ -315,6 +316,8 @@ def _grid_cam(cols, rows, sx, sy, tilt=50):
     c.location = (0, -10 * math.sin(t), 10 * math.cos(t)); c.rotation_euler = (t, 0, 0)
     c.data.ortho_scale = max(W / .75, H * math.cos(t) + 1.2) * 1.02
     sc.camera = c; sc.render.resolution_x, sc.render.resolution_y = 720, 960
+    if LAND['on']:
+        c.data.ortho_scale = max(W, (H * math.cos(t) + 1.2) * 1.5) * 1.02; sc.render.resolution_x, sc.render.resolution_y = 960, 640
 
 def duck(x, y, flip=False, rz=0):
     k = -1 if flip else 1

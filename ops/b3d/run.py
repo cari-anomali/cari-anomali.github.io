@@ -6,6 +6,7 @@ import bpy
 a=sys.argv[sys.argv.index('--')+1:]
 name,S,diff,out,smp=a[0],[x for x in a[1].split(',') if x],[x for x in a[2].split(',') if x],a[3],int(a[4])
 res=a[5] if len(a)>5 else ''
+if res=='land': scenes.LAND['on']=True;res=''
 if name.startswith('glil'):
     _,c,rr,ox,oy,seed=name.split(':');scenes.grid_lilin(int(c),int(rr),(int(ox),int(oy)),int(seed))
 elif name.startswith('gpn'):
