@@ -127,13 +127,13 @@
   },
   {
    "id": "G",
-   "yt": null,
+   "yt": "94TlQ5okwcQ",
    "d": "2026-12-22",
    "topic": "Ikuti pocong: 18 kali tukar (gelas ungu)",
    "style_note": "cups.html#G: start cup C(right), 18 swaps 0.56s->0.18s, seed 1222",
    "answer": "A",
    "file": "vid/cari-anomali-G.mp4",
-   "status": "to upload (12:00 slot)",
+   "status": "public 2026-12-22 ~14:40",
    "lang": "id",
    "bg": "F (cartoon)",
    "check7": {
@@ -141,27 +141,33 @@
      1,
      2,
      3,
-     4,
      5,
      6
     ],
     "miss": [
      {
+      "n": 4,
+      "why": "channel residence country not set (account setting, left to founder)"
+     },
+     {
       "n": 7,
-      "why": "this routine is read-only for comments (auto-reply routine handles replies); no 10-min browsing"
+      "why": "this routine is read-only for comments; replies by auto-reply routine"
      }
-    ]
-   }
+    ],
+    "note": "video language + title/description language set to Indonesian in Studio (audit 12/19-12/21 flagged missing); 5 tags each; no paid promo; not altered; not for kids"
+   },
+   "music": "Apprehensive at Best (YouTube Audio Library, no attribution) saved 'processing'",
+   "tags": 5
   },
   {
    "id": "H",
-   "yt": null,
+   "yt": "o9p6sVyySds",
    "d": "2026-12-22",
    "topic": "HITUNG! berapa pocong matanya merah (3 ronde 2/3/5)",
    "style_note": "NEW mechanic count.html#H: Blender grids c1-c3, flash 2.6/2.2/1.8s, Q 1.2s, reveal 1.5s; replaces levels slot (levels chose% weakest)",
    "answer": "2,3,5",
    "file": "vid/cari-anomali-H.mp4",
-   "status": "to schedule 19:00",
+   "status": "scheduled 2026-12-22 19:00 (GMT+8)",
    "lang": "id",
    "bg": "A-ish (3D render)",
    "article": "a/tes-hitung-cepat.html",
@@ -170,17 +176,23 @@
      1,
      2,
      3,
-     4,
      5,
      6
     ],
     "miss": [
      {
+      "n": 4,
+      "why": "channel residence country not set (account setting, left to founder)"
+     },
+     {
       "n": 7,
-      "why": "this routine is read-only for comments (auto-reply routine handles replies); no 10-min browsing"
+      "why": "this routine is read-only for comments; replies by auto-reply routine"
      }
-    ]
-   }
+    ],
+    "note": "video language + title/description language set to Indonesian in Studio (audit 12/19-12/21 flagged missing); 5 tags each; no paid promo; not altered; not for kids"
+   },
+   "music": "Final Boss (YouTube Audio Library, no attribution) saved 'processing'",
+   "tags": 5
   }
  ],
  "articles": [
@@ -305,7 +317,8 @@
       "track": 7
      }
     }
-   }
+   },
+   "indexnow": "2026-12-22"
   }
  ],
  "mix": "40% horror anomaly rooms / 30% find-the-odd grids / 20% creatures / 10% number-logic traps; vary mechanism every Short (find, odd-one, door choice, shadow, true/false)",
@@ -636,6 +649,13 @@
    "shorts": "E tv-gG9bsvHs public + F _QJGiyqwB5s scheduled 19:00, both music saved",
    "seo": "a/cara-menang-tebak-gelas.html (debate 3 AIs, 2 rounds)",
    "result": "success; F public 19:00 confirmed, music on E/F confirmed"
+  },
+  "2026-12-22": {
+   "puzzle": "025 kamar kos (new Blender scene kos)",
+   "shorts": "G 94TlQ5okwcQ cups 18 swaps public + H o9p6sVyySds COUNT (new mechanic) scheduled 19:00, both music saved processing",
+   "seo": "a/tes-hitung-cepat.html (3 AIs, 2 rounds), IndexNow sent (+track, sitemap)",
+   "result": "success at 12:00 slot (fired 13:55); 15:00: confirm H scheduled + music waveform",
+   "founder": "set channel residence country (Indonesia) in Studio settings - audit point 4 missing 4 days"
   }
  },
  "log": [
@@ -715,6 +735,18 @@
    ],
    "anoms": "lemari eyes, cermin pocong reflection, kalender 32, sandal on wall, kursi floating upside down",
    "qa": "Playwright 390x844: 5/5 clicks counted, done shown; scrollHeight 845 vs 844 (pre-existing 1px)"
+  }
+ ],
+ "music_pending_check": [
+  {
+   "id": "G",
+   "yt": "94TlQ5okwcQ",
+   "song": "Apprehensive at Best"
+  },
+  {
+   "id": "H",
+   "yt": "o9p6sVyySds",
+   "song": "Final Boss"
   }
  ]
 }
