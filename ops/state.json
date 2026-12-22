@@ -194,6 +194,20 @@
    "music": "Final Boss (YouTube Audio Library, no attribution) confirmed waveform 15:10",
    "tags": 5,
    "schedule_confirmed": "2026-12-22 15:10: Studio shows 已排定 19:00 GMT+8"
+  },
+  {
+   "id": "I",
+   "yt": "wIDYB7H-HA8",
+   "d": "2026-12-22",
+   "cat": "3 pilih pintu",
+   "topic": "PILIH PINTU: 3 pintu lorong kos, cuma 1 aman (3 ronde)",
+   "style_note": "NEW mechanic b3d/doors.py + doors.html#I (Blender 720x1280); round 3 answer NOT shown",
+   "answer": "C, A, B (ronde 3 = B: A lubang intip merah, C ada bayangan kaki)",
+   "origin": "idea umum 'pilih pintu'; lorong kos, petunjuk celah pintu & sandal, pocong/kunti, gambar dan suara dibuat sendiri",
+   "file": "vid/cari-anomali-I.mp4",
+   "lang": "id",
+   "tags": 5,
+   "by": "founder chat 12/22"
   }
  ],
  "articles": [
@@ -322,7 +336,10 @@
    "indexnow": "2026-12-22"
   }
  ],
- "mix": "40% horror anomaly rooms / 30% find-the-odd grids / 20% creatures / 10% number-logic traps; vary mechanism every Short (find, odd-one, door choice, shadow, true/false)",
+ "mix": {
+  "rule": "RULES.md bab 29 (2026-12-22): 5 kategori; 12/22-12/29 hanya 3 pilih pintu, 4 selamatkan, 5 tahan napas; 12/30 masuk 1 ruang 3D dan 2 datar",
+  "prev": "40% horror anomaly rooms / 30% find-the-odd grids / 20% creatures / 10% number-logic traps; vary mechanism every Short (find, odd-one, door choice, shadow, true/false)"
+ },
  "red_lines": "no gore, no real ghost claims, no religious rituals/symbols, no kids characters, cartoon/geometric only, not made for kids",
  "counter_station": "siapasalah (kept)",
  "music_confirmed": [
