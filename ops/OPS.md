@@ -21,3 +21,12 @@
 ## V1（2026-12-19）
 - 每天：新增 1 題（data.js PUZ）＋2 支 Shorts（short.html 的 C 設定）＋1 篇 SEO（a/）。
 - 機制輪替：找 N 個異常 / 一堆中找 1 個 / 三扇門 / 影子不對 / 真假判斷。不可只換顏色。
+
+## V5（2026-12-22）網站規則，以這節為準
+- 五大類在 data.js 最下面的 CATS，題目依 type 自動歸類：room 圖與 diff → r3d；grid、cup、run、手繪房間 → flat；door → door；rescue → 第 4 類；breath → 第 5 類。沒有題目的大類自動顯示「SEGERA」。
+- **某一類的影片一公開，當天就要讓網站能玩同一個玩法**（先放 1–3 關），不可以只有影片。第 4 類救人、第 5 類憋氣要在 index.html 加新題型引擎（參考 doorTap／cupPlay），關卡用自己做的圖。
+- 每一關 30 秒（函式 lim）；追杯子換完後 5 秒。不要改長。
+- 影片觀看數寫進 data.js 的 VID（v），>=1000 的關卡自動出現 🔥 觀看數；新影片一定要補一行 {yt,pid,v}。HIDE 裡的題目滿 1000 才會出現。
+- 新的房間圖要出兩張：直式 720x960 與橫式（run.py 最後加 960x640x52），橫式填 land:{src,hits}。選門：python3 ops/b3d/doors_game.py <回合> 16，圖放 img/door/。
+- 加題後：node ops/thumbs.js <id> 產生 img/t/<id>.jpg → node ops/build.js（在 repo 根目錄跑，讀 ops/track.src.html）→ 改 data.js 或 scene.js 就把 index.html、track.html、ops/track.src.html 的 ?v= 一起加一。
+- 驗收：直式 390x844、360x560、橫式 844x390、電腦 1440x900 四種都不能上下捲，每一關點得過。

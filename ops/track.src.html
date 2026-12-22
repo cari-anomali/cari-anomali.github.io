@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Semua Tantangan Cari Anomali — Daftar & Jawaban</title>
-<meta name="description" content="Daftar semua tantangan Cari Anomali: level, jumlah keanehan, rekor waktumu, dan jawaban. Tantangan baru setiap hari.">
+<title>Daftar Tantangan & Rekor Tercepat — Cari Anomali</title>
+<meta name="description" content="Semua tantangan Cari Anomali: kuburan, rumah sakit, dapur, kelas, kamar mandi. Lihat level, jumlah keanehan, jawaban, dan rekor tercepat. Tantangan baru setiap hari.">
 <link rel="canonical" href="https://cari-anomali.github.io/track.html"><link rel="icon" href="icon.png">
 <meta property="og:image" content="https://cari-anomali.github.io/og.png">
 <style>
@@ -35,23 +35,24 @@ footer a{color:#9aa3c0;font-size:13px;font-weight:700}
 <div id="app">
 <header><a class="bk" href="./">← <span id="hm">&nbsp;Main</span></a><h1>CARI <b>ANOMALI</b></h1><button id="lg">ID</button></header>
 <div id="kp"><div class="k"><b id="k1">0</b><span id="l1">tantangan</span></div><div class="k"><b id="k2">0</b><span id="l2">selesai olehmu</span></div><div class="k"><b id="k3">0</b><span id="l3">keanehan</span></div></div>
-<div id="fl"><button data-f="all" class="on">ALL</button><button data-f="room">🏠</button><button data-f="diff">A≠B</button><button data-f="grid">▦</button><button data-f="1">LV1</button><button data-f="2">LV2</button><button data-f="3">LV3</button></div>
+<div id="fl"></div>
 <div id="vw"><div id="gr"></div></div>
 <footer><button id="pv">‹</button><div id="pg">1/1</div><button id="nx">›</button><a href="privacy.html" id="pr">Privasi</a></footer>
 </div>
 <section class="vh"><h2>Daftar tantangan</h2><!--LIST--></section>
-<script src="scene.js"></script><script src="data.js"></script><script>
+<script src="scene.js?v=5"></script><script src="data.js?v=5"></script><script>
 let L=ST.get('lang')||((navigator.language||'').startsWith('id')?'id':'en'),F='all',pg=0;const $=id=>document.getElementById(id);
 const W={id:['tantangan','selesai olehmu','keanehan','Main','Privasi','Jawaban'],en:['challenges','solved by you','anomalies','Play','Privacy','Answer']};
 function per(){const w=innerWidth,h=$('vw').clientHeight;const cols=w<520?2:w<900?3:5,rows=Math.max(1,Math.floor(h/(w<520?250:300)));return [cols,rows]}
 function draw(){const w=W[L];$('lg').textContent=L.toUpperCase();['l1','l2','l3'].forEach((k,i)=>$(k).textContent=w[i]);$('hm').textContent=' '+w[3];$('pr').textContent=w[4];
- const all=PUZ.slice(),ok=PUZ.filter(p=>ST.get('b'+p.id)).length,an=PUZ.reduce((s,p)=>s+SCENE.hits(p).length,0);$('k1').textContent=PUZ.length;$('k2').textContent=ok;$('k3').textContent=an;
- const ls=all.filter(p=>F==='all'||(p.kind||p.type)===F||String(p.lv)===F),[c,r]=per(),n=c*r,np=Math.max(1,Math.ceil(ls.length/n));pg=Math.min(pg,np-1);
+ const all=CATS.flatMap(c=>c.ids).map(i=>PUZ.find(p=>p.id===i)),ok=all.filter(p=>ST.get('b'+p.id)).length,an=all.reduce((s,p)=>s+SCENE.hits(p).length,0);$('k1').textContent=all.length;$('k2').textContent=ok;$('k3').textContent=an;
+ const ls=all.filter(p=>F==='all'||CATS.find(c=>c.k===F).ids.includes(p.id)),[c,r]=per(),n=c*r,np=Math.max(1,Math.ceil(ls.length/n));pg=Math.min(pg,np-1);
  $('gr').style.gridTemplateColumns=`repeat(${c},1fr)`;$('gr').style.gridTemplateRows=`repeat(${r},1fr)`;
  $('gr').innerHTML=ls.slice(pg*n,pg*n+n).map(p=>{const b=ST.get('b'+p.id),h=SCENE.hits(p);let s=SCENE.svg(p);s=s.replace('</svg>',h.map(x=>`<circle class="mk" cx="${x[0]}" cy="${x[1]}" r="${x[2]}" fill="none" stroke="#ffd23f" stroke-width="8" stroke-dasharray="14 10"/>`).join('')+'</svg>');
-  return `<a class="c" href="./#${p.id}" data-id="${p.id}"><div class="im">${s}</div><div class="mt">#${p.id}<i>LV${p.lv}</i><span>${{grid:'▦',diff:'A≠B'}[p.kind||p.type]||'🏠'}</span><span class="n">${h.length}✕</span></div>${b?`<span class="ok">✓ ${Math.floor(b/60)}:${String(Math.floor(b%60)).padStart(2,'0')}</span>`:''}<span class="ans" role="button" data-a="${p.id}">👁 ${w[5]}</span></a>`}).join('');
+  return `<a class="c" href="./#${p.id}" data-id="${p.id}"><div class="im">${s}</div><div class="mt">#${p.id}<i>LV${p.lv}</i><span>${CATS.find(c=>c.ids.includes(p.id)).i}</span><span class="n">${p.type==='cup'?p.n+'×':p.type==='door'?p.r.length+' 🚪':p.type==='run'?p.stages.length+' LV':h.length+'✕'}</span></div>${b?`<span class="ok">✓ ${Math.floor(b/60)}:${String(Math.floor(b%60)).padStart(2,'0')}</span>`:''}${p.type==='cup'||p.type==='door'?'':`<span class="ans" role="button" data-a="${p.id}">👁 ${w[5]}</span>`}</a>`}).join('');
  $('pg').textContent=(pg+1)+'/'+np;
  document.querySelectorAll('.ans').forEach(b=>b.onclick=e=>{e.preventDefault();e.stopPropagation();b.closest('.c').classList.toggle('show')})}
+$('fl').innerHTML=`<button data-f="all" class="on">ALL</button>`+CATS.filter(c=>c.ids.length).map(c=>`<button data-f="${c.k}" aria-label="${c.t[L]}">${c.i}</button>`).join('');
 document.querySelectorAll('#fl button').forEach(b=>b.onclick=()=>{F=b.dataset.f;pg=0;document.querySelectorAll('#fl button').forEach(x=>x.classList.toggle('on',x===b));draw()});
 $('pv').onclick=()=>{pg=Math.max(0,pg-1);draw()};$('nx').onclick=()=>{pg++;draw()};
 $('lg').onclick=()=>{L=L==='id'?'en':'id';ST.set('lang',L);draw()};
