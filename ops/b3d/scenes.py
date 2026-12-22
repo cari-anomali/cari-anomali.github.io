@@ -515,3 +515,86 @@ def grid_lilin(cols, rows, odd, seed=1):
                 else: cone((x, y, top + .14), .085, .0, .3, (255, 140, 40), emit=2.2, v=12)
     lights(warm=(1, .75, .5), warm_loc=(0, -2, 6), warm_e=900, moon=.8, world=.12)
     _grid_cam(cols, rows, sx, sy)
+
+# ---------------- KAMAR KOS (2026-12-22) ----------------
+KOS_A = ['lemari', 'cermin', 'kalender', 'sandal', 'kursi']
+def kos(S=(), diff=()):
+    reset()
+    room(wall=(150, 130, 100), wall2=(132, 114, 88), floor=(170, 150, 120), tiles=(8, (150, 130, 104)))
+    # bed (kasur) along back wall, left
+    box((-1.4, 1.9, .2), (2.2, 1.6, .4), WOOD2)
+    with dtag('sprei', diff):
+        box((-1.4, 1.9, .5), (2.1, 1.5, .22), (90, 120, 190) if not on('sprei', diff) else (200, 90, 90), bev=.05)
+    box((-2.1, 1.9, .7), (.5, 1.0, .18), (240, 236, 226), bev=.06)
+    # wardrobe on left wall (front side)
+    wx, wy = -2.6, -1.0
+    box((wx, wy, 1.1), (.7, 1.4, 2.2), WOOD)
+    if 'lemari' in S:
+        with tag('lemari'):
+            box((wx + .36, wy + .2, 1.1), (.02, .5, 2.0), (4, 4, 6), bev=0)
+            eyes(wx + .38, wy + .2, 1.55, face='x', gap=.12, r=.04)
+    else:
+        box((wx + .36, wy, 1.1), (.02, .02, 2.0), WOOD2, bev=0)
+    box((wx + .37, wy - .15, 1.1), (.04, .05, .2), (200, 190, 140), metal=.6, bev=0)
+    box((wx + .37, wy + .15, 1.1), (.04, .05, .2), (200, 190, 140), metal=.6, bev=0)
+    # mirror on back wall
+    mx = -.1
+    box((mx, 2.97, 1.6), (.7, .04, 1.3), WOOD2)
+    box((mx, 2.945, 1.6), (.58, .02, 1.18), (170, 190, 200), rough=.05, metal=.6)
+    if 'cermin' in S:
+        with tag('cermin'):
+            box((mx, 2.93, 1.45), (.22, .01, .75), (240, 238, 230), bev=.04, emit=1.2)
+            ball((mx, 2.93, 1.92), .13, (240, 238, 230), sc=(1, .1, 1.15), emit=1.2)
+            eyes(mx, 2.915, 1.93, gap=.08, r=.025)
+    # calendar + window
+    with tag('kalender' if 'kalender' in S else None):
+        calendar_back(1.1, 2.2, '32' if 'kalender' in S else '14')
+    window_back(-1.2, 2.5, w=1.1, h=.9)
+    # desk + chair (right)
+    with dtag('meja', diff):
+        table(1.7, 1.6, top=WOOD if not on('meja', diff) else (60, 120, 90), s=.8)
+    with dtag('laptop', diff):
+        box((1.7, 1.6, .84), (.5, .35, .03), (40, 44, 52))
+        box((1.7, 1.78, 1.0), (.5, .03, .32), (40, 44, 52)); box((1.7, 1.76, 1.0), (.44, .01, .26), (60, 140, 230) if not on('laptop', diff) else (230, 80, 60), emit=1.5)
+    if 'kursi' in S:
+        with tag("kursi"): chair(1.4, -2.3, rz=170, up=True, zf=-1.7)
+    else:
+        chair(1.6, .9, rz=170)
+    # standing fan
+    cyl((.6, -.2, .03), .25, .06, (60, 60, 66), v=20)
+    cyl((.6, -.2, .6), .03, 1.1, (200, 200, 206), metal=.4)
+    cyl((.6, -.24, 1.2), .3, .08, (90, 170, 220), rot=(90, 0, 0), v=20)
+    # sandals: on floor (normal) or stuck high on left wall (anomaly)
+    SC = (30, 150, 90)
+    if 'sandal' in S:
+        with tag('sandal'):
+            for dy in (-.15, .15):
+                box((-2.96, .6 + dy, 2.9), (.04, .22, .5), SC, bev=.03)
+    else:
+        for dx in (-.15, .15):
+            box((1.0 + dx, -2.2, .03), (.22, .5, .04), SC, bev=.03)
+    # rug + gallon
+    box((-.6, .2, .006), (1.6, 1.1, .012), (150, 60, 60), bev=0)
+    cyl((2.5, -.6, .3), .17, .6, (120, 190, 230), rough=.1)
+    lights(warm=(1, .8, .55), warm_loc=(.2, .2, 3.6), warm_e=500, moon=.5, world=.08)
+    camera(loc=(6.6, -7.6, 5.8), look=(-.2, .4, 1.3), lens=45)
+
+def grid_pocong_n(cols, rows, odds, seed=1):
+    """COUNT mechanic (2026-12-22): several pocong have open red eyes; each tagged o0,o1,..."""
+    reset(); random.seed(seed)
+    box((0, 0, -.05), (60, 60, .1), (28, 34, 30), bev=0)
+    sx, sy = 1.0, 1.15; odds = [tuple(o) for o in odds]
+    for j in range(rows):
+        for i in range(cols):
+            x = (i - (cols - 1) / 2) * sx + random.uniform(-.08, .08); y = ((rows - 1) / 2 - j) * sy + random.uniform(-.06, .06)
+            isO = (i, j) in odds; C = (226, 222, 212)
+            with tag('o%d' % odds.index((i, j)) if isO else None):
+                box((x, y, .45), (.42, .38, .9), C, bev=.12)
+                ball((x, y, .98), .22, C, sc=(1, 1, 1.1)); cone((x, y, 1.18), .09, 0, .14, C)
+                cyl((x, y, .78), .23, .05, (180, 174, 160), v=12)
+                ball((x, y - .16, .98), .14, (60, 58, 70), sc=(1, .45, 1.1))
+                if isO: eyes(x, y - .25, 1.0, gap=.1, r=.035, e=8)
+                else:
+                    for d in (-.05, .05): box((x + d, y - .235, 1.0), (.06, .01, .012), (20, 20, 24), bev=0)
+    lights(warm=(.8, 1, .85), warm_loc=(0, -2, 6), warm_e=900, moon=1.0, world=.15)
+    _grid_cam(cols, rows, sx, sy)

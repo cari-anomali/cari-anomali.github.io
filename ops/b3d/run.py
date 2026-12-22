@@ -8,6 +8,8 @@ name,S,diff,out,smp=a[0],[x for x in a[1].split(',') if x],[x for x in a[2].spli
 res=a[5] if len(a)>5 else ''
 if name.startswith('glil'):
     _,c,rr,ox,oy,seed=name.split(':');scenes.grid_lilin(int(c),int(rr),(int(ox),int(oy)),int(seed))
+elif name.startswith('gpn'):
+    _,c,rr,seed,od=name.split(':');scenes.grid_pocong_n(int(c),int(rr),[tuple(map(int,p.split('.'))) for p in od.split('_')],int(seed))
 elif name.startswith('gpoc'):
     _,c,rr,ox,oy,seed=name.split(':');scenes.grid_pocong(int(c),int(rr),(int(ox),int(oy)),int(seed))
 elif name.startswith('grid'):
@@ -17,6 +19,6 @@ else:
     getattr(scenes,name)(S,diff)
 if res:
     w,h,lens=res.split('x');sc=bpy.context.scene;sc.render.resolution_x=int(w);sc.render.resolution_y=int(h);sc.camera.data.lens=float(lens)
-h=hits(maxr=72 if name.startswith(('grid','gpoc','glil')) else 120);render(out,smp)
+h=hits(maxr=72 if name.startswith(('grid','gpoc','glil','gpn')) else 120);render(out,smp)
 json.dump(h,open(out.rsplit('.',1)[0]+'.json','w'))
 print('HITS',h)
