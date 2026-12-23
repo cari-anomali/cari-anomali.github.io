@@ -516,6 +516,20 @@
    "song": null,
    "d": "2026-12-23",
    "note": "editor shows full-length music waveform"
+  },
+  {
+   "id": "J",
+   "yt": "G1HW4atsz5g",
+   "song": "Inescapable",
+   "d": "2026-12-23",
+   "note": "15:00 run (15:15): editor shows full-length music waveform"
+  },
+  {
+   "id": "K",
+   "yt": "z17HaLcjgAk",
+   "song": "A Night Alone",
+   "d": "2026-12-23",
+   "note": "15:00 run (15:12): editor shows full-length music waveform; scheduled 2026-12-23 19:00 confirmed"
   }
  ],
  "metrics": {
@@ -807,6 +821,46 @@
     },
     "articles": "all 0 impressions"
    }
+  },
+  "2026-12-23T15:15+08": {
+   "yt_views": {
+    "z17HaLcjgAk": 0,
+    "G1HW4atsz5g": 883,
+    "o9p6sVyySds": 1200,
+    "wIDYB7H-HA8": 1838,
+    "94TlQ5okwcQ": 1340,
+    "_QJGiyqwB5s": 1076,
+    "tv-gG9bsvHs": 1346,
+    "27HLrKoG424": 1271,
+    "zocyWlSVxxI": 1302,
+    "FlMkTayT3Rw": 1204,
+    "4t6u3qD2wcQ": 1494,
+    "hP21oP3N6b0": 97,
+    "nGGhAdGhPVQ": 428
+   },
+   "views_src": "Studio content list (Shorts tab) 15:15",
+   "chose_pct": null,
+   "avg_pct": null,
+   "pct_note": "not re-read at 15:00 (read at 12:45)",
+   "comments_studio_count": {
+    "wIDYB7H-HA8": 2,
+    "94TlQ5okwcQ": 10,
+    "tv-gG9bsvHs": 20,
+    "27HLrKoG424": 4,
+    "others": 0
+   },
+   "new_comments_since_12": 0,
+   "site_visits": {
+    "2026-12-18": 19,
+    "2026-12-19": 30,
+    "2026-12-20": 5,
+    "2026-12-21": 12,
+    "2026-12-22": 6,
+    "2026-12-23": 3
+   },
+   "site_visits_note": "12-23 partial (15:15)",
+   "search_console": null,
+   "search_console_note": "not re-read at 15:00; latest in 12:45 entry (asof 2026-12-21)"
   }
  },
  "interactions": [
@@ -945,7 +999,7 @@
    "puzzle": "301 rescue (new category 4 engine on site) + 204 door (hospital)",
    "shorts": "J G1HW4atsz5g rescue public + K z17HaLcjgAk doors scheduled 19:00, music Inescapable / A Night Alone submitted (processing)",
    "seo": "a/tempat-sembunyi-paling-aman-petak-umpet.html (ChatGPT+Gemini 2 rounds, Grok limit)",
-   "result": "success at 12:00 slot; 15:00: confirm K scheduled + music waveforms J/K"
+   "result": "success at 12:00 slot; 15:00 run (fired 15:05): K scheduled 19:00 confirmed, music waveform J+K confirmed; next 12:00: confirm K public"
   }
  },
  "log": [
