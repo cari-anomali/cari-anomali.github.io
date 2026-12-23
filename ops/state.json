@@ -6,7 +6,7 @@
  "channel_id": "UC67Ity-UlsosMbNOgxYJ0mg",
  "goal": "single Short >= 10,000 views within 14 days (28 Shorts by 2027-01-02)",
  "stop_rule": "28 Shorts with none >=10k AND viewed-vs-swiped <60% AND avg % viewed <75% -> stop; any >=10k -> keep formula; metrics ok but no 10k -> extend 14 days",
- "puzzles": 28,
+ "puzzles": 30,
  "shorts": [
   {
    "id": "A",
@@ -167,7 +167,7 @@
    "style_note": "NEW mechanic count.html#H: Blender grids c1-c3, flash 2.6/2.2/1.8s, Q 1.2s, reveal 1.5s; replaces levels slot (levels chose% weakest)",
    "answer": "2,3,5",
    "file": "vid/cari-anomali-H.mp4",
-   "status": "scheduled 2026-12-22 19:00 (GMT+8)",
+   "status": "public 2026-12-22 19:00 (confirmed 12/23 12:10)",
    "lang": "id",
    "bg": "A-ish (3D render)",
    "article": "a/tes-hitung-cepat.html",
@@ -207,7 +207,84 @@
    "file": "vid/cari-anomali-I.mp4",
    "lang": "id",
    "tags": 5,
-   "by": "founder chat 12/22"
+   "by": "founder chat 12/22",
+   "status": "public 2026-12-22 17:41",
+   "music": "full music waveform in editor 12/23 12:25 (song name not read)",
+   "views_20261223_1215": 1795,
+   "chose_pct": 56.6
+  },
+  {
+   "id": "J",
+   "yt": "G1HW4atsz5g",
+   "d": "2026-12-23",
+   "cat": "4 selamatkan",
+   "topic": "TOLONG DIA! Sembunyi di mana? (lemari/kolong/gorden, 3 kamar)",
+   "style_note": "NEW mechanic b3d/rescue.py + rescue.html#J (Blender 720x1280): room 1 demo wrong pick (C gorden short -> feet seen, KETAHUAN), room 2 viewer picks (A), room 3 answer NOT shown (C)",
+   "answer": "demo B, A, (C)",
+   "origin": "idea umum 'sembunyi dari hantu'; kamar kos, lemari/kolong/gorden, petunjuk mata/rambut/kardus/kaki, tokoh mas kos + pocong dibuat sendiri, suara sintetis",
+   "file": "vid/cari-anomali-J.mp4",
+   "sha256": "46c75d327aabe241...",
+   "status": "public 2026-12-23 ~12:35",
+   "lang": "id",
+   "tags": 5,
+   "music": "Inescapable (YouTube Audio Library license, no attribution) saved: 編輯的影片正在處理中",
+   "article": "a/tempat-sembunyi-paling-aman-petak-umpet.html",
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 4,
+      "why": "channel residence country not set (account setting, left to founder)"
+     },
+     {
+      "n": 7,
+      "why": "this routine is read-only for comments; replies by auto-reply routine"
+     }
+    ],
+    "note": "Indonesian title+description, video language Indonesian, 5 tags, not for kids, not altered, no paid promo, check '未發現任何問題' before publish"
+   }
+  },
+  {
+   "id": "K",
+   "yt": "z17HaLcjgAk",
+   "d": "2026-12-23",
+   "cat": "3 pilih pintu",
+   "topic": "PILIH PINTU di lorong rumah sakit (kabut/genangan/ikatan kain)",
+   "style_note": "b3d/doors2.py + doors2.html#K: new scene colours (hospital), new clues mist/puddle/knot, safe = sandals + warm light",
+   "answer": "B, A, (C)",
+   "origin": "doors.py base, new clues & scene by us",
+   "file": "vid/cari-anomali-K.mp4",
+   "sha256": "e207392914756a2e...",
+   "status": "scheduled 2026-12-23 19:00 GMT+8 (Studio: 已排定影片發布時間)",
+   "lang": "id",
+   "tags": 5,
+   "music": "A Night Alone (YouTube Audio Library license, no attribution) saved: 編輯的影片正在處理中",
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 4,
+      "why": "channel residence country not set (account setting, left to founder)"
+     },
+     {
+      "n": 7,
+      "why": "this routine is read-only for comments; replies by auto-reply routine"
+     }
+    ],
+    "note": "Indonesian title+description, video language Indonesian, 5 tags, not for kids, not altered, no paid promo, check '未發現任何問題' before publish"
+   }
   }
  ],
  "articles": [
@@ -334,6 +411,42 @@
     }
    },
    "indexnow": "2026-12-22"
+  },
+  {
+   "url": "a/tempat-sembunyi-paling-aman-petak-umpet.html",
+   "d": "2026-12-23",
+   "kw": "tempat sembunyi paling aman petak umpet / tips menang petak umpet",
+   "short": "J",
+   "game": "inline 3-room help-him-hide (img/rescue)",
+   "debate": {
+    "d": "2026-12-23",
+    "ais": [
+     "ChatGPT",
+     "Gemini"
+    ],
+    "missing": "Grok (x.com/i/grok free tier limit reached)",
+    "rounds": 2,
+    "idea": "Caught often because one body part is still visible to the seeker (feet under short curtain, hair in wardrobe gap): hide from the seeker's view, not your own (Gemini self- vs seeker-occlusion + Russell 2012 + Reinhold 2019 opaque boxes); 3-check labelled our suggestion; exit safety tip (ChatGPT)",
+    "killed": [
+     "ChatGPT: Indonesian school module definition (no primary URL)",
+     "Claude draft: 'not because the spot is bad' as only cause (both: other causes exist -> 'salah satu penyebab')",
+     "rats 'completely silent' (ChatGPT: infrequent; wrote 'nyaris tidak bersuara', AAAS says silent)"
+    ],
+    "score": {
+     "ChatGPT": {
+      "orig": 8,
+      "verif": 8,
+      "search": 6,
+      "track": 9
+     },
+     "Gemini": {
+      "orig": 5,
+      "verif": 6,
+      "search": 5,
+      "track": 8
+     }
+    }
+   }
   }
  ],
  "mix": {
@@ -396,6 +509,13 @@
    "song": "Final Boss",
    "d": "2026-12-22",
    "note": "15:00 run (15:10): editor shows full-length music waveform, no processing banner"
+  },
+  {
+   "id": "I",
+   "yt": "wIDYB7H-HA8",
+   "song": null,
+   "d": "2026-12-23",
+   "note": "editor shows full-length music waveform"
   }
  ],
  "metrics": {
@@ -624,6 +744,69 @@
    "site_visits_note": "12-22 partial (15:10)",
    "search_console": null,
    "search_console_note": "not re-read at 15:00; latest in 14:00 entry (asof 2026-12-20)"
+  },
+  "2026-12-23T12:45+08": {
+   "yt_views": {
+    "G1HW4atsz5g": 0,
+    "wIDYB7H-HA8": 1795,
+    "o9p6sVyySds": 1195,
+    "94TlQ5okwcQ": 1346,
+    "_QJGiyqwB5s": 1013,
+    "tv-gG9bsvHs": 1337,
+    "27HLrKoG424": 1265,
+    "zocyWlSVxxI": 1300,
+    "FlMkTayT3Rw": 1203,
+    "4t6u3qD2wcQ": 1494,
+    "hP21oP3N6b0": 97,
+    "nGGhAdGhPVQ": 428
+   },
+   "views_src": "Studio content list 12:10 + per-video analytics overview 12:15-12:20 (I,H,G,F)",
+   "chose_pct": {
+    "wIDYB7H-HA8": 56.6,
+    "o9p6sVyySds": 40.1,
+    "94TlQ5okwcQ": 50.4,
+    "_QJGiyqwB5s": 29.6
+   },
+   "avg_pct": {
+    "94TlQ5okwcQ": 81,
+    "wIDYB7H-HA8": null,
+    "o9p6sVyySds": null,
+    "_QJGiyqwB5s": null
+   },
+   "avg_pct_note": "I/H/F: Studio shows 資料不足 for average % viewed",
+   "comments_studio_count": {
+    "wIDYB7H-HA8": 2,
+    "94TlQ5okwcQ": 10,
+    "tv-gG9bsvHs": 20,
+    "27HLrKoG424": 4,
+    "others": 0
+   },
+   "unreplied_comments": 0,
+   "subs": 8,
+   "subs_src": "youtube.com/account channel list (8位訂閱者)",
+   "site_visits": {
+    "2026-12-18": 19,
+    "2026-12-19": 30,
+    "2026-12-20": 5,
+    "2026-12-21": 12,
+    "2026-12-22": 6,
+    "2026-12-23": 1
+   },
+   "site_visits_note": "12-23 partial (12:10)",
+   "search_console": {
+    "asof": "2026-12-21",
+    "period": "28d",
+    "clicks": 2,
+    "impr": 4,
+    "pos": 5,
+    "pages": {
+     "https://cari-anomali.github.io/": {
+      "clicks": 2,
+      "impr": 4
+     }
+    },
+    "articles": "all 0 impressions"
+   }
   }
  },
  "interactions": [
@@ -698,6 +881,43 @@
    "src": "YT tv-gG9bsvHs",
    "who": "@GayratZaitov",
    "text": "B"
+  },
+  {
+   "d": "2026-12-22",
+   "src": "YT wIDYB7H-HA8",
+   "who": "@heart2harts-S2U",
+   "text": "C ada bayangan",
+   "note": "replied by auto-reply routine"
+  },
+  {
+   "d": "2026-12-22",
+   "src": "YT 94TlQ5okwcQ",
+   "who": "@fansboboiboyiceaja",
+   "text": "A ngumpul"
+  },
+  {
+   "d": "2026-12-22",
+   "src": "YT 94TlQ5okwcQ",
+   "who": "@rafif_mvsd",
+   "text": "A"
+  },
+  {
+   "d": "2026-12-22",
+   "src": "YT 94TlQ5okwcQ",
+   "who": "@ArsyaSiregar-u4h2u",
+   "text": "A"
+  },
+  {
+   "d": "2026-12-22",
+   "src": "YT 94TlQ5okwcQ",
+   "who": "@IfanRoarw",
+   "text": "Aku pilih A"
+  },
+  {
+   "d": "2026-12-22",
+   "src": "YT 94TlQ5okwcQ",
+   "who": "@EvaNurleniHutapea",
+   "text": "A"
   }
  ],
  "queue": [],
@@ -720,6 +940,12 @@
    "seo": "a/tes-hitung-cepat.html (3 AIs, 2 rounds), IndexNow sent (+track, sitemap)",
    "result": "success at 12:00 slot (fired 13:55); 15:00 run (fired 15:05): H scheduled 19:00 confirmed, music waveform G+H confirmed; next 12:00: confirm H public",
    "founder": "set channel residence country (Indonesia) in Studio settings - audit point 4 missing 4 days"
+  },
+  "2026-12-23": {
+   "puzzle": "301 rescue (new category 4 engine on site) + 204 door (hospital)",
+   "shorts": "J G1HW4atsz5g rescue public + K z17HaLcjgAk doors scheduled 19:00, music Inescapable / A Night Alone submitted (processing)",
+   "seo": "a/tempat-sembunyi-paling-aman-petak-umpet.html (ChatGPT+Gemini 2 rounds, Grok limit)",
+   "result": "success at 12:00 slot; 15:00: confirm K scheduled + music waveforms J/K"
   }
  },
  "log": [
@@ -752,6 +978,12 @@
    "done": "noon already success -> no rerun; confirmed H scheduled 19:00; G/H music waveforms confirmed; metrics snapshot (no new viewer comments)",
    "stuck": "",
    "fix": ""
+  },
+  {
+   "d": "2026-12-23 12:00 (fired 12:05)",
+   "done": "comments (6 new, all replied by auto-reply), metrics, music check I, rescue engine + 301, door 204, 2 Shorts J/K, article + sitemap/llms",
+   "stuck": "Grok free limit; GitHub upload commit failed once (page error) -> retried",
+   "fix": "chose%: doors I 56.6 > cups G 50.4 > count H 40.1 > levels F 29.6. Doors is best new category (1,795 views in 19h, top of channel). Keep doors daily slot; rescue J is first test"
   }
  ],
  "puzzle_log": [
@@ -805,6 +1037,48 @@
    ],
    "anoms": "lemari eyes, cermin pocong reflection, kalender 32, sandal on wall, kursi floating upside down",
    "qa": "Playwright 390x844: 5/5 clicks counted, done shown; scrollHeight 845 vs 844 (pre-existing 1px)"
+  },
+  {
+   "d": "2026-12-23",
+   "id": "301",
+   "type": "rescue (NEW category 4 engine)",
+   "shape": "new b3d/rescue.py: kamar kos, lemari/ranjang/gorden, orang_back (our guy), clues eyes/hair/full/short/win",
+   "r": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "qa": "Playwright 390x844, 360x560, 844x390, 1440x900: no scroll (scrollHeight=innerHeight); taps B,A,C -> 3/3 win; wrong tap -> WRONG"
+  },
+  {
+   "d": "2026-12-23",
+   "id": "204",
+   "type": "door",
+   "shape": "doors2_game.py rounds 11-13 (hospital hallway, mist/puddle/knot)",
+   "r": [
+    [
+     11,
+     1
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     13,
+     2
+    ]
+   ],
+   "qa": "Playwright 390x844: taps B,A,C -> 3/3 win; no scroll"
   }
  ],
  "music_pending_check": []

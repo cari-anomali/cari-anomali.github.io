@@ -30,3 +30,4 @@
 - 新的房間圖要出兩張：直式 720x960 與橫式（run.py 最後加 960x640x52），橫式填 land:{src,hits}。選門：python3 ops/b3d/doors_game.py <回合> 16，圖放 img/door/。
 - 加題後：node ops/thumbs.js <id> 產生 img/t/<id>.jpg → node ops/build.js（在 repo 根目錄跑，讀 ops/track.src.html）→ 改 data.js 或 scene.js 就把 index.html、track.html、ops/track.src.html 的 ?v= 一起加一。
 - 驗收：直式 390x844、360x560、橫式 844x390、電腦 1440x900 四種都不能上下捲，每一關點得過。
+- 2026-12-23：第 4 類救人上線。data.js `type:"rescue"`（借用選門引擎，圖在 img/rescue/<回合>-c/m/o/g*.jpg，`my` 是 ✓✕ 標記的 y）。產生器 `python3 ops/b3d/rescue.py <1-3> game 18`（遊戲 720x960）、`video`（影片 720x1280，f5/）＋ rescue.html。選門第 2 場景 doors2.py（影片 f6/）、doors2_game.py 11–13（遊戲 out/door/）。
