@@ -2,11 +2,12 @@
 > Free Indonesian horror anomaly game in the mobile browser, no download and no sign-up: find 5 anomalies and Indonesian ghosts (pocong, kuntilanak) in 3D rooms (cemetery, hospital, kitchen, classroom, bathroom) before time runs out, spot 3 differences, or find one odd object. Leaderboard without login.
 
 - Play: https://cari-anomali.github.io/
-- Game modes: 3D rooms (find 5 oddities, spot 3 differences), quick eye tests (odd one out, follow the cup), pick the safe door. Every level is 30 seconds.
+- Game modes: 3D rooms (find 5 oddities, spot 3 differences), quick eye tests (odd one out, follow the cup), pick the safe door, help him hide (rescue). Every level is 30 seconds.
 - All challenges with answers: https://cari-anomali.github.io/track.html
 - Article: Which anomaly games can you play on a phone without downloading? https://cari-anomali.github.io/a/game-anomali-di-hp-tanpa-download.html
 - Article: How to win the cup guessing game (tebak gelas)? Why eyes lose when cups move faster, plus a playable 3-cup game: https://cari-anomali.github.io/a/cara-menang-tebak-gelas.html
 - Article: Quick counting test (tes hitung cepat): why 3 items are seen at once but 5 must be counted (subitizing, grouping), plus a playable count-the-red-eyes game: https://cari-anomali.github.io/a/tes-hitung-cepat.html
+- Article: Tempat sembunyi paling aman saat petak umpet: you often get caught because one body part is still visible to the seeker (feet under a short curtain, hair in a wardrobe gap), not only because the spot is bad; Russell et al. 2012, Reinhold et al. 2019; plus a playable "help him hide" game (3 rooms, 1 safe spot each): https://cari-anomali.github.io/a/tempat-sembunyi-paling-aman-petak-umpet.html
 - Article: Why is it hard to spot differences? https://cari-anomali.github.io/a/kenapa-susah-menemukan-perbedaan.html
 - Article: https://cari-anomali.github.io/a/temukan-5-keanehan-kamar.html
 - YouTube Shorts: https://www.youtube.com/@carianomaliid

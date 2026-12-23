@@ -30,22 +30,24 @@ window.PUZ=[
 {id:"010",type:"grid",lv:4,t:{id:"Hanya 1% bisa: guling 3 tali",en:"Only 1%: the 3-tie bolster"},cols:9,rows:12,odd:[1,8],seed:91,base:"guling",oddk:"guling3"}
 ];
 window.TX={
-id:{find:"Cari",found:"Ketemu",time:"Waktu",hint:"Petunjuk",next:"Lanjut",again:"Ulang",share:"Bagikan",all:"Semua tantangan",done:"Semua ketemu!",sec:"detik",tap:"Ketuk yang aneh",give:"Jawaban",lv:"Level",best:"Rekor",copied:"Link disalin",privacy:"Privasi",solved:"Selesai",open:"Main",start:"MULAI",timeup:"WAKTU HABIS!",record:"Rekor",first:"Belum ada rekor. Jadilah yang pertama!",players:"pemain",anoms:"keanehan",diffs:"perbedaan",rank:"Peringkat",of:"dari",board:"Papan Skor",overall:"Semua",name:"Nama kamu",lberr:"Papan skor belum bisa dimuat",diffq:"Seberapa sulit tadi?",easy:"😴 Gampang",okk:"👌 Pas",hard:"😱 Susah",themeq:"Tema seram berikutnya? Kamu yang pilih!",thanks:"Makasih! Tema terbanyak kami buat duluan.",map:"Peta",keep:"LANJUT",pick:"Pintu mana yang aman?",soon:"SEGERA",play:"MAIN",swaps:"tukar",where:"Di mana pocongnya?",wrong:"SALAH!",follow:"Lihat pocongnya. Jangan lepas mata!",reach:"Kamu sampai LV",stage:"level",vv:"tontonan",thisl:"Level ini",th_kunti:"👻 Kuntilanak",th_sekolah:"🏫 Sekolah",th_kos:"🏚 Kos angker",th_jalan:"🛣 Jalan sepi"},
-en:{find:"Find",found:"Found",time:"Time",hint:"Hint",next:"Next",again:"Retry",share:"Share",all:"All challenges",done:"All found!",sec:"sec",tap:"Tap what's wrong",give:"Answer",lv:"Level",best:"Best",copied:"Link copied",privacy:"Privacy",solved:"Solved",open:"Play",start:"START",timeup:"TIME'S UP!",record:"Record",first:"No record yet. Be the first!",players:"players",anoms:"anomalies",diffs:"differences",rank:"Rank",of:"of",board:"Leaderboard",overall:"Overall",name:"Your name",lberr:"Leaderboard unavailable",diffq:"How hard was it?",easy:"😴 Easy",okk:"👌 Just right",hard:"😱 Hard",themeq:"Next scary theme? You choose!",thanks:"Thanks! The top theme gets made first.",map:"Map",keep:"CONTINUE",pick:"Which door is safe?",soon:"SOON",play:"PLAY",swaps:"swaps",where:"Where is the pocong?",wrong:"WRONG!",follow:"Watch the pocong. Don't blink!",reach:"You reached LV",stage:"levels",vv:"views",thisl:"This level",th_kunti:"👻 Kuntilanak",th_sekolah:"🏫 School",th_kos:"🏚 Haunted dorm",th_jalan:"🛣 Empty road"}};
+id:{find:"Cari",found:"Ketemu",time:"Waktu",hint:"Petunjuk",next:"Lanjut",again:"Ulang",share:"Bagikan",all:"Semua tantangan",done:"Semua ketemu!",sec:"detik",tap:"Ketuk yang aneh",give:"Jawaban",lv:"Level",best:"Rekor",copied:"Link disalin",privacy:"Privasi",solved:"Selesai",open:"Main",start:"MULAI",timeup:"WAKTU HABIS!",record:"Rekor",first:"Belum ada rekor. Jadilah yang pertama!",players:"pemain",anoms:"keanehan",diffs:"perbedaan",rank:"Peringkat",of:"dari",board:"Papan Skor",overall:"Semua",name:"Nama kamu",lberr:"Papan skor belum bisa dimuat",diffq:"Seberapa sulit tadi?",easy:"😴 Gampang",okk:"👌 Pas",hard:"😱 Susah",themeq:"Tema seram berikutnya? Kamu yang pilih!",thanks:"Makasih! Tema terbanyak kami buat duluan.",map:"Peta",keep:"LANJUT",hide:"Sembunyi di mana?",pick:"Pintu mana yang aman?",soon:"SEGERA",play:"MAIN",swaps:"tukar",where:"Di mana pocongnya?",wrong:"SALAH!",follow:"Lihat pocongnya. Jangan lepas mata!",reach:"Kamu sampai LV",stage:"level",vv:"tontonan",thisl:"Level ini",th_kunti:"👻 Kuntilanak",th_sekolah:"🏫 Sekolah",th_kos:"🏚 Kos angker",th_jalan:"🛣 Jalan sepi"},
+en:{find:"Find",found:"Found",time:"Time",hint:"Hint",next:"Next",again:"Retry",share:"Share",all:"All challenges",done:"All found!",sec:"sec",tap:"Tap what's wrong",give:"Answer",lv:"Level",best:"Best",copied:"Link copied",privacy:"Privacy",solved:"Solved",open:"Play",start:"START",timeup:"TIME'S UP!",record:"Record",first:"No record yet. Be the first!",players:"players",anoms:"anomalies",diffs:"differences",rank:"Rank",of:"of",board:"Leaderboard",overall:"Overall",name:"Your name",lberr:"Leaderboard unavailable",diffq:"How hard was it?",easy:"😴 Easy",okk:"👌 Just right",hard:"😱 Hard",themeq:"Next scary theme? You choose!",thanks:"Thanks! The top theme gets made first.",map:"Map",keep:"CONTINUE",hide:"Where to hide?",pick:"Which door is safe?",soon:"SOON",play:"PLAY",swaps:"swaps",where:"Where is the pocong?",wrong:"WRONG!",follow:"Watch the pocong. Don't blink!",reach:"You reached LV",stage:"levels",vv:"views",thisl:"This level",th_kunti:"👻 Kuntilanak",th_sekolah:"🏫 School",th_kos:"🏚 Haunted dorm",th_jalan:"🛣 Empty road"}};
 window.ST={get(k){try{return JSON.parse(localStorage.getItem('ca-'+k))}catch(e){return null}},set(k,v){try{localStorage.setItem('ca-'+k,JSON.stringify(v))}catch(e){}}};
 
 // ===== V4 (2026-12-22): Shorts with >= VMIN views become levels in the "viral" lane automatically =====
 window.VMIN=1000;
 // v = views read from the channel page (update daily). pid = playable level for that Short.
 window.VID=[
-{yt:"4t6u3qD2wcQ",pid:"001",v:1490},
+{yt:"4t6u3qD2wcQ",pid:"001",v:1494},
 {yt:"FlMkTayT3Rw",pid:"002",v:1203},
-{yt:"27HLrKoG424",pid:"102",v:1236},
-{yt:"tv-gG9bsvHs",pid:"103",v:1288},
-{yt:"zocyWlSVxxI",pid:"101",v:1298},
-{yt:"_QJGiyqwB5s",pid:"104",v:999},
-{yt:"94TlQ5okwcQ",pid:"110",v:317},
-{yt:"wIDYB7H-HA8",pid:"201",v:0}
+{yt:"27HLrKoG424",pid:"102",v:1265},
+{yt:"tv-gG9bsvHs",pid:"103",v:1337},
+{yt:"zocyWlSVxxI",pid:"101",v:1300},
+{yt:"_QJGiyqwB5s",pid:"104",v:1013},
+{yt:"94TlQ5okwcQ",pid:"110",v:1346},
+{yt:"wIDYB7H-HA8",pid:"201",v:1795},
+{yt:"G1HW4atsz5g",pid:"301",v:0},
+{yt:"z17HaLcjgAk",pid:"204",v:0}
 ];
 (function(){const by=id=>PUZ.find(p=>p.id===id),g=(cols,rows,odd,seed,base,oddk)=>({type:"grid",cols,rows,odd,seed,base,oddk}),li=(n,h)=>({type:"pic",src:"img/lilin-"+n+".jpg",hits:[h]});
 PUZ.push(
@@ -63,6 +65,8 @@ PUZ.push(
 // door: 3 rounds, r = render number in img/door/, s = safe door 0-2
 {id:"201",type:"door",lv:1,r:[[1,2],[2,0],[3,1]],t:{id:"Lorong kos: 3 pintu",en:"Boarding house: 3 doors"}},
 {id:"202",type:"door",lv:2,r:[[4,2],[5,0],[6,1]],t:{id:"Lantai 2: lihat ke bawah",en:"Floor 2: look down"}},
+{id:"204",type:"door",lv:2,r:[[11,1],[12,0],[13,2]],t:{id:"Lorong rumah sakit: 3 pintu",en:"Hospital hallway: 3 doors"}},
+{id:"301",type:"rescue",lv:1,my:470,r:[[1,1],[2,0],[3,2]],t:{id:"Kamar kos: sembunyi di mana?",en:"Dorm room: where to hide?"}},
 {id:"203",type:"door",lv:3,r:[[7,2],[8,1],[9,0]],t:{id:"Lantai 3: jangan salah",en:"Floor 3: no mistakes"}}
 )})();
 // 5 big categories (founder 2026-12-22). A puzzle falls into one by type; a category with no level yet shows as "soon".
@@ -73,5 +77,5 @@ const hid=id=>HIDE.includes(id)&&!VID.some(x=>x.pid===id&&x.v>=VMIN),of=t=>PUZ.f
 return [{k:"r3d",c:"#ffd23f",i:"👻",img:"img/r-rs-l.jpg",t:{id:"Ruang 3D",en:"3D Room"}},
 {k:"flat",c:"#38c6ff",i:"👀",img:"img/cat-2.jpg",t:{id:"Tes Mata",en:"Quick Eyes"}},
 {k:"door",c:"#ff8a3c",i:"🚪",img:"img/door/1-c.jpg",t:{id:"Pilih Pintu",en:"Pick a Door"}},
-{k:"rescue",c:"#45e08c",i:"🛟",t:{id:"Selamatkan!",en:"Save Them!"}},
+{k:"rescue",c:"#45e08c",i:"🛟",img:"img/rescue/1-c.jpg",t:{id:"Selamatkan!",en:"Save Them!"}},
 {k:"breath",c:"#b780ff",i:"🤫",t:{id:"Tahan Napas",en:"Hold Breath"}}].map(c=>(c.ids=of(c.k),c))})();
