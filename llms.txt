@@ -1,9 +1,10 @@
 # Cari Anomali
-> Free Indonesian horror anomaly game in the mobile browser, no download and no sign-up: find 5 anomalies and Indonesian ghosts (pocong, kuntilanak) in 3D rooms (cemetery, hospital, kitchen, classroom, bathroom) before time runs out, spot 3 differences, or find one odd object. Leaderboard without login.
-
+> Free Indonesian 3D horror mini-game in the browser, no download, sign-in optional: 728 levels = 26 places in Indonesia (Jakarta, Bandung, Yogyakarta, Surabaya, Bali, Medan, Manado, Jayapura…) × 7 ways to play × 4 styles. Every level is at most 30 seconds. Race 2–8 friends on the same level through a room link. Stories are fiction.
 - Play: https://cari-anomali.github.io/
-- Game modes: 3D rooms (find 5 oddities, spot 3 differences), quick eye tests (odd one out, follow the cup), pick the safe door, help him hide (rescue). Every level is 30 seconds.
-- All challenges with answers: https://cari-anomali.github.io/track.html
+- 7 ways to play: CARI (find 5 oddities), PINDAI (spot the one that differs), IKUTI (follow the red eyes), PILIH (pick the safe way), UMPET (hide), TAHAN (hold your breath), INGAT (remember what changed).
+- Play with friends (Main Bareng): https://cari-anomali.github.io/#main
+- All 728 levels by place: https://cari-anomali.github.io/track.html
+- Older puzzles (rooms, 3 differences, cups): https://cari-anomali.github.io/klasik.html
 - Article: Which anomaly games can you play on a phone without downloading? https://cari-anomali.github.io/a/game-anomali-di-hp-tanpa-download.html
 - Article: How to win the cup guessing game (tebak gelas)? Why eyes lose when cups move faster, plus a playable 3-cup game: https://cari-anomali.github.io/a/cara-menang-tebak-gelas.html
 - Article: Quick counting test (tes hitung cepat): why 3 items are seen at once but 5 must be counted (subitizing, grouping), plus a playable count-the-red-eyes game: https://cari-anomali.github.io/a/tes-hitung-cepat.html
