@@ -31,3 +31,15 @@
 - 加題後：node ops/thumbs.js <id> 產生 img/t/<id>.jpg → node ops/build.js（在 repo 根目錄跑，讀 ops/track.src.html）→ 改 data.js 或 scene.js 就把 index.html、track.html、ops/track.src.html 的 ?v= 一起加一。
 - 驗收：直式 390x844、360x560、橫式 844x390、電腦 1440x900 四種都不能上下捲，每一關點得過。
 - 2026-12-23：第 4 類救人上線。data.js `type:"rescue"`（借用選門引擎，圖在 img/rescue/<回合>-c/m/o/g*.jpg，`my` 是 ✓✕ 標記的 y）。產生器 `python3 ops/b3d/rescue.py <1-3> game 18`（遊戲 720x960）、`video`（影片 720x1280，f5/）＋ rescue.html。選門第 2 場景 doors2.py（影片 f6/）、doors2_game.py 11–13（遊戲 out/door/）。
+
+
+## V6（2026-12-24）新網站：728 關＋登入＋排行榜＋多人對戰，以這節為準（取代 V5 的網站規則與「每天新增 1 題」）
+- 首頁 index.html ＝ 26 個地方 × 7 種玩法 × 4 種形態 ＝ 728 關，只有印尼文。程式在 js/（eng、levels、places、kinds 是關卡；net 是登入與排行榜；room 是多人對戰；app 是介面；fb.js 是打包好的 Firebase）。**每天不用再加題，也不要改寫 index.html。**
+- 舊遊戲搬到 klasik.html（data.js、scene.js、fig.js、img/ 照舊給它用，不刪）；舊連結 /#019 這種三位數會自動轉到 klasik.html#019。舊題目不再新增，VID、CATS 不用再維護。
+- 關卡編號：(地方序號 0–25)×28＋(玩法 0–6)×4＋(形態 0–3)＋1。直達網址：/#l57 關卡、/#k1～#k7 玩法、/#p1～#p26 地方、/#main 多人對戰。影片說明要放「同一玩法、同一地方」那一關的網址，不能放舊題號。
+- 資料：Firebase 專案 cari-anomali（bin@，免費 Spark，Realtime Database 新加坡）。規則正本 ops/firebase-rules.json；改規則要先在兩個訪客帳號上試過。u＝總榜、w/<週>＝週榜、lv/<關>＝單關、p＝本人進度、r＝房間。
+- 多人對戰：2–8 人、同一關同時開始、最快過關贏；訪客不用登入也能玩，但不上排行榜。免費額度是同時 100 人連線，只有在房間裡才算；接近上限要告訴創辦人。
+- 上線規則：改 js/ 任何檔，index.html 的 ?v= 要一起加一。node ops/build.js 只重做 track.html 與 sitemap，不動 index.html；造訪計數片段（siapasalah）每頁都要在。
+- 每一關最長 30 秒；直式、橫式、電腦都不能上下捲；遊戲與網站文字只用印尼文。
+- 每天照舊：Shorts（RULES.md 第二十九節）＋1 篇 SEO（a/）。文章要能玩時，連到新的關卡網址。
+- 舊的 Apps Script 排行榜與 Stats 只剩 klasik.html 在用；EVOLVE.md 的過關率題目改看 Firebase 的 u 與 lv 筆數。
