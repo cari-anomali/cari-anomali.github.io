@@ -15,7 +15,7 @@ const TX=k=>W[k]||k,DB={get(k,d){try{return JSON.parse(localStorage.getItem('ca_
 let SC=DB.get('sc',{});const best=n=>SC[n]||0,stars=(s,k)=>!s?0:k===5?3:s<13?3:s<22?2:1,kOf=n=>((n-1)%28)/4|0,vOf=n=>(n-1)%4,pOf=n=>(n-1)/28|0,NO=(p,k,v)=>p*28+k*4+v+1;
 const tot=()=>Object.keys(SC).reduce((a,n)=>a+stars(SC[n],kOf(+n)),0),done=()=>Object.keys(SC).length;
 const seqN=n=>{let p=pOf(n),k=kOf(n),v=vOf(n);if(++k>6){k=0;if(++v>3){v=0;p=(p+1)%26}}return NO(p,k,v)},nextNew=()=>{let n=DB.get('last',0)||1;for(let i=0;i<728;i++){if(!best(n))return n;n=seqN(n)}return 1};
-let rn;try{rn=new T3.WebGLRenderer({canvas:$('cv'),antialias:true,powerPreference:'high-performance'})}catch(e){$('er').style.display='grid';$('er').textContent='Browser ini tidak mendukung 3D (WebGL).'}
+let PT0=0,WT=0,rn;try{rn=new T3.WebGLRenderer({canvas:$('cv'),antialias:true,powerPreference:'high-performance'})}catch(e){$('er').style.display='grid';$('er').textContent='Browser ini tidak mendukung 3D (WebGL).'}
 let PRX=Math.min(window.devicePixelRatio||1,1.75);if(rn){rn.setPixelRatio(PRX);rn.shadowMap.enabled=true;rn.shadowMap.type=T3.PCFSoftShadowMap;rn.toneMapping=T3.ACESFilmicToneMapping;rn.toneMappingExposure=1.2}
 const cam=new T3.PerspectiveCamera(50,1,.1,160);let cur=0,k0=null,lv=null,ph='idle',el=0,pen=0,TT=0,rings=[],tasks=[],CW=1,CH=1,jump=null,RUN=0,mapK=0,PRT=null;
 const px=v=>{const p=v.clone().project(cam);return{x:(p.x+1)/2*CW,y:(1-p.y)/2*CH}};
@@ -25,7 +25,7 @@ const g={r:rn,px,rpx(v,r){const a=px(v),u=V(0,1,0).applyQuaternion(cam.quaternio
  miss(n){pen+=2;SF.no();const d=document.createElement('div');d.className='ms';d.textContent='−2';d.style.left=n.px+'px';d.style.top=n.py+'px';$('ov').appendChild(d);setTimeout(()=>d.remove(),700)},
  after(s,f){tasks.push({t:TT+s,f,r:RUN})},fade(a){$('fd').style.opacity=a},breath(b){$('br').firstElementChild.style.height=cl(b,0,1)*100+'%';$('br').className=b<.3?'w':''},
  choice(a){$('ch').innerHTML=a.map((x,i)=>`<button data-a="ch" data-i="${i}">${x}</button>`).join('');$('ch').classList.add('on')},
- win(){if(ph!=='play')return;ph='won';SF.win();g.say('');g.after(.8,()=>end(true))},
+ win(){if(ph!=='play')return;ph='won';WT=(performance.now()-PT0)/1000+pen;SF.win();g.say('');g.after(.8,()=>end(true))},
  lose(m){if(ph!=='play')return;ph='lost';g.say('');$('ch').classList.remove('on');g.fade(0);lv.reveal&&lv.reveal();const q=[0,1,6].includes(lv.k);g.after(q?1.3:.15,()=>{scare();g.after(1.05,()=>end(false,m))})}};
 function ringPos(){rings.forEach(r=>{const a=px(r.v),q=Math.max(24,g.rpx(r.v,r.r))*2;r.d.style.cssText=`left:${a.x}px;top:${a.y}px;width:${q}px;height:${q}px`})}
 function scare(){const h=ghost(lv.s,0,0,0,0,1,{reach:1}),q=grp(lv.s);q.add(h);h.position.set(0,-1.62,0);pl(q,0xffd0c0,2.2,5,0,.7,1);jump={q,t:0,h};g.clear();SF.scream()}
@@ -36,8 +36,8 @@ function open_(n,auto){RUN++;tasks=[];g.clear();$('ov').innerHTML='';$('ch').cla
 function head(){if(!cur)return;$('nm').innerHTML=I(k0.ic)+k0.n;$('pk').innerHTML=K.map((k,i)=>`<button style="--c:${k.c}" class="${k===k0?'on':''}" data-a="lv" data-n="${NO(pOf(cur),i,vOf(cur))}" aria-label="${k.n}">${I(k.ic)}${k.s||k.n}</button>`).join('');$('mu').innerHTML=I(MUTE?'<path d="M4 9v6h4l5 4V5L8 9zM17 9l5 6M22 9l-5 6"/>':'<path d="M4 9v6h4l5 4V5L8 9zM17 8.5a5 5 0 010 7M19.5 6a9 9 0 010 12"/>')}
 const PLAYI='<path d="M7 4l13 8-13 8z"/>',ST5=n=>'★'.repeat(n)+'☆'.repeat(3-n);
 function intro(){const P=lv.P,b=best(cur);$('di').innerHTML=`<div class="ic">${I(k0.ic)}</div><h2>${k0.n}</h2><p>${ASK[lv.k][lv.kv]}</p><div class="meta"><span>#${cur}</span><span>${P.n}</span><span>${I(LN[lv.kv][1])}${LN[lv.kv][0]}</span>${b?`<span style="color:var(--y)">${ST5(stars(b,lv.k))}</span>`:''}</div><button class="big" data-a="start">${I(PLAYI)}MULAI</button>`;$('dl').classList.add('on')}
-function start(){au();$('dl').classList.remove('on');const r=RUN;let n=3;(function c(){if(r!==RUN)return;if(n){$('cd').textContent=n;tone(n===1?660:440,.15,'sine',.25);n--;setTimeout(c,550)}else{$('cd').textContent='';ph='play';el=pen=0;lv.start()}})()}
-function end(w,m){const s=el+pen,n=w?stars(s,lv.k):0;$('st').classList.remove('lo');if(w){const o=SC[cur];if(!o||s<o){SC[cur]=+s.toFixed(2);DB.set('sc',SC);NET.save(cur,SC[cur],n-stars(o||0,lv.k))}if(!ROOM.race)DB.set('last',seqN(cur))}if(ROOM.race){ROOM.end(w,s);return}
+function start(){au();$('dl').classList.remove('on');const r=RUN;let n=3;(function c(){if(r!==RUN)return;if(n){$('cd').textContent=n;tone(n===1?660:440,.15,'sine',.25);n--;setTimeout(c,550)}else{$('cd').textContent='';ph='play';PT0=performance.now();el=pen=0;lv.start()}})()}
+function end(w,m){const s=el+pen,n=w?stars(s,lv.k):0;$('st').classList.remove('lo');if(w){const o=SC[cur];if(!o||s<o){SC[cur]=+s.toFixed(2);DB.set('sc',SC);NET.save(cur,SC[cur],n-stars(o||0,lv.k))}if(!ROOM.race)DB.set('last',seqN(cur))}if(ROOM.race){ROOM.end(w,WT);return}
  $('di').innerHTML=`<h2 style="color:${w?'var(--y)':'var(--r)'}">${w?'LOLOS!':'TERTANGKAP'}</h2>${w?`<div style="font-size:38px;color:var(--y);line-height:1">${ST5(n)}</div><p>${s.toFixed(1)} detik</p>`:`<p>${m||TX('up')}</p>`}<div class="row"><button class="big s" data-a="again">${TX('again')}</button><button class="big" data-a="nx">${TX('next')}</button></div><button class="big s" data-a="lbl">${I(TRO)}Peringkat level ini</button>`;$('dl').classList.add('on')}
 function time(r){$('tm').textContent=Math.ceil(r);$('tm').className=r<=8&&r>0?'lo':'';$('tb').firstElementChild.style.transform='scaleX('+r/30+')'}
 const TRO='<path d="M7 4h10v5a5 5 0 01-10 0zM7 6H3c0 3 1.5 5 4 5M17 6h4c0 3-1.5 5-4 5M12 14v4M8 20h8"/>',USR='<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"/>';
