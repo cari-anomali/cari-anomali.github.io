@@ -1,0 +1,51 @@
+<!DOCTYPE html><meta charset="utf-8"><style>
+*{margin:0;box-sizing:border-box}body{width:720px;height:1280px;overflow:hidden;background:#07080e;font-family:"Inter Display",Inter,sans-serif;font-weight:900;color:#fff;letter-spacing:-.03em}
+#cam{position:absolute;inset:0;overflow:hidden;transform-origin:50% 58%}#cam img{position:absolute;inset:0;width:720px;height:1280px;visibility:hidden}
+#vg{position:absolute;inset:0;background:radial-gradient(90% 62% at 50% 55%,#0000 45%,#04050bd9 100%),linear-gradient(#04050be6,#0000 22%)}
+#top{position:absolute;left:0;right:0;top:44px;display:flex;justify-content:center;gap:16px}
+#top span{width:92px;height:92px;border-radius:24px;background:#0b0e1acc;border:5px solid #3a4266;display:grid;place-items:center;font-size:54px;color:#8a93b8}
+#top span.on{background:#ffd23f;border-color:#ffd23f;color:#111;transform:scale(1.14)}#top span.ok{background:#2fa36b;border-color:#2fa36b;color:#fff}#top span.hot{background:#ff2a3c;border-color:#ff2a3c;color:#fff;transform:scale(1.14)}
+#bot{position:absolute;left:60px;right:60px;top:968px}#bar{height:34px;border-radius:17px;background:#0b0e1ae6;border:4px solid #0b0e1a;overflow:hidden}#bar i{display:block;height:100%;border-radius:14px}
+#bt{text-align:center;font-size:62px;margin-top:8px;text-shadow:0 5px 0 #000,0 0 24px #000}
+.mk{position:absolute;top:640px;width:170px;height:170px;margin-left:-85px;border-radius:50%;display:grid;place-items:center;font-size:120px;opacity:0;border:9px solid #fff;line-height:1}
+.slam{position:absolute;left:0;right:0;text-align:center;line-height:.92;text-shadow:0 9px 0 #000,0 0 44px #000}
+#h1{top:58px;font-size:150px;color:#ffd23f}#h2{top:975px;font-size:74px}#h2 b{color:#2fe08a}
+#red{position:absolute;inset:0;background:#c40018;opacity:0;mix-blend-mode:multiply}#blk{position:absolute;inset:0;background:#000;opacity:0}
+#end{position:absolute;inset:0;opacity:0;background:linear-gradient(#07080ef5 0 30%,#07080e22 37% 68%,#07080ef5 74%)}
+#end h2{position:absolute;top:96px;left:0;right:0;text-align:center;font-size:112px;line-height:.95}#end h2 b{color:#ffd23f}
+#ch{position:absolute;top:985px;left:0;right:0;text-align:center;font-size:58px}#ch b{color:#ffd23f}
+#pf{position:absolute;top:1078px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:14px;font:800 38px Inter;letter-spacing:-.02em;color:#d6dbee}
+#pf i{width:58px;height:58px;border-radius:50%;background:#ffd23f;display:grid;place-items:center}
+</style><body><div id="cam"></div><div id="vg"></div><div id="red"></div>
+<div id="top"><span>1</span><span>2</span><span>3</span></div>
+<div id="mk"></div><div id="bot"><div id="bar"><i></i></div><div id="bt"></div></div>
+<div class="slam" id="h1">PILIH<br>PINTU!</div><div class="slam" id="h2">Lorong RS malam<br>Cuma <b>1</b> yang <b>aman</b></div>
+<div id="blk"></div>
+<div id="end"><h2>Pintu 3:<br><b>A, B, C?</b></h2><div id="ch">Tulis di <b>komentar</b></div><div id="pf"><i><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="3"><circle cx="12" cy="8" r="4.5"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7" stroke-linecap="round"/></svg></i>Klik foto profil → main lagi</div></div>
+<script>
+const $=i=>document.getElementById(i),X=[113,360,607],R=[{v:3.0,s:1,j:0},{v:2.8,s:0,j:2},{v:3.2,s:2}],T0=1.1,OP=.42,HO=.85,JU=.3,JH=.22;
+const ST=[];let t=T0;R.forEach((r,i)=>{ST.push(t);t+=r.v+(i<2?OP+HO+JU+JH:0)});const TE=t,DUR=+(TE+3.4).toFixed(2);
+const EV=[[0,'slam']];R.forEach((r,i)=>{const e=ST[i]+r.v;EV.push([ST[i],'step']);for(let k=Math.floor(r.v);k>0;k--)EV.push([e-k,k==1?'tickhi':'tick']);if(i<2){EV.push([e,'creak']);EV.push([e+OP,'ding']);EV.push([e+OP+HO,'scare'])}});EV.push([TE,'end']);
+window.DUR=DUR;window.EV=EV;window.ANS='B,A,(C)';
+const im={};const add=n=>{const e=new Image;e.src='f6/'+n+'.jpg';$('cam').append(e);im[n]=e};
+for(const r of[1,2,3]){add(r+'-on');add(r+'-off');if(r<3){for(let i=1;i<10;i++)add(r+'-o'+i);for(let i=1;i<8;i++)add(r+'-j'+i)}}
+$('mk').innerHTML=X.map(x=>`<div class="mk" style="left:${x}px"></div>`).join('');const MK=[...document.querySelectorAll('.mk')];
+const show=(a,b,o)=>{for(const k in im){const e=im[k];if(k===a){e.style.visibility='visible';e.style.opacity=1;e.style.zIndex=1}else if(k===b){e.style.visibility='visible';e.style.opacity=o;e.style.zIndex=2}else e.style.visibility='hidden'}};
+function setT(T){
+ let k=2;for(let i=0;i<2;i++)if(T<ST[i+1]){k=i;break}
+ const r=R[k],n=k+1,u=T-ST[k],q=u-r.v;let sh=0,z=1;
+ // lampu berkedip
+ const fl=Math.max(0,Math.sin(T*13)*Math.sin(T*5.3+1)-.35)*1.4;
+ if(q<0||k===2){show(n+'-on',n+'-off',Math.min(.92,fl));z=1+.05*Math.max(0,Math.min(1,u/r.v))}
+ else if(q<OP){show(n+'-o'+Math.min(9,1+Math.floor(q/OP*9)));z=1.05}
+ else if(q<OP+HO){show(n+'-o9');z=1.05+.02*(q-OP)/HO}
+ else{const j=Math.min(7,1+Math.floor((q-OP-HO)/JU*7));show(n+'-j'+j);z=1.07;sh=j/7*16}
+ $('cam').style.transform=`translate(${Math.sin(T*97)*sh}px,${Math.cos(T*83)*sh}px) scale(${z})`;
+ $('red').style.opacity=q>OP+HO&&k<2?.55*Math.min(1,(q-OP-HO)/JU):0;
+ $('blk').style.opacity=k<2&&q>OP+HO+JU+JH-.08?1:(k>0&&u<.14?1-u/.14:0);
+ const vis=T>=T0&&T<TE;$('top').style.opacity=vis?1:0;[...$('top').children].forEach((e,i)=>e.className=i<k||(i===k&&q>OP&&k<2)?'ok':i===k?(k===2?'hot':'on'):'');
+ $('bot').style.opacity=vis&&q<0?1:0;const L=Math.max(0,-q);$('bar').firstChild.style.width=L/r.v*100+'%';$('bar').firstChild.style.background=L<1?'#ff2a3c':'#ffd23f';$('bt').textContent=Math.ceil(L)||1;$('bt').style.transform=`scale(${1+.35*Math.max(0,(L%1)-.75)*4*.5})`;
+ MK.forEach((m,i)=>{const a=k<2&&q>=OP&&q<OP+HO?Math.min(1,(q-OP)/.12):0,ok=i===r.s;m.textContent=ok?'✓':'✕';m.style.background=ok?'#1fa862':'#d3162b';m.style.opacity=a;m.style.transform=`translateY(${ok?0:-318}px) scale(${(ok?1:.55)*(1.5-.5*a)})`});
+ const h=T<T0?1:Math.max(0,1-(T-T0)/.12),s=T<.12?1.25-.25*T/.12:1;$('h1').style.opacity=$('h2').style.opacity=h;$('h1').style.transform=`scale(${s})`;
+ $('end').style.opacity=T<TE?0:Math.min(1,(T-TE)/.25);
+}setT(0)</script>

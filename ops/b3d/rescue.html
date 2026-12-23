@@ -1,0 +1,52 @@
+<!DOCTYPE html><meta charset="utf-8"><style>
+*{margin:0;box-sizing:border-box}body{width:720px;height:1280px;overflow:hidden;background:#07080e;font-family:"Inter Display",Inter,sans-serif;font-weight:900;color:#fff;letter-spacing:-.03em}
+#cam{position:absolute;inset:0;overflow:hidden;transform-origin:50% 55%}#cam img{position:absolute;inset:0;width:720px;height:1280px;visibility:hidden}
+#vg{position:absolute;inset:0;background:radial-gradient(90% 62% at 50% 52%,#0000 45%,#04050bd0 100%),linear-gradient(#04050be6,#0000 20%)}
+#top{position:absolute;left:0;right:0;top:40px;display:flex;justify-content:center;gap:16px}
+#top span{width:86px;height:86px;border-radius:22px;background:#0b0e1acc;border:5px solid #3a4266;display:grid;place-items:center;font-size:50px;color:#8a93b8}
+#top span.on{background:#ffd23f;border-color:#ffd23f;color:#111;transform:scale(1.12)}#top span.ok{background:#2fa36b;border-color:#2fa36b;color:#fff}#top span.hot{background:#ff2a3c;border-color:#ff2a3c;color:#fff;transform:scale(1.12)}
+#bot{position:absolute;left:80px;right:80px;top:150px}#bar{height:28px;border-radius:14px;background:#0b0e1ae6;border:4px solid #0b0e1a;overflow:hidden}#bar i{display:block;height:100%;border-radius:12px}
+#bt{position:absolute;left:0;right:0;top:1050px;text-align:center;font-size:120px;text-shadow:0 7px 0 #000,0 0 30px #000}
+#cap{position:absolute;left:20px;right:20px;top:196px;text-align:center;font-size:62px;line-height:1;text-shadow:0 6px 0 #000,0 0 30px #000}#cap b{color:#ffd23f}#cap i{font-style:normal;color:#ff4152}#cap u{text-decoration:none;color:#2fe08a}
+#why{position:absolute;left:24px;right:24px;top:880px;text-align:center;font-size:44px;line-height:1.15;background:#0b0e1ae0;border-radius:24px;padding:16px 10px;opacity:0}
+.mk{position:absolute;top:600px;width:160px;height:160px;margin-left:-80px;border-radius:50%;display:grid;place-items:center;font-size:110px;opacity:0;border:9px solid #fff;line-height:1}
+.slam{position:absolute;left:0;right:0;text-align:center;line-height:.92;text-shadow:0 9px 0 #000,0 0 44px #000}
+#h1{top:150px;font-size:150px;color:#ffd23f}#h2{top:470px;font-size:76px}#h2 b{color:#2fe08a}
+#red{position:absolute;inset:0;background:#c40018;opacity:0;mix-blend-mode:multiply}#blk{position:absolute;inset:0;background:#000;opacity:0}
+#end{position:absolute;inset:0;opacity:0;background:linear-gradient(#07080ef5 0 30%,#07080e22 37% 66%,#07080ef5 72%)}
+#end h2{position:absolute;top:96px;left:0;right:0;text-align:center;font-size:104px;line-height:.95}#end h2 b{color:#ffd23f}
+#ch{position:absolute;top:960px;left:0;right:0;text-align:center;font-size:58px}#ch b{color:#ffd23f}
+#pf{position:absolute;top:1056px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:14px;font:800 38px Inter;letter-spacing:-.02em;color:#d6dbee}
+#pf i{width:58px;height:58px;border-radius:50%;background:#ffd23f;display:grid;place-items:center}
+</style><body><div id="cam"></div><div id="vg"></div><div id="red"></div>
+<div id="top"><span>1</span><span>2</span><span>3</span></div>
+<div id="mk"></div><div id="bot"><div id="bar"><i></i></div></div><div id="bt"></div><div id="cap"></div><div id="why"></div>
+<div class="slam" id="h1">TOLONG<br>DIA!</div><div class="slam" id="h2">Sembunyi di mana?<br>Cuma <b>1</b> yang <b>aman</b></div>
+<div id="blk"></div>
+<div id="end"><h2>Kamar 3:<br><b>A, B, C?</b></h2><div id="ch">Tulis di <b>komentar</b></div><div id="pf"><i><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="3"><circle cx="12" cy="8" r="4.5"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7" stroke-linecap="round"/></svg></i>Klik foto profil → main lagi</div></div>
+<script>
+const $=i=>document.getElementById(i),X=[118,360,598];
+// r0 demo: he picks C (wrong) -> caught; r1 viewer picks, answer A; r2 no answer
+const R=[{v:2.4,s:1,pick:2,x:1.3,w:1.5,why:'A 👀 ada mata di lemari<br>C 🦶 gorden pendek, kaki kelihatan'},{v:3.0,s:0,w:1.0,ok:1.1,why:'B 👀 ada mata di kolong<br>C 👻 pocong di jendela'},{v:3.2,s:2}],T0=1.1;
+const ST=[];let t=T0;R.forEach(r=>{ST.push(t);t+=r.v+(r.x||0)+(r.w||0)+(r.ok||0)});const TE=t,DUR=+(TE+3.4).toFixed(2);
+const EV=[[0,'slam']];R.forEach((r,i)=>{const e=ST[i]+r.v;EV.push([ST[i],'step']);if(i>0)for(let k=Math.floor(r.v);k>0;k--)EV.push([e-k,k==1?'tickhi':'tick']);
+ if(r.x){EV.push([e,'creak']);EV.push([e+.15,'scare']);EV.push([e+r.x,'ding'])} else if(r.w){EV.push([e,'ding']);EV.push([e+r.w,'creak'])}});EV.push([TE,'end']);
+window.DUR=DUR;window.EV=EV;window.ANS='demo B, A, (C)';
+const im={};const add=n=>{const e=new Image;e.src='f5/'+n+'.jpg';$('cam').append(e);im[n]=e};['1-c','1-x','2-c','2-s','3-c'].forEach(add);
+$('mk').innerHTML=X.map(x=>`<div class="mk" style="left:${x}px"></div>`).join('');const MK=[...document.querySelectorAll('.mk')];
+const show=a=>{for(const k in im)im[k].style.visibility=k===a?'visible':'hidden'};
+function setT(T){
+ let k=2;for(let i=0;i<2;i++)if(T<ST[i+1]){k=i;break}
+ const r=R[k],n=k+1,u=T-ST[k],q=u-r.v;let sh=0,z=1+.04*Math.min(1,Math.max(0,u/r.v)),f=n+'-c',cap='',red=0,marks=0,why=0;
+ if(k===0){if(q<0)cap=u<1.2?'Dia panik...':'Dia pilih <i>C</i>: gorden!';else if(q<r.x){f='1-x';cap='<i>KETAHUAN!</i> ❌';sh=Math.max(0,1-(q/.5))*18;red=.5*Math.min(1,q/.15);z=1.06}else{marks=1;why=1;cap='Harusnya <u>B</u> ✓'}}
+ if(k===1){if(q<0)cap='Sekarang <b>KAMU</b> pilih!';else if(q<r.w){marks=1;why=1;cap='Jawaban: <u>A</u> ✓'}else{f='2-s';cap='<u>SELAMAT!</u> 😮‍💨';z=1.03}}
+ if(k===2&&q<0)cap='Kamar 3: <b>kamu pilih?</b>';
+ show(f);$('cam').style.transform=`translate(${Math.sin(T*97)*sh}px,${Math.cos(T*83)*sh}px) scale(${z})`;$('red').style.opacity=red;
+ $('blk').style.opacity=k>0&&u<.14?1-u/.14:0;
+ const vis=T>=T0&&T<TE;$('top').style.opacity=vis?1:0;[...$('top').children].forEach((e,i)=>e.className=i<k||(i===k&&q>0&&k<2)?'ok':i===k?(k===2?'hot':'on'):'');
+ $('cap').innerHTML=vis?cap:'';const cd=vis&&q<0&&k>0;$('bot').style.opacity=cd?1:0;const L=Math.max(0,-q);$('bar').firstChild.style.width=L/r.v*100+'%';$('bar').firstChild.style.background=L<1?'#ff2a3c':'#ffd23f';$('bt').textContent=cd?(Math.ceil(L)||1):'';
+ $('why').innerHTML=r.why||'';$('why').style.opacity=why;
+ MK.forEach((m,i)=>{const ok=i===r.s,a=marks?Math.min(1,(q-(k===0?r.x:0))/.12):0;m.textContent=ok?'✓':'✕';m.style.background=ok?'#1fa862':'#d3162b';m.style.opacity=a;m.style.transform=`scale(${(ok?1:.6)*(1.5-.5*a)})`});
+ const h=T<T0?1:Math.max(0,1-(T-T0)/.12),s=T<.12?1.25-.25*T/.12:1;$('h1').style.opacity=$('h2').style.opacity=h;$('h1').style.transform=`scale(${s})`;
+ $('end').style.opacity=T<TE?0:Math.min(1,(T-TE)/.25);
+}setT(0)</script>
