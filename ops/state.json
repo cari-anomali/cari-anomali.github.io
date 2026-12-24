@@ -948,6 +948,42 @@
    },
    "firebase_u_top20": 0,
    "firebase_note": "REST u orderBy st limitToLast 20 -> null (no logged-in scores yet, V6 live since 07:50)"
+  },
+  "2026-12-24T16:20+08": {
+   "yt_views": {
+    "z17HaLcjgAk": 1395,
+    "G1HW4atsz5g": 1251,
+    "o9p6sVyySds": 1208,
+    "wIDYB7H-HA8": 2121,
+    "94TlQ5okwcQ": 1346,
+    "_QJGiyqwB5s": 1159,
+    "tv-gG9bsvHs": 1363,
+    "27HLrKoG424": 1272,
+    "zocyWlSVxxI": 1303,
+    "FlMkTayT3Rw": 1204,
+    "4t6u3qD2wcQ": 1496,
+    "hP21oP3N6b0": 97,
+    "nGGhAdGhPVQ": 428,
+    "7NvdUsIn1cg": 3
+   },
+   "views_src": "Studio content list Shorts+long 16:15 (15:00 run)",
+   "comments_studio_count": {
+    "wIDYB7H-HA8": 2,
+    "94TlQ5okwcQ": 10,
+    "tv-gG9bsvHs": 20,
+    "27HLrKoG424": 4,
+    "others": 0
+   },
+   "new_comments_since_last": 0,
+   "chose_pct": null,
+   "avg_pct": null,
+   "subs": null,
+   "site_visits": {
+    "2026-12-24": 7
+   },
+   "site_visits_note": "12-24 partial (16:15)",
+   "search_console": null,
+   "search_console_note": "not re-read at 15:00 (12:00 values stand)"
   }
  },
  "interactions": [
@@ -1101,7 +1137,8 @@
    "puzzle": "none: OPS.md V6 (12/24) says no new puzzles on the 728-level site; prompt step 5 conflicts -> reported",
    "ux": "no change: V6 site went live 07:50 today, 0 logged-in scores, 7 visits -> keep 1-2 days baseline before changing (EVOLVE #7 one change at a time)",
    "seo": "C: no new article (RULES 38); index requests held by RULES 40",
-   "result": "Short not published today by rule; music ok"
+   "result": "Short not published today by rule; music ok",
+   "night": "15:00 run (fired 16:11): no Short published today confirmed (only long 7NvdUsIn1cg); L stays queued for 12/25; numbers updated; 0 new comments"
   }
  },
  "log": [
@@ -1152,6 +1189,12 @@
    "done": "comments (0 new), metrics (views, chose J 33.4/K 40.1), K music re-check, new cat-5 engine b3d/breath.py+breath.html, Short L rendered+checked, queued",
    "stuck": "avg % viewed not shown in new Studio overview",
    "fix": "chose%: doors I 56.6 > cups G 50.4 > count H 40.1 = doors K 40.1 > rescue J 33.4 > levels F 29.6; doors still best; rescue weakest new category"
+  },
+  {
+   "d": "2026-12-24 15:00 (fired 16:11)",
+   "done": "confirmed today 1 public (long), L queued 12/25; views/comments/visits updated",
+   "stuck": "",
+   "fix": "max Short 24h gain: K z17HaLcjgAk +169 since 12:10"
   }
  ],
  "puzzle_log": [
