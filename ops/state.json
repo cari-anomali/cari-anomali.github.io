@@ -285,6 +285,24 @@
     ],
     "note": "Indonesian title+description, video language Indonesian, 5 tags, not for kids, not altered, no paid promo, check '未發現任何問題' before publish"
    }
+  },
+  {
+   "id": "L",
+   "yt": null,
+   "d": "2026-12-24",
+   "cat": "5 tahan napas",
+   "topic": "TAHAN NAPAS! di warung malam: lampu mati = tahan, 3 ronde 3s/4s/5s",
+   "style_note": "NEW b3d/breath.py (warung, POV behind etalase, pocong far/mid/near) + breath.html; first frame pocong in dark + title",
+   "answer": "no wrong answer; comment which round 1/2/3",
+   "origin": "concept 'hold breath when it is dark' is generic; scene (warung, rak, renceng, etalase), pocong model, UI, sound all ours; no other game's layout/characters/titles",
+   "file": "vid/cari-anomali-L.mp4",
+   "sha256": "9e497de1f43540d794358ed7c530054c5f466d9c0840b4956de8ed65c5dd0ec3",
+   "dur": 21.7,
+   "safety": "max hold 5s per round, on-screen 'Tidak nyaman? Bernapas saja'",
+   "status": "queued: not uploaded 12/24 because long video 7NvdUsIn1cg already public today (1 video/day rule); publish 12/25 12:00 first (category 5 makeup)",
+   "link": "https://cari-anomali.github.io/#k6",
+   "title": "TAHAN NAPAS! Lampu mati = pocong datang 🫁 3 ronde #carianomali #pocong #shorts",
+   "desc": "Lampu mati: tahan napas. Lampu nyala: bernapas. 3 ronde: 3, 4, 5 detik. Tidak nyaman? Bernapas saja. Kamu tahan sampai ronde berapa? Tulis 1, 2 atau 3 di komentar.\nMain TAHAN di web (gratis): https://cari-anomali.github.io/#k6"
   }
  ],
  "articles": [
@@ -861,6 +879,75 @@
    "site_visits_note": "12-23 partial (15:15)",
    "search_console": null,
    "search_console_note": "not re-read at 15:00; latest in 12:45 entry (asof 2026-12-21)"
+  },
+  "2026-12-24T12:10+08": {
+   "yt_views": {
+    "z17HaLcjgAk": 1226,
+    "G1HW4atsz5g": 1142,
+    "o9p6sVyySds": 1206,
+    "wIDYB7H-HA8": 2063,
+    "94TlQ5okwcQ": 1344,
+    "_QJGiyqwB5s": 1157,
+    "tv-gG9bsvHs": 1358,
+    "27HLrKoG424": 1272,
+    "zocyWlSVxxI": 1303,
+    "FlMkTayT3Rw": 1204,
+    "4t6u3qD2wcQ": 1496,
+    "hP21oP3N6b0": 97,
+    "nGGhAdGhPVQ": 428,
+    "7NvdUsIn1cg": 3
+   },
+   "views_src": "Studio content list (Shorts + long tab) 12:08",
+   "chose_pct": {
+    "G1HW4atsz5g": 33.4,
+    "z17HaLcjgAk": 40.1
+   },
+   "avg_pct": {
+    "G1HW4atsz5g": null,
+    "z17HaLcjgAk": null
+   },
+   "avg_pct_note": "new Studio per-video overview (hub_overview) shows 續看觀眾比率 but no average % viewed; engagement tab redirects to overview",
+   "watch_hours": {
+    "G1HW4atsz5g": 2.5,
+    "z17HaLcjgAk": 2.9
+   },
+   "comments_studio_count": {
+    "wIDYB7H-HA8": 2,
+    "94TlQ5okwcQ": 10,
+    "tv-gG9bsvHs": 20,
+    "27HLrKoG424": 4,
+    "others": 0
+   },
+   "new_comments_since_last": 0,
+   "unreplied_comments": 0,
+   "subs": null,
+   "subs_note": "not read this run",
+   "site_visits": {
+    "2026-12-18": 19,
+    "2026-12-19": 30,
+    "2026-12-20": 5,
+    "2026-12-21": 12,
+    "2026-12-22": 6,
+    "2026-12-23": 5,
+    "2026-12-24": 7
+   },
+   "site_visits_note": "12-24 partial (12:10)",
+   "search_console": {
+    "asof": "2026-12-22",
+    "period": "28d",
+    "clicks": 3,
+    "impr": 6,
+    "pos": 5.3,
+    "pages": {
+     "https://cari-anomali.github.io/": {
+      "clicks": 3,
+      "impr": 6
+     }
+    },
+    "articles": "all 0 impressions"
+   },
+   "firebase_u_top20": 0,
+   "firebase_note": "REST u orderBy st limitToLast 20 -> null (no logged-in scores yet, V6 live since 07:50)"
   }
  },
  "interactions": [
@@ -974,7 +1061,14 @@
    "text": "A"
   }
  ],
- "queue": [],
+ "queue": [
+  {
+   "what": "upload Short L (cat 5 tahan napas) and publish",
+   "when": "2026-12-25 12:00 run, first",
+   "file": "vid/cari-anomali-L.mp4",
+   "why": "12/24 channel already had 1 public video (long 7NvdUsIn1cg)"
+  }
+ ],
  "run": {
   "2026-12-20": {
    "puzzles": "019-023 added (pre-schedule session)",
@@ -1000,6 +1094,14 @@
    "shorts": "J G1HW4atsz5g rescue public + K z17HaLcjgAk doors scheduled 19:00, music Inescapable / A Night Alone submitted (processing)",
    "seo": "a/tempat-sembunyi-paling-aman-petak-umpet.html (ChatGPT+Gemini 2 rounds, Grok limit)",
    "result": "success at 12:00 slot; 15:00 run (fired 15:05): K scheduled 19:00 confirmed, music waveform J+K confirmed; next 12:00: confirm K public"
+  },
+  "2026-12-24": {
+   "shorts": "L (5 tahan napas) made, NOT uploaded: long video 7NvdUsIn1cg already public 12/24 -> 1/day rule; queued for 12/25",
+   "music": "K z17HaLcjgAk waveform re-confirmed 12:06",
+   "puzzle": "none: OPS.md V6 (12/24) says no new puzzles on the 728-level site; prompt step 5 conflicts -> reported",
+   "ux": "no change: V6 site went live 07:50 today, 0 logged-in scores, 7 visits -> keep 1-2 days baseline before changing (EVOLVE #7 one change at a time)",
+   "seo": "C: no new article (RULES 38); index requests held by RULES 40",
+   "result": "Short not published today by rule; music ok"
   }
  },
  "log": [
@@ -1044,6 +1146,12 @@
    "done": "site V6 live, long video public, IndexNow 3 urls",
    "stuck": "",
    "fix": "find levels by /#l<no>; do not add old puzzles"
+  },
+  {
+   "d": "2026-12-24 12:00 (fired 12:05)",
+   "done": "comments (0 new), metrics (views, chose J 33.4/K 40.1), K music re-check, new cat-5 engine b3d/breath.py+breath.html, Short L rendered+checked, queued",
+   "stuck": "avg % viewed not shown in new Studio overview",
+   "fix": "chose%: doors I 56.6 > cups G 50.4 > count H 40.1 = doors K 40.1 > rescue J 33.4 > levels F 29.6; doors still best; rescue weakest new category"
   }
  ],
  "puzzle_log": [
