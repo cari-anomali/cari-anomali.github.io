@@ -548,6 +548,13 @@
    "song": "A Night Alone",
    "d": "2026-12-23",
    "note": "15:00 run (15:12): editor shows full-length music waveform; scheduled 2026-12-23 19:00 confirmed"
+  },
+  {
+   "id": "M",
+   "yt": "fYCLZWtJob8",
+   "song": "Spooky Boop",
+   "d": "2026-12-25",
+   "note": "12:20 editor: music waveform from 0 to ~9.4s then silent (stop before reveal); made in founder chat"
   }
  ],
  "metrics": {
@@ -984,6 +991,65 @@
    "site_visits_note": "12-24 partial (16:15)",
    "search_console": null,
    "search_console_note": "not re-read at 15:00 (12:00 values stand)"
+  },
+  "2026-12-25T12:30+08": {
+   "yt_views": {
+    "fYCLZWtJob8": 0,
+    "z17HaLcjgAk": 1854,
+    "G1HW4atsz5g": 1257,
+    "o9p6sVyySds": 1209,
+    "wIDYB7H-HA8": 2169,
+    "94TlQ5okwcQ": 1346,
+    "_QJGiyqwB5s": 1163,
+    "tv-gG9bsvHs": 1366,
+    "27HLrKoG424": 1272,
+    "zocyWlSVxxI": 1304,
+    "FlMkTayT3Rw": 1205,
+    "4t6u3qD2wcQ": 1497,
+    "hP21oP3N6b0": 97,
+    "nGGhAdGhPVQ": 428
+   },
+   "views_src": "Studio content list Shorts tab 12:20 (account ape20110425, #entity-name Cari Anomali); long 7NvdUsIn1cg not re-read",
+   "comments_studio_count": {
+    "wIDYB7H-HA8": 2,
+    "94TlQ5okwcQ": 10,
+    "tv-gG9bsvHs": 20,
+    "27HLrKoG424": 4,
+    "others": 0
+   },
+   "new_comments_since_last": 0,
+   "chose_pct": {
+    "z17HaLcjgAk": 42.6,
+    "G1HW4atsz5g": 33.5
+   },
+   "chose_note": "Studio hub_overview 觀眾互動情形: first % = 續看 (chose to view), second = 放棄; K 42.6 (was 40.1 12/24)",
+   "avg_pct": null,
+   "avg_pct_note": "not shown in new Studio overview",
+   "subs": 10,
+   "subs_src": "channel_switcher 12:15",
+   "site_visits": {
+    "2026-12-18": 19,
+    "2026-12-19": 30,
+    "2026-12-20": 5,
+    "2026-12-21": 12,
+    "2026-12-22": 6,
+    "2026-12-23": 5,
+    "2026-12-24": 9,
+    "2026-12-25": 5
+   },
+   "site_visits_note": "12-25 partial (12:25)",
+   "search_console": {
+    "asof": "2026-12-22",
+    "period": "28d",
+    "clicks": 3,
+    "impr": 6,
+    "pos": 5.3,
+    "indexed": 1,
+    "sitemap_urls": 9,
+    "src": "sheet SEO 官方資料 (RULES 45)",
+    "articles": "6 articles 未編入 (Google 無法辨識的網址); tempat-sembunyi + tes-hitung-cepat already show 已要求建立索引 -> not resent (RULES 40)"
+   },
+   "firebase_u_top20": 0
   }
  },
  "interactions": [
@@ -1099,10 +1165,9 @@
  ],
  "queue": [
   {
-   "what": "upload Short L (cat 5 tahan napas) and publish",
-   "when": "2026-12-25 12:00 run, first",
-   "file": "vid/cari-anomali-L.mp4",
-   "why": "12/24 channel already had 1 public video (long 7NvdUsIn1cg)"
+   "what": "Short L (tahan napas) is old style: remake with RULES 42 five things (same pocong hero, 2nd answer, end <=2s, contrast at 0s, music stops 0.3s before reveal) before any upload",
+   "when": "2026-12-26 12:00 run onward (Cari Anomali resumes 1/day from 12/26, following fYCLZWtJob8 method); next category after 3 pilih pintu = 4 selamatkan or 5 tahan napas",
+   "file": "vid/cari-anomali-L.mp4"
   }
  ],
  "run": {
@@ -1139,6 +1204,14 @@
    "seo": "C: no new article (RULES 38); index requests held by RULES 40",
    "result": "Short not published today by rule; music ok",
    "night": "15:00 run (fired 16:11): no Short published today confirmed (only long 7NvdUsIn1cg); L stays queued for 12/25; numbers updated; 0 new comments"
+  },
+  "2026-12-25": {
+   "shorts": "no new Short by rule (RULES 43 table: fYCLZWtJob8 M is today's, scheduled 20:00, not to publish early); L tahan napas stays unposted (old style, must be remade with 5 things)",
+   "music": "M fYCLZWtJob8 waveform confirmed",
+   "puzzle": "none: OPS.md V6 = 728-level site, no daily puzzles (prompt step 5 conflicts, reported)",
+   "ux": "fYCLZWtJob8 description first line https://cari-anomali.github.io/ -> https://cari-anomali.github.io/#k4 (PILIH door levels, same kind as the video; OPS V6 rule). Before: visits 12/24 9, 12/25 5 (partial), Firebase logged-in scores 0. Compare 12/26-12/27 visits.",
+   "seo": "C: no article; 2 unindexed articles already requested (not resent)",
+   "result": "success by rule (video = scheduled 20:00 founder-approved; music ok; SEO C done)"
   }
  },
  "log": [
@@ -1195,6 +1268,12 @@
    "done": "confirmed today 1 public (long), L queued 12/25; views/comments/visits updated",
    "stuck": "",
    "fix": "max Short 24h gain: K z17HaLcjgAk +169 since 12:10"
+  },
+  {
+   "d": "2026-12-25 12:00 (fired 12:05)",
+   "done": "0 new comments; metrics; music M ok; description deep link #k4; SC from official sheet",
+   "stuck": "Studio 403 on direct URL with authuser=3 until switching via Studio avatar menu > 切換帳戶 > Cari Anomali (@carianomaliid)",
+   "fix": "chose%: K doors 42.6 > J rescue 33.5; doors still best. No play-event metric on V6 site (only visits + Firebase logged-in scores=0) -> UX changes not measurable; propose anonymous play counter"
   }
  ],
  "puzzle_log": [
