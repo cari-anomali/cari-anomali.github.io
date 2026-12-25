@@ -1050,6 +1050,60 @@
     "articles": "6 articles 未編入 (Google 無法辨識的網址); tempat-sembunyi + tes-hitung-cepat already show 已要求建立索引 -> not resent (RULES 40)"
    },
    "firebase_u_top20": 0
+  },
+  "2026-12-25T15:40+08": {
+   "yt_views": {
+    "fYCLZWtJob8": 233,
+    "z17HaLcjgAk": 1902,
+    "G1HW4atsz5g": 1257,
+    "o9p6sVyySds": 1209,
+    "wIDYB7H-HA8": 2172,
+    "94TlQ5okwcQ": 1346,
+    "_QJGiyqwB5s": 1163,
+    "tv-gG9bsvHs": 1366,
+    "27HLrKoG424": 1272,
+    "zocyWlSVxxI": 1304,
+    "FlMkTayT3Rw": 1205,
+    "4t6u3qD2wcQ": 1497,
+    "hP21oP3N6b0": 97,
+    "nGGhAdGhPVQ": 428
+   },
+   "views_src": "Studio content list Shorts tab 15:38 (account ape20110425, #entity-name Cari Anomali)",
+   "comments_studio_count": {
+    "wIDYB7H-HA8": 2,
+    "94TlQ5okwcQ": 10,
+    "tv-gG9bsvHs": 20,
+    "27HLrKoG424": 4,
+    "others": 0
+   },
+   "new_comments_since_last": 0,
+   "chose_pct": null,
+   "chose_note": "M fYCLZWtJob8 <24h, not read",
+   "avg_pct": null,
+   "subs": 10,
+   "subs_src": "channel_switcher 15:36",
+   "site_visits": {
+    "2026-12-18": 19,
+    "2026-12-19": 30,
+    "2026-12-20": 5,
+    "2026-12-21": 12,
+    "2026-12-22": 6,
+    "2026-12-23": 5,
+    "2026-12-24": 9,
+    "2026-12-25": 8
+   },
+   "site_visits_note": "12-25 partial (15:39)",
+   "search_console": {
+    "asof": "2026-12-22",
+    "period": "28d",
+    "clicks": 3,
+    "impr": 6,
+    "pos": 5.3,
+    "indexed": 1,
+    "sitemap_urls": 9,
+    "src": "sheet SEO 官方資料 (RULES 45)",
+    "articles": "6 articles 未編入 (Google 無法辨識的網址); tempat-sembunyi + tes-hitung-cepat already show 已要求建立索引 -> not resent (RULES 40)"
+   }
   }
  },
  "interactions": [
@@ -1211,7 +1265,8 @@
    "puzzle": "none: OPS.md V6 = 728-level site, no daily puzzles (prompt step 5 conflicts, reported)",
    "ux": "fYCLZWtJob8 description first line https://cari-anomali.github.io/ -> https://cari-anomali.github.io/#k4 (PILIH door levels, same kind as the video; OPS V6 rule). Before: visits 12/24 9, 12/25 5 (partial), Firebase logged-in scores 0. Compare 12/26-12/27 visits.",
    "seo": "C: no article; 2 unindexed articles already requested (not resent)",
-   "result": "success by rule (video = scheduled 20:00 founder-approved; music ok; SEO C done)"
+   "result": "success by rule (video = scheduled 20:00 founder-approved; music ok; SEO C done)",
+   "night": "15:00 run (fired 15:34): M fYCLZWtJob8 public confirmed (233 views), music confirmed at 12:00; 0 new comments; numbers updated; nothing to make up"
   }
  },
  "log": [
@@ -1274,6 +1329,12 @@
    "done": "0 new comments; metrics; music M ok; description deep link #k4; SC from official sheet",
    "stuck": "Studio 403 on direct URL with authuser=3 until switching via Studio avatar menu > 切換帳戶 > Cari Anomali (@carianomaliid)",
    "fix": "chose%: K doors 42.6 > J rescue 33.5; doors still best. No play-event metric on V6 site (only visits + Firebase logged-in scores=0) -> UX changes not measurable; propose anonymous play counter"
+  },
+  {
+   "d": "2026-12-25 15:00 (fired 15:34)",
+   "done": "M public confirmed, views/subs/visits updated",
+   "stuck": "",
+   "fix": "direct Studio URL 403 again; channel_switcher JS click works (wait 6s for list)"
   }
  ],
  "puzzle_log": [
