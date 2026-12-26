@@ -604,6 +604,13 @@
    "song": "Spooky Boop",
    "d": "2026-12-25",
    "note": "12:20 editor: music waveform from 0 to ~9.4s then silent (stop before reveal); made in founder chat"
+  },
+  {
+   "id": "N",
+   "yt": "77XSJbBxptU",
+   "song": "Musica do Suspense",
+   "d": "2026-12-26",
+   "note": "15:00 run (15:35): editor shows music waveform 0~9.6s, gap before reveal, no processing banner"
   }
  ],
  "metrics": {
@@ -1213,6 +1220,63 @@
     "articles": "6 articles + privacy + track 未編入 (Google 無法辨識的網址)"
    },
    "firebase_u_top20": null
+  },
+  "2026-12-26T15:40+08": {
+   "yt_views": {
+    "77XSJbBxptU": 6,
+    "fYCLZWtJob8": 1311,
+    "z17HaLcjgAk": 1941,
+    "G1HW4atsz5g": 1263,
+    "o9p6sVyySds": 1213,
+    "wIDYB7H-HA8": 2180,
+    "94TlQ5okwcQ": 1348,
+    "_QJGiyqwB5s": 1166,
+    "tv-gG9bsvHs": 1366,
+    "27HLrKoG424": 1272,
+    "zocyWlSVxxI": 1306,
+    "FlMkTayT3Rw": 1206,
+    "4t6u3qD2wcQ": 1498,
+    "hP21oP3N6b0": 97,
+    "nGGhAdGhPVQ": 428
+   },
+   "views_src": "Studio content list Shorts tab 15:40 (Studio avatar > 切換帳戶 > Cari Anomali)",
+   "comments_studio_count": {
+    "wIDYB7H-HA8": 2,
+    "94TlQ5okwcQ": 10,
+    "tv-gG9bsvHs": 20,
+    "27HLrKoG424": 4,
+    "others": 0
+   },
+   "new_comments_since_last": 0,
+   "chose_pct": null,
+   "chose_note": "N 77XSJbBxptU <24h, not read",
+   "avg_pct": null,
+   "subs": 10,
+   "subs_src": "channel switcher list 15:35",
+   "site_visits": {
+    "2026-12-18": 19,
+    "2026-12-19": 30,
+    "2026-12-20": 5,
+    "2026-12-21": 12,
+    "2026-12-22": 6,
+    "2026-12-23": 5,
+    "2026-12-24": 9,
+    "2026-12-25": 8,
+    "2026-12-26": 6
+   },
+   "site_visits_note": "12-26 partial (15:40); src counter exec GET",
+   "search_console": {
+    "asof": "2026-12-23",
+    "period": "28d (11-26~12-23)",
+    "clicks": 3,
+    "impr": 6,
+    "pos": 5.3,
+    "indexed": 1,
+    "sitemap_urls": 9,
+    "sitemap": "等待中，上次讀取 從未",
+    "src": "sheet SEO 官方資料 (RULES 45)",
+    "articles": "6 articles + privacy + track 未編入 (Google 無法辨識的網址)"
+   }
   }
  },
  "interactions": [
@@ -1384,7 +1448,8 @@
    "puzzle": "none: OPS.md V6 = 728-level site, no daily puzzles (prompt step 5 conflicts, reported again)",
    "ux": "N description first line deep link https://cari-anomali.github.io/#k5 (SEMBUNYI kind, same as video). Before: visits 12/25 8 (final), 12/26 0 by 13:01. No play-event metric on V6 -> proposal anonymous play counter still pending",
    "seo": "C: no article; 8 URLs 未編入 (Google 無法辨識的網址), sitemap 從未讀取 -> not resent (RULES 40 quota priority)",
-   "result": "success at 12:00 slot (fired 12:58)"
+   "result": "success at 12:00 slot (fired 12:58)",
+   "night": "15:00 run (fired 15:24): N 77XSJbBxptU public confirmed (6 views at 15:40), music confirmed; 0 new comments; numbers updated; nothing to make up"
   }
  },
  "log": [
@@ -1459,6 +1524,12 @@
    "done": "0 new comments; metrics; M chose 40.8%; Short N made with Blender (rescue4.py) + ca14.html, public, music added",
    "stuck": "GitHub upload commit clicked before upload finished -> error page; retried, waited for progress bar, OK",
    "fix": "wait for GitHub upload progress to finish before Commit"
+  },
+  {
+   "d": "2026-12-26 15:00 (fired 15:24)",
+   "done": "N public + music confirmed; views/comments/visits updated",
+   "stuck": "direct Studio URL 系統發生錯誤 (Studio opened as 辛酸誰人知); channel_switcher list lacked Cari Anomali on default authuser",
+   "fix": "Studio avatar > 切換帳戶 > click visible 'Cari Anomali' item works; N only 6 views after ~2h (watch at 12:00 tomorrow)"
   }
  ],
  "puzzle_log": [
@@ -1556,9 +1627,7 @@
    "qa": "Playwright 390x844: taps B,A,C -> 3/3 win; no scroll"
   }
  ],
- "music_pending_check": [
-  "77XSJbBxptU"
- ],
+ "music_pending_check": [],
  "long": [
   {
    "yt": "7NvdUsIn1cg",
