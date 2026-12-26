@@ -303,6 +303,55 @@
    "link": "https://cari-anomali.github.io/#k6",
    "title": "TAHAN NAPAS! Lampu mati = pocong datang 🫁 3 ronde #carianomali #pocong #shorts",
    "desc": "Lampu mati: tahan napas. Lampu nyala: bernapas. 3 ronde: 3, 4, 5 detik. Tidak nyaman? Bernapas saja. Kamu tahan sampai ronde berapa? Tulis 1, 2 atau 3 di komentar.\nMain TAHAN di web (gratis): https://cari-anomali.github.io/#k6"
+  },
+  {
+   "id": "N",
+   "yt": "77XSJbBxptU",
+   "d": "2026-12-26",
+   "cat": "4 selamatkan",
+   "topic": "POCONG MINTA TOLONG: sembunyi di lemari / kolong ranjang / gorden (1 kamar)",
+   "style_note": "RULES 42 five things: b3d/rescue4.py (bg c.jpg + sprites p0/pl/mas) + b3d/ca14.html (lib.js from artifact hero/lib.js.txt) + b3d/snd_ca14.py; renderer artifact hero/r.py.txt",
+   "answer": "B kolong ranjang (A mata merah di lemari, C gorden kependekan)",
+   "answer2": "yang datang = mas kos, dia juga takut pocong dan mau sembunyi di kolong yang sama; pocong muncul kaget di belakang ranjang",
+   "origin": "idea umum 'sembunyi dari hantu' dibalik: hantunya yang minta tolong; kamar kos, lemari/ranjang/gorden, pocong + mas kos model sendiri (rescue.py), suara sintetis",
+   "file": "vid/cari-anomali-N.mp4",
+   "sha256": "6495a5456e7602ac183079c68ec8f3ac8996698e3395736bf4b28c3e0a1a8f99",
+   "len": 12.0,
+   "lang": "id",
+   "tags": 5,
+   "deep_link": "https://cari-anomali.github.io/#k5 (SEMBUNYI)",
+   "s5": true,
+   "five": {
+    "hero": "pocong (same model) 0s trembling, reacts at answer 2 (pops up behind bed)",
+    "a1": "6.0s B AMAN",
+    "a2": "10.0s MAS KOS JUGA",
+    "end": 2.0,
+    "hook": "0s: pocong (ghost) minta tolong sembunyi = contrast",
+    "music_stop": "own sound silent 9.6-10.0s; YT library music to stop at 9.6"
+   },
+   "status": "public 2026-12-26 ~13:20 (影片已發布; checks 未發現任何問題)",
+   "by": "12:00 routine (fired 12:58)",
+   "music": "Musica do Suspense (YouTube Audio Library, no-attribution icon) 0–9.6s, saved: 編輯的影片正在處理中 (13:22)",
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 4,
+      "why": "channel residence country not checked this run (account setting)"
+     },
+     {
+      "n": 7,
+      "why": "routine is read-only for comments; replies by auto-reply routine"
+     }
+    ],
+    "note": "Indonesian title+description, video language Indonesian, 5 tags, not for kids, no paid promo, not altered/synthetic, '未發現任何問題' before publish"
+   }
   }
  ],
  "articles": [
@@ -1104,6 +1153,66 @@
     "src": "sheet SEO 官方資料 (RULES 45)",
     "articles": "6 articles 未編入 (Google 無法辨識的網址); tempat-sembunyi + tes-hitung-cepat already show 已要求建立索引 -> not resent (RULES 40)"
    }
+  },
+  "2026-12-26T13:00+08": {
+   "yt_views": {
+    "fYCLZWtJob8": 1296,
+    "z17HaLcjgAk": 1935,
+    "G1HW4atsz5g": 1260,
+    "o9p6sVyySds": 1213,
+    "wIDYB7H-HA8": 2180,
+    "94TlQ5okwcQ": 1348,
+    "_QJGiyqwB5s": 1166,
+    "tv-gG9bsvHs": 1366,
+    "27HLrKoG424": 1272,
+    "zocyWlSVxxI": 1306,
+    "FlMkTayT3Rw": 1205,
+    "4t6u3qD2wcQ": 1497,
+    "hP21oP3N6b0": 97,
+    "nGGhAdGhPVQ": 428
+   },
+   "views_src": "Studio content list Shorts tab 13:00 (account ape20110425, #entity-name Cari Anomali)",
+   "comments_studio_count": {
+    "wIDYB7H-HA8": 2,
+    "94TlQ5okwcQ": 10,
+    "tv-gG9bsvHs": 20,
+    "27HLrKoG424": 4,
+    "others": 0
+   },
+   "new_comments_since_last": 0,
+   "chose_pct": {
+    "fYCLZWtJob8": 40.8
+   },
+   "chose_note": "M fYCLZWtJob8 ~22h: 續看 40.8% / 放棄 59.2%, 1,300 views, 180 unique viewers, Shorts feed 96%, Indonesia 93%, likes 3, watch time 2.1h",
+   "avg_pct": null,
+   "avg_pct_note": "not shown in Studio overview (retention graph peaks ~165% = loops)",
+   "subs": 10,
+   "subs_src": "account page list 12:59",
+   "site_visits": {
+    "2026-12-18": 19,
+    "2026-12-19": 30,
+    "2026-12-20": 5,
+    "2026-12-21": 12,
+    "2026-12-22": 6,
+    "2026-12-23": 5,
+    "2026-12-24": 9,
+    "2026-12-25": 8,
+    "2026-12-26": 0
+   },
+   "site_visits_note": "12-26 partial (13:01); 12-25 final 8",
+   "search_console": {
+    "asof": "2026-12-23",
+    "period": "28d (11-26~12-23)",
+    "clicks": 3,
+    "impr": 6,
+    "pos": 5.3,
+    "indexed": 1,
+    "sitemap_urls": 9,
+    "sitemap": "等待中，上次讀取 從未",
+    "src": "sheet SEO 官方資料 (RULES 45)",
+    "articles": "6 articles + privacy + track 未編入 (Google 無法辨識的網址)"
+   },
+   "firebase_u_top20": null
   }
  },
  "interactions": [
@@ -1221,7 +1330,8 @@
   {
    "what": "Short L (tahan napas) is old style: remake with RULES 42 five things (same pocong hero, 2nd answer, end <=2s, contrast at 0s, music stops 0.3s before reveal) before any upload",
    "when": "2026-12-26 12:00 run onward (Cari Anomali resumes 1/day from 12/26, following fYCLZWtJob8 method); next category after 3 pilih pintu = 4 selamatkan or 5 tahan napas",
-   "file": "vid/cari-anomali-L.mp4"
+   "file": "vid/cari-anomali-L.mp4",
+   "note_1226": "12/26 made new category-4 Short N instead (L still old style, remake later as 5 tahan napas)"
   }
  ],
  "run": {
@@ -1267,6 +1377,14 @@
    "seo": "C: no article; 2 unindexed articles already requested (not resent)",
    "result": "success by rule (video = scheduled 20:00 founder-approved; music ok; SEO C done)",
    "night": "15:00 run (fired 15:34): M fYCLZWtJob8 public confirmed (233 views), music confirmed at 12:00; 0 new comments; numbers updated; nothing to make up"
+  },
+  "2026-12-26": {
+   "shorts": "N 77XSJbBxptU (4 selamatkan, 5 things) public ~13:20, music Musica do Suspense submitted (stop 9.6s)",
+   "music": "M fYCLZWtJob8 confirmed 12/25; N to confirm at 15:00",
+   "puzzle": "none: OPS.md V6 = 728-level site, no daily puzzles (prompt step 5 conflicts, reported again)",
+   "ux": "N description first line deep link https://cari-anomali.github.io/#k5 (SEMBUNYI kind, same as video). Before: visits 12/25 8 (final), 12/26 0 by 13:01. No play-event metric on V6 -> proposal anonymous play counter still pending",
+   "seo": "C: no article; 8 URLs 未編入 (Google 無法辨識的網址), sitemap 從未讀取 -> not resent (RULES 40 quota priority)",
+   "result": "success at 12:00 slot (fired 12:58)"
   }
  },
  "log": [
@@ -1335,6 +1453,12 @@
    "done": "M public confirmed, views/subs/visits updated",
    "stuck": "",
    "fix": "direct Studio URL 403 again; channel_switcher JS click works (wait 6s for list)"
+  },
+  {
+   "d": "2026-12-26 12:00 (fired 12:58)",
+   "done": "0 new comments; metrics; M chose 40.8%; Short N made with Blender (rescue4.py) + ca14.html, public, music added",
+   "stuck": "GitHub upload commit clicked before upload finished -> error page; retried, waited for progress bar, OK",
+   "fix": "wait for GitHub upload progress to finish before Commit"
   }
  ],
  "puzzle_log": [
@@ -1432,7 +1556,9 @@
    "qa": "Playwright 390x844: taps B,A,C -> 3/3 win; no scroll"
   }
  ],
- "music_pending_check": [],
+ "music_pending_check": [
+  "77XSJbBxptU"
+ ],
  "long": [
   {
    "yt": "7NvdUsIn1cg",
