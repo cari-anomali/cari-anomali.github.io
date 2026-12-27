@@ -403,7 +403,8 @@
      }
     ],
     "note": "Indonesian title+desc, language Indonesian, 5 tags, not for kids, no paid promo, altered content no"
-   }
+   },
+   "music_status": "confirmed 2026-12-27 15:36"
   }
  ],
  "articles": [
@@ -670,6 +671,13 @@
    "song": "Strange Stuff",
    "d": "2026-12-27",
    "note": "submitted 10:47 (編輯的影片正在處理中); trimmed to ~11.3s; reconfirm waveform at 15:00"
+  },
+  {
+   "id": "O",
+   "yt": "iR5QUOum4FU",
+   "song": "Strange Stuff",
+   "d": "2026-12-27",
+   "note": "15:00 run (15:36): editor waveform continuous 0-~11.5s then own sound (as designed), no processing banner"
   }
  ],
  "metrics": {
@@ -1395,6 +1403,84 @@
     "sitemap": "等待中，上次讀取 從未",
     "src": "sheet SEO 官方資料 (RULES 45)"
    }
+  },
+  "2026-12-27T15:36+08": {
+   "yt_views": {
+    "iR5QUOum4FU": 1331,
+    "77XSJbBxptU": 6,
+    "fYCLZWtJob8": 1331,
+    "z17HaLcjgAk": 1946,
+    "G1HW4atsz5g": 1263,
+    "o9p6sVyySds": 1213,
+    "wIDYB7H-HA8": 2180,
+    "94TlQ5okwcQ": 1348,
+    "_QJGiyqwB5s": 1167,
+    "tv-gG9bsvHs": 1366,
+    "27HLrKoG424": 1272,
+    "zocyWlSVxxI": 1306,
+    "FlMkTayT3Rw": 1206,
+    "4t6u3qD2wcQ": 1498,
+    "hP21oP3N6b0": 97,
+    "nGGhAdGhPVQ": 428
+   },
+   "views_src": "Studio content list Shorts tab 15:36",
+   "comments_studio_count": {
+    "wIDYB7H-HA8": 2,
+    "94TlQ5okwcQ": 10,
+    "tv-gG9bsvHs": 20,
+    "27HLrKoG424": 4,
+    "others": 0
+   },
+   "new_comments_since_last": 0,
+   "chose_pct": {
+    "iR5QUOum4FU": 51.8,
+    "fYCLZWtJob8": 41.2
+   },
+   "avg_pct": {
+    "fYCLZWtJob8": 108,
+    "iR5QUOum4FU": null
+   },
+   "avg_pct_note": "O shows avg view 0:14 only, % not shown yet; N has 6 views, too few",
+   "O_detail": "analytics page 1,396 views, engaged 562, likes 1, Shorts feed 97.0%, search 2.9%",
+   "N_settings": "checked 15:37: public, not for kids, not 18+, language Indonesian, comments on, no paid promo, AI use no = same as usual; nothing wrong found",
+   "subs": 10,
+   "subs_src": "channel switcher list 15:35",
+   "site_visits": {
+    "2026-12-18": 19,
+    "2026-12-19": 30,
+    "2026-12-20": 5,
+    "2026-12-21": 12,
+    "2026-12-22": 6,
+    "2026-12-23": 5,
+    "2026-12-24": 9,
+    "2026-12-25": 8,
+    "2026-12-26": 6,
+    "2026-12-27": 5
+   },
+   "site_visits_note": "12-27 partial (15:37)",
+   "search_console": {
+    "asof": "2026-12-25",
+    "period": "28d (11-28~12-25)",
+    "clicks": 4,
+    "impr": 21,
+    "pos": 5.7,
+    "indexed": 1,
+    "sitemap_urls": 9,
+    "sitemap": "等待中，上次讀取 從未",
+    "src": "sheet SEO 官方資料 (RULES 45), checked 12-27 15:36",
+    "queries": {
+     "cari anomali": [
+      3,
+      1,
+      4.3
+     ],
+     "game cari anomali": [
+      1,
+      0,
+      3.0
+     ]
+    }
+   }
   }
  },
  "interactions": [
@@ -1567,7 +1653,8 @@
    "puzzle": "none: OPS.md V6 = 728-level site, no daily puzzles (prompt step 5 conflicts, reported again)",
    "ux": "no site change: no play-event metric on V6 (only visits), so any UX change can't be measured; O description first line deep link #k6 (TAHAN kind). Proposal anonymous play counter still pending founder",
    "seo": "C: no article; homepage only indexed 1/9, others 'Google 無法辨識的網址', sitemap never read -> not resent (RULES 40 quota)",
-   "result": "success at 12:00 slot (fired 10:34)"
+   "result": "success at 12:00 slot (fired 10:34)",
+   "night": "15:00 run (fired 15:34): O iR5QUOum4FU public confirmed (1,331 views in ~5h), music confirmed; 0 new comments; numbers updated; nothing to make up"
   }
  },
  "log": [
@@ -1654,6 +1741,12 @@
    "done": "0 new comments; metrics; read loop.json rev next and applied (0s command word TAHAN); Short O made (breath.py bg + rescue4 sprites + ca15.html), public, music added",
    "stuck": "upload: Studio '建立' > '上傳影片' opens input[type=file] (no #upload-icon on content page); fetch raw + DataTransfer works",
    "fix": "Learned: N (救人, title starts 'Pocong minta tolong!' not a command) got 6 views in 21h, 100% from channel page, 0 from Shorts feed, while M/z17 doors got 1.3k-1.9k; titles that start with a command (PILIH/TOLONG/HITUNG) all passed 1.2k. Today O starts with command 'TAHAN NAPAS!' to test. Next: if O also stays <50 views at 20h, check the channel (not content) first per RULES 48 red rule; if O passes 1k, keep command-first titles and 0s task line."
+  },
+  {
+   "d": "2026-12-27 15:00 (fired 15:34)",
+   "done": "O public + music confirmed; views, chose %, visits, Search Console updated; N settings checked (loop.json next)",
+   "stuck": "direct Studio URL 權限不足 -> youtube.com/channel_switcher?authuser=3 then click @carianomaliid item, then Studio URL works",
+   "fix": "Learned: O (first word TAHAN NAPAS!, task on line 2) got 1,331 views in ~5h, chose-to-view 51.8% vs 41.2% for M (question title) and N only 6 views; N settings are all normal, so N's cause is still not proven (command word is the leading guess). Next Short (12/28, category 3 pilih pintu): keep the command word first at 0s and in the title (PILIH PINTU!) with the task on line 2, change only doors/clues/scene."
   }
  ],
  "puzzle_log": [
