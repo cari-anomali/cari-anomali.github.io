@@ -352,6 +352,58 @@
     ],
     "note": "Indonesian title+description, video language Indonesian, 5 tags, not for kids, no paid promo, not altered/synthetic, '未發現任何問題' before publish"
    }
+  },
+  {
+   "id": "O",
+   "yt": "iR5QUOum4FU",
+   "d": "2026-12-27",
+   "cat": "5 tahan napas",
+   "topic": "TAHAN NAPAS di warung malam: lampu mati = tahan (ronde 1 3s, ronde 2 4s); remake of old L with RULES 42 five things",
+   "style_note": "bg b3d/breath.py L,D0 (f7) + sprites rescue4.py spr (f8 p0/pl/mas) + b3d/ca15.html (lib.js from artifact hero/lib.js.txt) + b3d/snd15.py; renderer artifact hero/r.py.txt",
+   "answer": "no wrong answer: LOLOS 2 ronde (10.2s)",
+   "answer2": "yang datang cuma mas warung mau tutup; pocong ketahuan nyolong kerupuk (11.6s)",
+   "origin": "generic concept 'hold breath when lights off'; warung scene, pocong + mas models, kerupuk, sounds all ours; flipped: pocong hides with the viewer",
+   "file": "vid/cari-anomali-O.mp4",
+   "sha256": "9f1c9d5840062303e0b188626cec861c9eca10a80aab98922d108ae5157e6e60",
+   "len": 13.6,
+   "lang": "id",
+   "tags": 5,
+   "deep_link": "https://cari-anomali.github.io/#k6 (TAHAN)",
+   "safety": "max hold 4s, on-screen 'Tidak nyaman? Bernapas saja' every round",
+   "s5": true,
+   "five": {
+    "hero": "same pocong, 0s trembling beside viewer, pops up holding kerupuk at answer 2",
+    "a1": "10.2s LOLOS 2 ronde",
+    "a2": "11.6s CUMA MAS WARUNG",
+    "end": 2.0,
+    "hook": "0s: TAHAN NAPAS! (command word, per loop next) + 'Pocong kok ikut sembunyi?'",
+    "music_stop": "own sound silent 11.3-11.6s; YT library music trimmed to ~11.3s"
+   },
+   "loop_next_applied": "0s first word command 'TAHAN NAPAS!' + task line 'Lampu mati = jangan bernapas'; title starts 'TAHAN NAPAS!'",
+   "title": "TAHAN NAPAS! Lampu mati = jangan bernapas 🫁 Kuat berapa ronde? #carianomali #shorts",
+   "status": "public 2026-12-27 ~10:47 (未發現任何問題 -> 影片已發布)",
+   "by": "12:00 routine (fired 10:34)",
+   "music": "Strange Stuff (YouTube Audio Library, no CC icon) 0–~11.3s, saved: 編輯的影片正在處理中",
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 4,
+      "why": "channel residence country not checked this run"
+     },
+     {
+      "n": 7,
+      "why": "routine is read-only for comments; replies by auto-reply routine"
+     }
+    ],
+    "note": "Indonesian title+desc, language Indonesian, 5 tags, not for kids, no paid promo, altered content no"
+   }
   }
  ],
  "articles": [
@@ -611,6 +663,13 @@
    "song": "Musica do Suspense",
    "d": "2026-12-26",
    "note": "15:00 run (15:35): editor shows music waveform 0~9.6s, gap before reveal, no processing banner"
+  },
+  {
+   "id": "O",
+   "yt": "iR5QUOum4FU",
+   "song": "Strange Stuff",
+   "d": "2026-12-27",
+   "note": "submitted 10:47 (編輯的影片正在處理中); trimmed to ~11.3s; reconfirm waveform at 15:00"
   }
  ],
  "metrics": {
@@ -1277,6 +1336,65 @@
     "src": "sheet SEO 官方資料 (RULES 45)",
     "articles": "6 articles + privacy + track 未編入 (Google 無法辨識的網址)"
    }
+  },
+  "2026-12-27T10:40+08": {
+   "yt_views": {
+    "iR5QUOum4FU": 0,
+    "77XSJbBxptU": 6,
+    "fYCLZWtJob8": 1324,
+    "z17HaLcjgAk": 1943,
+    "G1HW4atsz5g": 1263,
+    "o9p6sVyySds": 1213,
+    "wIDYB7H-HA8": 2180,
+    "94TlQ5okwcQ": 1348,
+    "_QJGiyqwB5s": 1167,
+    "tv-gG9bsvHs": 1366,
+    "27HLrKoG424": 1272,
+    "zocyWlSVxxI": 1306,
+    "FlMkTayT3Rw": 1206,
+    "4t6u3qD2wcQ": 1498,
+    "hP21oP3N6b0": 97,
+    "nGGhAdGhPVQ": 428
+   },
+   "views_src": "Studio content list Shorts tab 10:38 (ape20110425 authuser=3, avatar > 切換帳戶 > Cari Anomali)",
+   "comments_studio_count": {
+    "wIDYB7H-HA8": 2,
+    "94TlQ5okwcQ": 10,
+    "tv-gG9bsvHs": 20,
+    "27HLrKoG424": 4,
+    "others": 0
+   },
+   "new_comments_since_last": 0,
+   "N_reach": "77XSJbBxptU after ~21h: 6 views, traffic source 頻道頁面 100%, Shorts feed 0; settings OK (not for kids, not 18+, restrictions 無)",
+   "chose_pct": null,
+   "chose_note": "not read this run",
+   "avg_pct": null,
+   "subs": 10,
+   "subs_src": "Studio 切換帳戶 list 10:36",
+   "site_visits": {
+    "2026-12-18": 19,
+    "2026-12-19": 30,
+    "2026-12-20": 5,
+    "2026-12-21": 12,
+    "2026-12-22": 6,
+    "2026-12-23": 5,
+    "2026-12-24": 9,
+    "2026-12-25": 8,
+    "2026-12-26": 6,
+    "2026-12-27": 1
+   },
+   "site_visits_note": "12-27 partial (10:38)",
+   "search_console": {
+    "asof": "2026-12-24",
+    "period": "28d (11-27~12-24)",
+    "clicks": 4,
+    "impr": 14,
+    "pos": 5.8,
+    "indexed": 1,
+    "sitemap_urls": 9,
+    "sitemap": "等待中，上次讀取 從未",
+    "src": "sheet SEO 官方資料 (RULES 45)"
+   }
   }
  },
  "interactions": [
@@ -1390,14 +1508,7 @@
    "text": "A"
   }
  ],
- "queue": [
-  {
-   "what": "Short L (tahan napas) is old style: remake with RULES 42 five things (same pocong hero, 2nd answer, end <=2s, contrast at 0s, music stops 0.3s before reveal) before any upload",
-   "when": "2026-12-26 12:00 run onward (Cari Anomali resumes 1/day from 12/26, following fYCLZWtJob8 method); next category after 3 pilih pintu = 4 selamatkan or 5 tahan napas",
-   "file": "vid/cari-anomali-L.mp4",
-   "note_1226": "12/26 made new category-4 Short N instead (L still old style, remake later as 5 tahan napas)"
-  }
- ],
+ "queue": [],
  "run": {
   "2026-12-20": {
    "puzzles": "019-023 added (pre-schedule session)",
@@ -1450,6 +1561,13 @@
    "seo": "C: no article; 8 URLs 未編入 (Google 無法辨識的網址), sitemap 從未讀取 -> not resent (RULES 40 quota priority)",
    "result": "success at 12:00 slot (fired 12:58)",
    "night": "15:00 run (fired 15:24): N 77XSJbBxptU public confirmed (6 views at 15:40), music confirmed; 0 new comments; numbers updated; nothing to make up"
+  },
+  "2026-12-27": {
+   "shorts": "O iR5QUOum4FU (5 tahan napas, five things, remake of L) public ~10:47, music Strange Stuff submitted (stop ~11.3s)",
+   "puzzle": "none: OPS.md V6 = 728-level site, no daily puzzles (prompt step 5 conflicts, reported again)",
+   "ux": "no site change: no play-event metric on V6 (only visits), so any UX change can't be measured; O description first line deep link #k6 (TAHAN kind). Proposal anonymous play counter still pending founder",
+   "seo": "C: no article; homepage only indexed 1/9, others 'Google 無法辨識的網址', sitemap never read -> not resent (RULES 40 quota)",
+   "result": "success at 12:00 slot (fired 10:34)"
   }
  },
  "log": [
@@ -1530,6 +1648,12 @@
    "done": "N public + music confirmed; views/comments/visits updated",
    "stuck": "direct Studio URL 系統發生錯誤 (Studio opened as 辛酸誰人知); channel_switcher list lacked Cari Anomali on default authuser",
    "fix": "Studio avatar > 切換帳戶 > click visible 'Cari Anomali' item works; N only 6 views after ~2h (watch at 12:00 tomorrow)"
+  },
+  {
+   "d": "2026-12-27 12:00 (fired 10:34)",
+   "done": "0 new comments; metrics; read loop.json rev next and applied (0s command word TAHAN); Short O made (breath.py bg + rescue4 sprites + ca15.html), public, music added",
+   "stuck": "upload: Studio '建立' > '上傳影片' opens input[type=file] (no #upload-icon on content page); fetch raw + DataTransfer works",
+   "fix": "Learned: N (救人, title starts 'Pocong minta tolong!' not a command) got 6 views in 21h, 100% from channel page, 0 from Shorts feed, while M/z17 doors got 1.3k-1.9k; titles that start with a command (PILIH/TOLONG/HITUNG) all passed 1.2k. Today O starts with command 'TAHAN NAPAS!' to test. Next: if O also stays <50 views at 20h, check the channel (not content) first per RULES 48 red rule; if O passes 1k, keep command-first titles and 0s task line."
   }
  ],
  "puzzle_log": [
