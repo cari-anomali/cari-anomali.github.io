@@ -38,16 +38,17 @@ window.ST={get(k){try{return JSON.parse(localStorage.getItem('ca-'+k))}catch(e){
 window.VMIN=1000;
 // v = views read from the channel page (update daily). pid = playable level for that Short.
 window.VID=[
-{yt:"4t6u3qD2wcQ",pid:"001",v:1494},
-{yt:"FlMkTayT3Rw",pid:"002",v:1203},
-{yt:"27HLrKoG424",pid:"102",v:1265},
-{yt:"tv-gG9bsvHs",pid:"103",v:1337},
-{yt:"zocyWlSVxxI",pid:"101",v:1300},
-{yt:"_QJGiyqwB5s",pid:"104",v:1013},
-{yt:"94TlQ5okwcQ",pid:"110",v:1346},
-{yt:"wIDYB7H-HA8",pid:"201",v:1795},
-{yt:"G1HW4atsz5g",pid:"301",v:0},
-{yt:"z17HaLcjgAk",pid:"204",v:0}
+{yt:"4t6u3qD2wcQ",pid:"001",v:1499},
+{yt:"FlMkTayT3Rw",pid:"002",v:1207},
+{yt:"27HLrKoG424",pid:"102",v:1273},
+{yt:"tv-gG9bsvHs",pid:"103",v:1368},
+{yt:"zocyWlSVxxI",pid:"101",v:1307},
+{yt:"_QJGiyqwB5s",pid:"104",v:1171},
+{yt:"94TlQ5okwcQ",pid:"110",v:1350},
+{yt:"wIDYB7H-HA8",pid:"201",v:2181},
+{yt:"G1HW4atsz5g",pid:"301",v:1266},
+{yt:"z17HaLcjgAk",pid:"204",v:1952},
+{yt:"Oftaedl22GI",pid:"205",v:1432}
 ];
 (function(){const by=id=>PUZ.find(p=>p.id===id),g=(cols,rows,odd,seed,base,oddk)=>({type:"grid",cols,rows,odd,seed,base,oddk}),li=(n,h)=>({type:"pic",src:"img/lilin-"+n+".jpg",hits:[h]});
 PUZ.push(
@@ -67,6 +68,7 @@ PUZ.push(
 {id:"202",type:"door",lv:2,r:[[4,2],[5,0],[6,1]],t:{id:"Lantai 2: lihat ke bawah",en:"Floor 2: look down"}},
 {id:"204",type:"door",lv:2,r:[[11,1],[12,0],[13,2]],t:{id:"Lorong rumah sakit: 3 pintu",en:"Hospital hallway: 3 doors"}},
 {id:"301",type:"rescue",lv:1,my:470,r:[[1,1],[2,0],[3,2]],t:{id:"Kamar kos: sembunyi di mana?",en:"Dorm room: where to hide?"}},
+{id:"205",type:"door",lv:2,r:[[14,1],[15,0]],t:{id:"WC sekolah: mana yang kosong?",en:"School toilet: which one is free?"}},
 {id:"203",type:"door",lv:3,r:[[7,2],[8,1],[9,0]],t:{id:"Lantai 3: jangan salah",en:"Floor 3: no mistakes"}}
 )})();
 // 5 big categories (founder 2026-12-22). A puzzle falls into one by type; a category with no level yet shows as "soon".
