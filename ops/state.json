@@ -405,6 +405,75 @@
     "note": "Indonesian title+desc, language Indonesian, 5 tags, not for kids, no paid promo, altered content no"
    },
    "music_status": "confirmed 2026-12-27 15:36"
+  },
+  {
+   "id": "P",
+   "yt": "Oftaedl22GI",
+   "d": "2026-12-28",
+   "cat": "3 pilih pintu",
+   "topic": "PILIH PINTU: WC sekolah malam, pocong kebelet pipis",
+   "style_note": "b3d/doors4.py (f9) + b3d/ca16.html + b3d/snd_ca16.py; renderer artifact hero/r.py.txt",
+   "answer": "B (KOSONG + lampu nyala; A ISI + rambut; C mata merah)",
+   "answer2": "pintunya aman tapi pocong nggak bisa buka: tangannya terbungkus",
+   "origin": "idea umum 'pilih pintu'; lorong WC sekolah, papan ISI/KOSONG, ember, model dan suara buatan sendiri",
+   "file": "vid/cari-anomali-P.mp4",
+   "sha256": "de3fcbf6d4c9300b4be5d01db28e3e2abaf7e8bd20029f27a98611c187e8e028",
+   "len": 12.3,
+   "lang": "id",
+   "tags": 5,
+   "deep_link": "https://cari-anomali.github.io/#k4 (PILIH)",
+   "s5": true,
+   "five": {
+    "hero": "same pocong, 0s",
+    "a1": "6.0s B AMAN",
+    "a2": "10.0s NGGAK BISA BUKA",
+    "end": 2.3,
+    "hook": "0s: PILIH PINTU! + pocong kebelet pipis",
+    "music_stop": 9.6
+   },
+   "loop_next_applied": "first word command PILIH at 0s and in title, task on line 2",
+   "status": "public",
+   "music": "own synthesized track; library song Sneaky Business was not saved (editor checked 15:33)",
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3
+    ],
+    "miss": [
+     {
+      "n": 4,
+      "why": "channel residence country not checked this run"
+     },
+     {
+      "n": 5,
+      "why": "YouTube check result not read: computer offline"
+     },
+     {
+      "n": 7,
+      "why": "routine is read-only for comments"
+     }
+    ]
+   }
+  },
+  {
+   "id": "Q",
+   "yt": "xdx_jDXCLlw",
+   "d": "2026-12-29",
+   "cat": "4 selamatkan",
+   "topic": "TOLONG DIA: gang kampung malam, mas kos dikejar pocong nangis",
+   "style_note": "b3d/kampung.py (f10) + b3d/ca17.html + b3d/snd_ca17.py",
+   "answer": "C gerobak bakso (A pohon pisang terlalu kurus, B mata merah di tong)",
+   "answer2": "pocong cuma mau balikin dompet",
+   "origin": "idea umum 'sembunyi dari hantu'; gang kampung, gerobak bakso, model dan suara buatan sendiri",
+   "file": "artifact hero/film/cari_dompet_1229.mp4",
+   "sha256": "c21b0535496784e5f161578dad1cc960c671ede398bba1b0b79e742b5beb66b9",
+   "len": 12.3,
+   "lang": "id",
+   "s5": true,
+   "status": "scheduled 2026-12-29 12:00",
+   "publish": "2026-12-29 12:00",
+   "music": "Apprehensive at Best (0-9.6 s, silent start trimmed; processing banner seen, waveform not re-checked)"
   }
  ],
  "articles": [
@@ -1481,6 +1550,38 @@
      ]
     }
    }
+  },
+  "2026-12-28T10:50+08": {
+   "yt_views": {
+    "iR5QUOum4FU": 1652,
+    "77XSJbBxptU": 10,
+    "fYCLZWtJob8": 1358,
+    "z17HaLcjgAk": 1952,
+    "G1HW4atsz5g": 1266,
+    "o9p6sVyySds": 1216,
+    "wIDYB7H-HA8": 2181,
+    "94TlQ5okwcQ": 1350,
+    "_QJGiyqwB5s": 1171,
+    "tv-gG9bsvHs": 1368,
+    "27HLrKoG424": 1273,
+    "zocyWlSVxxI": 1307,
+    "FlMkTayT3Rw": 1207,
+    "4t6u3qD2wcQ": 1499,
+    "hP21oP3N6b0": 97,
+    "nGGhAdGhPVQ": 428
+   },
+   "views_src": "Studio content list 10:50",
+   "comments_studio_count": {
+    "wIDYB7H-HA8": 2,
+    "94TlQ5okwcQ": 10,
+    "tv-gG9bsvHs": 20,
+    "27HLrKoG424": 4,
+    "others": 0
+   },
+   "new_comments_since_last": 0,
+   "subs": 10,
+   "site_visits": null,
+   "site_visits_note": "not read: computer offline"
   }
  },
  "interactions": [
@@ -1655,6 +1756,13 @@
    "seo": "C: no article; homepage only indexed 1/9, others 'Google 無法辨識的網址', sitemap never read -> not resent (RULES 40 quota)",
    "result": "success at 12:00 slot (fired 10:34)",
    "night": "15:00 run (fired 15:34): O iR5QUOum4FU public confirmed (1,331 views in ~5h), music confirmed; 0 new comments; numbers updated; nothing to make up"
+  },
+  "2026-12-28": {
+   "shorts": "P Oftaedl22GI scheduled 12:00; Q (12/29) made",
+   "puzzle": "205 WC sekolah (follows sched/ape.md, which replaces OPS V6 'no daily puzzles')",
+   "ux": "#k4 Jakarta page: empty 8th slot now holds today's video level (DARI VIDEO -> klasik.html#205). Before: site visits 12/25 8, 12/26 6, 12/27 5 (partial). Compare 12/29.",
+   "seo": "C: no article",
+   "result": "computer offline from ~11:11"
   }
  },
  "log": [
@@ -1747,6 +1855,18 @@
    "done": "O public + music confirmed; views, chose %, visits, Search Console updated; N settings checked (loop.json next)",
    "stuck": "direct Studio URL 權限不足 -> youtube.com/channel_switcher?authuser=3 then click @carianomaliid item, then Studio URL works",
    "fix": "Learned: O (first word TAHAN NAPAS!, task on line 2) got 1,331 views in ~5h, chose-to-view 51.8% vs 41.2% for M (question title) and N only 6 views; N settings are all normal, so N's cause is still not proven (command word is the leading guess). Next Short (12/28, category 3 pilih pintu): keep the command word first at 0s and in the title (PILIH PINTU!) with the task on line 2, change only doors/clues/scene."
+  },
+  {
+   "d": "2026-12-28 10:20 (fired 10:47)",
+   "done": "0 new comments; P scheduled; puzzle 205; Q made",
+   "stuck": "computer offline from ~11:11 while confirming the music; site files and TideSum upload waited",
+   "fix": "Learned: O (command word first) reached 1,652 views in 24h vs 10 for N (no command word). P keeps the command word and only changes the scene. Upload dialog: set the date through the date picker form submit, then the time (noon = 中午12:00)."
+  },
+  {
+   "d": "2026-12-28 15:20",
+   "done": "uploaded Q xdx_jDXCLlw (scheduled 12/29 12:00) with library song; puzzle 205 and #k4 shortcut put online; Short views read 15:29: {\"Oftaedl22GI\": 1432, \"iR5QUOum4FU\": 1756, \"77XSJbBxptU\": 10, \"fYCLZWtJob8\": 1362, \"z17HaLcjgAk\": 1952, \"G1HW4atsz5g\": 1266, \"o9p6sVyySds\": 1216, \"wIDYB7H-HA8\": 2181, \"94TlQ5okwcQ\": 1350, \"_QJGiyqwB5s\": 1171, \"tv-gG9bsvHs\": 1368}",
+   "stuck": "site visits not read; library song missing on Oftaedl22GI",
+   "fix": "Learned: command word first keeps working: PILIH PINTU! 1,432 views in about 3.5 hours, TAHAN NAPAS! 1,756; the question-first one stopped at 10."
   }
  ],
  "puzzle_log": [
@@ -1842,6 +1962,23 @@
     ]
    ],
    "qa": "Playwright 390x844: taps B,A,C -> 3/3 win; no scroll"
+  },
+  {
+   "d": "2026-12-28",
+   "id": "205",
+   "type": "door (klasik.html)",
+   "shape": "new b3d/doors4_game.py rounds 14-15 (WC sekolah: ISI/KOSONG, rambut, mata merah)",
+   "r": [
+    [
+     14,
+     1
+    ],
+    [
+     15,
+     0
+    ]
+   ],
+   "qa": "Playwright 390x844, 360x560, 844x390, 1440x900, 1366x768: no scroll; taps B,A -> win; C -> WRONG"
   }
  ],
  "music_pending_check": [],
