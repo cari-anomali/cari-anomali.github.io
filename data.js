@@ -1,5 +1,6 @@
 window.CFG={lb:"https://script.google.com/macros/s/AKfycbw9WfG2_baesPZFiRFX0xJsHbF7EPsyOx-CfjmHDLAmPYV6R94Vk_QUhUCE2WaG5rF_9A/exec",site:"https://cari-anomali.github.io/",yt:"https://www.youtube.com/@carianomaliid"};
 window.PUZ=[
+{"id":"026","type":"pic","kind":"room","lv":3,"slow":22,"src":"img/r-warung.jpg","src2":"img/r-warung-b.jpg","t":{"id":"Warung: 3 benda berubah pelan-pelan","en":"The shop: 3 things slowly change"},"land":{"src":"img/r-warung-l.jpg","src2":"img/r-warung-bl.jpg","hits":[[563,275,120],[153,366,110],[453,336,64]]},"hits":[[568,519,120],[147,614,110],[455,581,64]]},
 {"id":"025","type":"pic","kind":"room","lv":2,"src":"img/r-kos.jpg","t":{"id":"Kamar kos jam 2 pagi","en":"The boarding room at 2 AM"},"land":{"src":"img/r-kos-l.jpg","hits":[[155,240,80],[498,161,46],[589,131,40],[196,55,34],[294,334,80]]},"hits":[[123,481,116],[519,389,53],[624,354,46],[171,267,34],[283,589,108]]},
 {"id":"024","type":"pic","kind":"grid","lv":2,"src":"img/g-lilin.jpg","t":{"id":"Lilin dengan api terbalik","en":"The candle with an upside-down flame"},"land":{"src":"img/g-lilin-l.jpg","hits":[[501,171,53]]},"hits":[[528,325,75]]},
 {"id":"019","type":"pic","kind":"room","lv":1,"src":"img/r-kubur.jpg","t":{"id":"Kuburan malam Jumat","en":"The cemetery on Thursday night"},"land":{"src":"img/r-kubur-l.jpg","hits":[[282,232,80],[190,349,56],[528,183,34],[602,67,80],[372,168,80]]},"hits":[[274,471,95],[172,600,61],[545,417,34],[627,290,94],[373,400,91]]},
@@ -81,3 +82,5 @@ return [{k:"r3d",c:"#ffd23f",i:"👻",img:"img/r-rs-l.jpg",t:{id:"Ruang 3D",en:"
 {k:"door",c:"#ff8a3c",i:"🚪",img:"img/door/1-c.jpg",t:{id:"Pilih Pintu",en:"Pick a Door"}},
 {k:"rescue",c:"#45e08c",i:"🛟",img:"img/rescue/1-c.jpg",t:{id:"Selamatkan!",en:"Save Them!"}},
 {k:"breath",c:"#b780ff",i:"🤫",t:{id:"Tahan Napas",en:"Hold Breath"}}].map(c=>(c.ids=of(c.k),c))})();
+// slow-change level (026, 2026-12-29)
+TX.id.slow="Diam-diam ada 3 benda yang berganti warna. Tekan!";TX.en.slow="3 things are quietly changing colour. Tap them!";
