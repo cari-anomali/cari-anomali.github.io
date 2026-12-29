@@ -474,6 +474,52 @@
    "status": "scheduled 2026-12-29 12:00",
    "publish": "2026-12-29 12:00",
    "music": "Apprehensive at Best (0-9.6 s, silent start trimmed; processing banner seen, waveform not re-checked)"
+  },
+  {
+   "id": "R",
+   "yt": "JjEhB36k9P8",
+   "d": "2026-12-30",
+   "cat": "1 ruang 3D",
+   "topic": "CARI 3 ANOMALI: warung malam, penjaganya pocong",
+   "style_note": "b3d/warung.py (f11) + b3d/ca18.html + b3d/snd_ca18.py",
+   "answer": "jam angka 13, galon melayang, tangan di karung beras",
+   "answer2": "kulkas berubah pelan-pelan dari merah jadi biru",
+   "origin": "idea umum 'cari yang aneh' + perubahan pelan (gradual change blindness); warung, model dan suara buatan sendiri",
+   "file": "vid/cari-anomali-R.mp4",
+   "sha256": "2873096bd9ad0227d0d2df16855de4e4a1c66f0e6d4cc493cb0598ec5d31e5fd",
+   "len": 13.3,
+   "lang": "id",
+   "s5": true,
+   "five": {
+    "hero": "同一隻 pocong 當雜貨店店員，第 0 秒就在",
+    "hook": "店員是鬼很正常，怪的是別的 3 樣",
+    "a1": "6.7–7.7 秒 13 點的鐘、飄起來的水桶、米袋裡的手",
+    "a2": "11.0 秒 冰箱在你眼前從紅慢慢變藍",
+    "end": 2.3,
+    "music_stop": 10.6
+   },
+   "status": "scheduled 2026-12-30 12:00",
+   "publish": "2026-12-30 12:00",
+   "music": "Sneaky Business 0-10.6 s (processing banner seen; waveform not re-checked)",
+   "loop_next_applied": "command word first (CARI)",
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     5
+    ],
+    "miss": [
+     {
+      "n": 4,
+      "why": "channel residence country not checked this run"
+     },
+     {
+      "n": 7,
+      "why": "routine is read-only for comments"
+     }
+    ]
+   }
   }
  ],
  "articles": [
@@ -1582,6 +1628,24 @@
    "subs": 10,
    "site_visits": null,
    "site_visits_note": "not read: computer offline"
+  },
+  "2026-12-29T10:43+08": {
+   "yt_views": {
+    "Oftaedl22GI": 2687,
+    "iR5QUOum4FU": 1896,
+    "77XSJbBxptU": 10,
+    "fYCLZWtJob8": 1375,
+    "z17HaLcjgAk": 1952,
+    "wIDYB7H-HA8": 2181
+   },
+   "P_detail": "Shorts feed 96.5%, search 3.1%; chose-to-view not read",
+   "new_comments": 1,
+   "subs": 13,
+   "site_visits": {
+    "2026-12-28": 1,
+    "2026-12-29": 3
+   },
+   "site_visits_note": "12-29 partial (10:41)"
   }
  },
  "interactions": [
@@ -1693,6 +1757,13 @@
    "src": "YT 94TlQ5okwcQ",
    "who": "@EvaNurleniHutapea",
    "text": "A"
+  },
+  {
+   "d": "2026-12-28",
+   "src": "YT Oftaedl22GI",
+   "who": "@ImanJamari3317",
+   "text": "B",
+   "note": "replied by auto-reply routine"
   }
  ],
  "queue": [],
@@ -1763,6 +1834,13 @@
    "ux": "#k4 Jakarta page: empty 8th slot now holds today's video level (DARI VIDEO -> klasik.html#205). Before: site visits 12/25 8, 12/26 6, 12/27 5 (partial). Compare 12/29.",
    "seo": "C: no article",
    "result": "computer offline from ~11:11"
+  },
+  "2026-12-29": {
+   "shorts": "Q public at 12:00 (scheduled, music waveform confirmed); R scheduled 12/30 12:00",
+   "puzzle": "026 warung, slow-change mechanic",
+   "ux": "#k1 Jakarta page: empty 8th slot now holds the video's level (DARI VIDEO -> klasik.html#026). Before: site visits 12/27 5, 12/28 1. Compare 12/31. The same shortcut on #k4 (12/28) did not raise visits: 1 on 12/28.",
+   "seo": "C: no article",
+   "result": "success at 10:20 slot"
   }
  },
  "log": [
@@ -1867,6 +1945,12 @@
    "done": "uploaded Q xdx_jDXCLlw (scheduled 12/29 12:00) with library song; puzzle 205 and #k4 shortcut put online; Short views read 15:29: {\"Oftaedl22GI\": 1432, \"iR5QUOum4FU\": 1756, \"77XSJbBxptU\": 10, \"fYCLZWtJob8\": 1362, \"z17HaLcjgAk\": 1952, \"G1HW4atsz5g\": 1266, \"o9p6sVyySds\": 1216, \"wIDYB7H-HA8\": 2181, \"94TlQ5okwcQ\": 1350, \"_QJGiyqwB5s\": 1171, \"tv-gG9bsvHs\": 1368}",
    "stuck": "site visits not read; library song missing on Oftaedl22GI",
    "fix": "Learned: command word first keeps working: PILIH PINTU! 1,432 views in about 3.5 hours, TAHAN NAPAS! 1,756; the question-first one stopped at 10."
+  },
+  {
+   "d": "2026-12-29 10:20",
+   "done": "R made and scheduled; puzzle 026 and #k1 shortcut online; b3d generators for P, Q, R now in repo",
+   "stuck": "none; channel switch needs Studio avatar > 切換帳戶, youtube.com/channel_switcher alone kept the old channel",
+   "fix": "Learned: P (PILIH PINTU!, 12/28) is the best Short so far, 2,687 views in 23 h, all from the Shorts feed, but the site got 1 visit that day: views do not turn into visits yet. R keeps the command word and tests the 3D room category for the first time."
   }
  ],
  "puzzle_log": [
@@ -1979,6 +2063,30 @@
     ]
    ],
    "qa": "Playwright 390x844, 360x560, 844x390, 1440x900, 1366x768: no scroll; taps B,A -> win; C -> WRONG"
+  },
+  {
+   "d": "2026-12-29",
+   "id": "026",
+   "type": "pic/room + slow (NEW mechanic: 3 things slowly change colour over 22 s)",
+   "shape": "new scene b3d/warung.py",
+   "hits": [
+    [
+     568,
+     519,
+     120
+    ],
+    [
+     147,
+     614,
+     110
+    ],
+    [
+     455,
+     581,
+     64
+    ]
+   ],
+   "qa": "Playwright 390x844, 360x560, 844x390, 1366x768, 1440x900: no scroll; 3/3 taps -> win; online SHA equal"
   }
  ],
  "music_pending_check": [],
