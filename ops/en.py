@@ -36,7 +36,7 @@ ab='''<div id="ab"><section class="bx"><h1>Cari Anomali: find what is wrong</h1>
 s,n=re.subn(r'<div id="ab">.*?</section></div>\n',lambda m:ab,s,count=1,flags=re.S); assert n==1,'part of index.html not found'
 r('<script src="js/three.min.js','<script src="js/en.js?v=3"></script><script src="js/three.min.js')
 # hanya untuk en.html: suara baru (snd.js), Night Shift dan pesan hasil (plus.js, plus.css), gambar kecil dengan papan bahasa Inggris (t/en/)
-s,n=re.subn(r'(<script src="js/app\.js[^>]*></script>)',r'\1<script src="js/snd.js?v=2"></script><script src="js/plus.js?v=3"></script>',s,count=1); assert n==1,'part of index.html not found'
+s,n=re.subn(r'(<script src="js/app\.js[^>]*></script>)',r'\1<script src="js/snd.js?v=2"></script><script src="js/plus.js?v=4"></script>',s,count=1); assert n==1,'part of index.html not found'
 r('</head>','<link rel="stylesheet" href="js/plus.css?v=4"></head>')
 r('https://cari-anomali.github.io/og.png','https://cari-anomali.github.io/og-en.jpg')
 r('<span>Kerja sama, sponsor, dan promosi merek: <a href="mailto:b2blinktw@gmail.com">b2blinktw@gmail.com</a></span> <span>Ceritakan siapa Anda, apa yang ingin dipromosikan, dan kapan.</span>','<span>Partnerships, sponsorships, brand deals: <a href="mailto:b2blinktw@gmail.com">b2blinktw@gmail.com</a></span> <span>Tell us who you are, what you’d like to promote, and when.</span>')

@@ -79,7 +79,11 @@ const gl=document.createElement('div');gl.id='gl';$('tm').after(gl);            
 const tg=document.createElement('div');tg.id='tg';tg.textContent='Something in every room is wrong. Find it in 30 seconds.';$('home').querySelector('.logo').after(tg);
 /* HIDE: keep your own figure in the picture, and point at it when the level starts */
 const you=()=>{const d=document.createElement('div');d.className='you';d.textContent='YOU';const a=px(V(-4.4,cur===19?1.7:1.6,5.2));d.style.left=cl(a.x,26,CW-26)+'px';d.style.top=a.y+'px';$('ov').appendChild(d);setTimeout(()=>d.remove(),2600)};
+/* PICK: the three paths face down, so they were lit from below and looked black. Turn their light the right way (also for a level opened by its own link, before this file) */
+const lanes=()=>{if(lv&&lv.k===3)(lv.sub||[]).concat(lv.s).forEach(S=>S.traverse(o=>{const q=o.geometry,m=o.material,N=q&&q.attributes.normal;
+  if(!N||!m||m.side!==T3.DoubleSide||q.index||N.count!==480||N.getY(0)!==1)return;for(let i=0;i<N.count;i++)N.setY(i,-1);N.needsUpdate=true}))};lanes();
 const o_=open_;open_=function(n,a){$('dl').classList.remove('dawn');o_(n,a);gl.textContent=tr(ASK[lv.k][lv.kv]);if(lv.k===4&&lv.kv!==1){lv.view={...lv.view,w:lv.view.w*1.17};fit()}SND.sync();
+  lanes();
   off=0;st.classList.remove('bk');if(!NS||ROOM.race||NS.L[NS.i]!==n)return;                    // the rules of tonight
   const q=rule(),L=lv,s0=L.start,u0=L.up,d=DEAD[L.k][L.kv];if([0,1,3,6].includes(L.k))off=Math.round((30-d)*(1-q.f));
   L.start=()=>{s0.call(L);pen=off;st.classList.toggle('bk',!!q.bk&&L.k!==5)};if(q.sp>1)L.up=(t,dt)=>u0.call(L,t,dt*q.sp);time(30-off)};
