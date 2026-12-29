@@ -1,0 +1,55 @@
+/* en.html only */
+#tiles .t:nth-child(1){background-image:url(../t/en/find.jpg)!important}
+#tiles .t:nth-child(2){background-image:url(../t/en/scan.jpg)!important}
+#tiles .t:nth-child(3){background-image:url(../t/en/track.jpg)!important}
+#tiles .t:nth-child(4){background-image:url(../t/en/pick.jpg)!important}
+#tiles .t:nth-child(5){background-image:url(../t/en/hide.jpg)!important}
+#tiles .t:nth-child(6){background-image:url(../t/en/hold.jpg)!important}
+#tiles .t:nth-child(7){background-image:url(../t/en/mem.jpg)!important}
+#cta{flex-wrap:wrap}
+#nt{flex:1 0 100%;order:-1;background:#7447e8;color:#fff;box-shadow:0 4px 0 #43239a}
+#nt small{font-size:.72em;opacity:.85}
+@media (min-aspect-ratio:1/1){#cta{flex-wrap:nowrap}#nt{flex:1 1 0;order:0}}
+.tip{color:#d5dbf0;font-weight:600;font-size:clamp(13px,2vh,17px)!important;line-height:1.35}
+.tip b{color:#fff}
+.new{color:#39ff88}
+kbd{font:800 .86em var(--f);background:#2a3157;border-radius:6px;padding:1px 7px}
+#nh{display:none;align-items:center;gap:8px;font-weight:900;font-size:19px;white-space:nowrap}
+body.ns #nh{display:flex}
+body.ns #nm,body.ns #pb{display:none}
+.cn{display:inline-flex;gap:3px}
+.cn svg{width:.62em;height:1.15em;overflow:visible}
+.cn .f{fill:#ffb52e}.cn .w{fill:#f3ead2}
+.cn .out .f{display:none}.cn .out .w{fill:#4a5378}
+.hr{display:flex;gap:5px;width:100%;justify-content:center}
+.hr u{flex:1;max-width:44px;height:7px;border-radius:4px;background:#2a3157}.hr u.f{background:var(--y)}
+.nx{display:flex;align-items:center;gap:12px;text-align:left;background:#171d38;border-radius:16px;padding:9px 14px;width:100%}
+.nx svg.i{font-size:34px;color:var(--k)}.nx b{display:block;color:var(--k);font-weight:900;font-size:18px;line-height:1.15}.nx span{font-size:14px;line-height:1.25;display:block}
+.dlg.dawn{background:linear-gradient(#1b1f4d 0,#7b3f74 45%,#f0834a 78%,#ffd27a)}
+.dlg.dawn h2{color:#fff}.dlg.dawn .tip{color:#fff}
+#st.hit::after{animation:hit .4s}#st.bad{animation:bad .28s}#st.boo{animation:bad .09s 9}
+@keyframes hit{0%{box-shadow:inset 0 0 70px 14px #39ff88cc}100%{box-shadow:inset 0 0 70px 14px #39ff8800}}
+@keyframes bad{25%{transform:translate(7px,-3px)}50%{transform:translate(-6px,4px)}75%{transform:translate(4px,2px)}}
+@media (prefers-reduced-motion:reduce){#st.bad,#st.boo{animation:none}}
+@media (max-width:430px){#nh{font-size:17px;gap:6px}}
+@media (max-height:500px){.nx{padding:5px 12px}.nx svg.i{font-size:24px}.nx b{font-size:15px}.nx span{font-size:12.500px}}
+/* the goal, always visible; on tall phones the stage is as tall as the scene needs, not the whole screen */
+#gl{flex:0 1 auto;order:-1;margin:0 auto;font-weight:800;font-size:17px;line-height:1.2;text-align:center;color:#fff}
+#tg{font-weight:800;color:#d5dbf0;font-size:16px;line-height:1.25}
+.you{position:absolute;transform:translate(-50%,-100%);background:var(--y);color:#111;font-weight:900;font-size:15px;border-radius:8px;padding:2px 9px;animation:yb .5s infinite alternate ease-in-out}
+.you::after{content:"";position:absolute;left:50%;top:100%;margin-left:-6px;border:6px solid #0000;border-top-color:var(--y)}
+@keyframes yb{to{margin-top:-7px}}
+@media (min-aspect-ratio:1/1){#pa #gl{order:0;position:absolute;left:50%;transform:translateX(-50%);max-width:44%}#pa{position:relative}#tg{margin-left:8px}}
+@media (max-aspect-ratio:1/1){#home .bar,#pa{flex-wrap:wrap}#tg{order:9;flex:0 0 100%;font-size:14px}#pa #gl{order:9;flex:0 0 100%;font-size:clamp(17px,2.6vh,23px);padding:2px 0 4px}#st{height:100%;max-height:calc(100vw*1.32);align-self:center}}
+@media (max-height:500px){#gl{font-size:15px}#tg{font-size:13px}}
+/* the five nights */
+.nn{display:flex;gap:8px;justify-content:center}
+.nn button{width:44px;height:44px;border:0;border-radius:12px;background:#2a3157;color:#fff;font:900 19px var(--f);cursor:pointer}
+.nn .ok{background:#3b2a78;box-shadow:inset 0 -4px 0 var(--y)}.nn .on{outline:3px solid #b79bff;outline-offset:1px}.nn :disabled{opacity:.35;cursor:default}
+/* the power fails: 0.9 s of near dark every 5 s, never total black */
+#st.bk #ov::before{content:"";position:absolute;inset:0;background:#02030a;opacity:0;animation:bk 5s infinite}
+@keyframes bk{0%,68%{opacity:0}69%{opacity:.7}71%{opacity:.25}73%,90%{opacity:.9}92%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){#st.bk #ov::before{animation:none;opacity:.45}}
+@media (max-height:500px){.nn button{width:38px;height:30px;font-size:15px}}
+/* old Indonesian-only levels are linked from the shared menu: not in the English page */
+#play ~ * a[href*=klasik],#map a[href*=klasik],#mx a[href*=klasik]{display:none!important}
