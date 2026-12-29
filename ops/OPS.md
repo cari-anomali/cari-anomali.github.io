@@ -47,4 +47,5 @@
 
 ## Versi Inggris (2026-12-29, disetujui pendiri)
 - en.html adalah tambahan bahasa, bukan pengganti. index.html tetap bahasa Indonesia, hanya ada tombol bendera „EN" (id="ln") di bar atas: **jangan dihapus**.
+- Tombol „Lapor masalah": satu baris `<script src="js/lapor.js…">` di index.html, en.html dan klasik.html. **Jangan dihapus.** Kalau hilang, `python3 ops/en.py` memasangnya lagi.
 - Kalau index.html diubah, jalankan `python3 ops/en.py` di akar repo lalu unggah index.html dan en.html bersama-sama. File khusus Inggris: en.html, privacy-en.html, og-en.jpg, t/en/, js/en.js, js/snd.js, js/plus.js, js/plus.css.
