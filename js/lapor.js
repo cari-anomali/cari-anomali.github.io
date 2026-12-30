@@ -34,3 +34,12 @@ $('#hs').before(mk('pill'));$('#ab [data-a=x]').before(mk('big s','flex:none',1)
 /* after a level the result box is written again each time, so the link is added again each time */
 const di=$('#di'),put=()=>{if(di.querySelector('.rpl')||!di.querySelector('[data-a=again],[data-ns=again],[data-ns=go],[data-ns=home]')||di.querySelector('[data-a=start],.nn'))return;try{last='l'+cur}catch(e){}di.append(mk('rpl',LINK,1))};
 new MutationObserver(put).observe(di,{childList:true})})();
+/* "Do not count me": open https://voice-crown.github.io/?nt=1&me=1 once per device. It marks this browser (vc-nt, vb_nt) on Voice Crown,
+   Cari Anomali and TideSum in turn, then says so. Counters and first.js already skip a marked browser. Reports still get through. */
+(function(){var q=location.search,m=/[?&]me=([1-3])/.exec(q);if(!m||!/[?&]nt=1/.test(q))return;var n=+m[1],ok=(/[?&]ok=([01]{0,2})/.exec(q)||[])[1]||'',h=location.hostname,
+U=['https://voice-crown.github.io/','https://cari-anomali.github.io/','https://tidesum.github.io/'];
+try{localStorage.setItem('vc-nt','1');if(h.indexOf('voice')===0)localStorage.setItem('vb_nt','1');ok+=localStorage.getItem('vc-nt')==='1'?1:0}catch(e){ok+=0}
+if(n<3){location.replace(U[n]+'?nt=1&me='+(n+1)+'&ok='+ok);return}
+var show=function(){var d=document.createElement('div'),g=['Voice Crown','Cari Anomali','TideSum'],all=ok==='111';d.id='me';d.setAttribute('role','status');d.style.cssText='position:fixed;inset:0;z-index:2147483647;visibility:visible;background:#0d1b2a;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:20px;text-align:center;font:600 20px/1.5 system-ui,sans-serif';
+d.innerHTML='<div style="font-size:26px;font-weight:800">'+(all?'這台裝置設定好了':'有遊戲沒設定成功')+'</div><div>'+g.map(function(x,i){return(ok[i]==='1'?'✓ ':'✗ ')+x}).join('<br>')+'</div><div style="font-size:16px;font-weight:500;max-width:22em">'+(all?'以後用這個瀏覽器玩，三個遊戲都不會把你算進去。':'請關掉無痕模式，再開一次同一個網址。')+'</div>';document.body.append(d)};
+if(document.body)show();else addEventListener('DOMContentLoaded',show)})();

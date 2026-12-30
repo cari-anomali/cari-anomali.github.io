@@ -10,7 +10,7 @@ if 'id="ln"' not in s:
     assert s.count(BAR)==1,'home bar not found'; s=s.replace(BAR,'<span class="sp"></span>'+PINTU+'<button class="pill" data-a="info"')
     open('index.html','w',encoding='utf-8').write(s)
 # Tombol „Lapor masalah" (js/lapor.js) di index.html dan klasik.html. Dipasang sekali; kalau file diganti, dipasang lagi.
-LAPOR='<script src="js/lapor.js?v=1" data-game="cari-anomali" data-bg="#10142a" data-ink="#fff" data-line="#38427a" data-field="#0b0f20" data-on="#ffd23f" data-onink="#111" data-go="#ffd23f" data-goink="#111" data-ring="#fff"></script>'
+LAPOR='<script src="js/lapor.js?v=2" data-game="cari-anomali" data-bg="#10142a" data-ink="#fff" data-line="#38427a" data-field="#0b0f20" data-on="#ffd23f" data-onink="#111" data-go="#ffd23f" data-goink="#111" data-ring="#fff"></script>'
 def lapor(t,f):
     if 'js/lapor.js' in t: return t
     i=t.rfind("<script>(function(){try{var S='siapasalah'"); assert i>0,f+': visit counter not found'
